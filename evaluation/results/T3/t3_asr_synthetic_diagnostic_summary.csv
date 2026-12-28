@@ -1,0 +1,6 @@
+﻿input,asr_language_code,n,no_transcript,wer_pct,cer_pct,exact_match
+en,eng,30,0,0.0,0.0,30
+hi,eng,15,0,21.0,47.4,5
+hi,hin,15,0,21.0,47.4,5
+ta,eng,15,0,9.4,1.1,10
+ta,tam,15,0,9.4,1.1,10

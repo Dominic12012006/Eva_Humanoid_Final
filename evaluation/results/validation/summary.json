@@ -1,0 +1,427 @@
+{
+ "T1": [
+  {
+   "population": "all",
+   "stage": "asr_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 1598.7,
+   "p90_ms": 1918.8,
+   "max_ms": 2117.8
+  },
+  {
+   "population": "all",
+   "stage": "classifier_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 432.7,
+   "p90_ms": 596.9,
+   "max_ms": 742.1
+  },
+  {
+   "population": "all",
+   "stage": "scene_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 1616.1,
+   "p90_ms": 2625.2,
+   "max_ms": 2926.5
+  },
+  {
+   "population": "all",
+   "stage": "gemini_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 1812.7,
+   "p90_ms": 4262.5,
+   "max_ms": 6721.0
+  },
+  {
+   "population": "all",
+   "stage": "summarize_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 12,
+   "median_ms": 576.2,
+   "p90_ms": 811.3,
+   "max_ms": 919.1
+  },
+  {
+   "population": "all",
+   "stage": "tts_first_chunk_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 319.1,
+   "p90_ms": 453.3,
+   "max_ms": 499.5
+  },
+  {
+   "population": "all",
+   "stage": "tts_to_playback_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 319.5,
+   "p90_ms": 453.8,
+   "max_ms": 499.6
+  },
+  {
+   "population": "all",
+   "stage": "playback_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 5332.8,
+   "p90_ms": 11727.4,
+   "max_ms": 17255.4
+  },
+  {
+   "population": "all",
+   "stage": "e2e_t0_t5_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 6417.0,
+   "p90_ms": 9303.7,
+   "max_ms": 12426.3
+  },
+  {
+   "population": "all",
+   "stage": "total_t0_t6_ms",
+   "trials": 20,
+   "failed": 2,
+   "n": 18,
+   "median_ms": 13423.4,
+   "p90_ms": 18969.8,
+   "max_ms": 24575.5
+  }
+ ],
+ "T1B": {
+  "pairs": 7,
+  "paired_diff_on_minus_off": {
+   "n": 7,
+   "median_ms": 1658.1,
+   "p90_ms": 4077.2,
+   "max_ms": 6082.2
+  }
+ },
+ "T3_synth": [
+  {
+   "input": "en",
+   "asr_language_code": "eng",
+   "n": 30,
+   "no_transcript": 0,
+   "wer_pct": 0.0,
+   "cer_pct": 0.0,
+   "exact_match": 30
+  },
+  {
+   "input": "hi",
+   "asr_language_code": "eng",
+   "n": 15,
+   "no_transcript": 0,
+   "wer_pct": 21.0,
+   "cer_pct": 47.4,
+   "exact_match": 5
+  },
+  {
+   "input": "hi",
+   "asr_language_code": "hin",
+   "n": 15,
+   "no_transcript": 0,
+   "wer_pct": 21.0,
+   "cer_pct": 47.4,
+   "exact_match": 5
+  },
+  {
+   "input": "ta",
+   "asr_language_code": "eng",
+   "n": 15,
+   "no_transcript": 0,
+   "wer_pct": 9.4,
+   "cer_pct": 1.1,
+   "exact_match": 10
+  },
+  {
+   "input": "ta",
+   "asr_language_code": "tam",
+   "n": 15,
+   "no_transcript": 0,
+   "wer_pct": 9.4,
+   "cer_pct": 1.1,
+   "exact_match": 10
+  }
+ ],
+ "T4": [
+  {
+   "audio_source": "human",
+   "wake_word": "assistant",
+   "condition": "noise",
+   "trials": 30,
+   "service_failures": 0,
+   "speakers": 3,
+   "detected": 29,
+   "detection_pct": 96.7,
+   "ci95_low": 83.3,
+   "ci95_high": 99.4,
+   "miss_pct": 3.3,
+   "miss_reasons": {
+    "no_phrase_captured": 1
+   },
+   "activation_n": 29,
+   "activation_median_ms": 2849.5,
+   "activation_p90_ms": 3156.0,
+   "activation_max_ms": 3263.5
+  },
+  {
+   "audio_source": "human",
+   "wake_word": "assistant",
+   "condition": "normal",
+   "trials": 50,
+   "service_failures": 0,
+   "speakers": 3,
+   "detected": 48,
+   "detection_pct": 96.0,
+   "ci95_low": 86.5,
+   "ci95_high": 98.9,
+   "miss_pct": 4.0,
+   "miss_reasons": {
+    "no_phrase_captured": 1,
+    "not_understood": 1
+   },
+   "activation_n": 48,
+   "activation_median_ms": 2833.6,
+   "activation_p90_ms": 3056.0,
+   "activation_max_ms": 3231.7
+  },
+  {
+   "audio_source": "human",
+   "wake_word": "eva",
+   "condition": "noise",
+   "trials": 30,
+   "service_failures": 0,
+   "speakers": 3,
+   "detected": 17,
+   "detection_pct": 56.7,
+   "ci95_low": 39.2,
+   "ci95_high": 72.6,
+   "miss_pct": 43.3,
+   "miss_reasons": {
+    "not_understood": 3,
+    "transcribed_without_word": 10
+   },
+   "activation_n": 17,
+   "activation_median_ms": 1422.0,
+   "activation_p90_ms": 3110.3,
+   "activation_max_ms": 3389.4
+  },
+  {
+   "audio_source": "human",
+   "wake_word": "eva",
+   "condition": "normal",
+   "trials": 50,
+   "service_failures": 0,
+   "speakers": 3,
+   "detected": 34,
+   "detection_pct": 68.0,
+   "ci95_low": 54.2,
+   "ci95_high": 79.2,
+   "miss_pct": 32.0,
+   "miss_reasons": {
+    "not_understood": 5,
+    "transcribed_without_word": 11
+   },
+   "activation_n": 34,
+   "activation_median_ms": 2117.2,
+   "activation_p90_ms": 2921.5,
+   "activation_max_ms": 3275.8
+  },
+  {
+   "audio_source": "synthetic",
+   "wake_word": "assistant",
+   "condition": "noise",
+   "trials": 30,
+   "service_failures": 0,
+   "speakers": 3,
+   "detected": 18,
+   "detection_pct": 60.0,
+   "ci95_low": 42.3,
+   "ci95_high": 75.4,
+   "miss_pct": 40.0,
+   "miss_reasons": {
+    "not_understood": 2,
+    "transcribed_without_word": 10
+   },
+   "activation_n": 18,
+   "activation_median_ms": 2973.9,
+   "activation_p90_ms": 5801.8,
+   "activation_max_ms": 6580.5
+  },
+  {
+   "audio_source": "synthetic",
+   "wake_word": "assistant",
+   "condition": "normal",
+   "trials": 50,
+   "service_failures": 0,
+   "speakers": 5,
+   "detected": 46,
+   "detection_pct": 92.0,
+   "ci95_low": 81.2,
+   "ci95_high": 96.8,
+   "miss_pct": 8.0,
+   "miss_reasons": {
+    "no_phrase_captured": 2,
+    "transcribed_without_word": 1,
+    "not_understood": 1
+   },
+   "activation_n": 46,
+   "activation_median_ms": 2686.9,
+   "activation_p90_ms": 2983.6,
+   "activation_max_ms": 3313.6
+  },
+  {
+   "audio_source": "synthetic",
+   "wake_word": "eva",
+   "condition": "noise",
+   "trials": 30,
+   "service_failures": 0,
+   "speakers": 3,
+   "detected": 3,
+   "detection_pct": 10.0,
+   "ci95_low": 3.5,
+   "ci95_high": 25.6,
+   "miss_pct": 90.0,
+   "miss_reasons": {
+    "not_understood": 3,
+    "transcribed_without_word": 24
+   },
+   "activation_n": 3,
+   "activation_median_ms": 1515.2,
+   "activation_p90_ms": 4461.8,
+   "activation_max_ms": 5198.4
+  },
+  {
+   "audio_source": "synthetic",
+   "wake_word": "eva",
+   "condition": "normal",
+   "trials": 50,
+   "service_failures": 0,
+   "speakers": 5,
+   "detected": 14,
+   "detection_pct": 28.0,
+   "ci95_low": 17.5,
+   "ci95_high": 41.7,
+   "miss_pct": 72.0,
+   "miss_reasons": {
+    "no_phrase_captured": 6,
+    "transcribed_without_word": 24,
+    "not_understood": 6
+   },
+   "activation_n": 14,
+   "activation_median_ms": 1414.9,
+   "activation_p90_ms": 2785.8,
+   "activation_max_ms": 2913.3
+  }
+ ],
+ "T4C": [
+  {
+   "wake_word": "assistant",
+   "hours_monitored": 1.008,
+   "false_activations": 0,
+   "per_hour": 0.0,
+   "upper95_per_hour": 2.97,
+   "phrases_captured": 537,
+   "phrases_transcribed": 513,
+   "service_errors": 0
+  },
+  {
+   "wake_word": "eva",
+   "hours_monitored": 1.008,
+   "false_activations": 1,
+   "per_hour": 0.99,
+   "upper95_per_hour": 4.71,
+   "phrases_captured": 537,
+   "phrases_transcribed": 515,
+   "service_errors": 0
+  }
+ ],
+ "T6_rules": [
+  {
+   "group": "all",
+   "positives": 30,
+   "expected_action_detected": 30,
+   "exact_action_only": 30,
+   "negatives": 20,
+   "false_triggers": 10,
+   "arm_expected": 18,
+   "arm_message_correct": 18,
+   "place_expected": 12,
+   "place_topic_published": 0
+  },
+  {
+   "group": "bye",
+   "positives": 6,
+   "expected_action_detected": 6,
+   "exact_action_only": 6,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 6,
+   "arm_message_correct": 6,
+   "place_expected": 0,
+   "place_topic_published": 0
+  },
+  {
+   "group": "handshake",
+   "positives": 6,
+   "expected_action_detected": 6,
+   "exact_action_only": 6,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 6,
+   "arm_message_correct": 6,
+   "place_expected": 0,
+   "place_topic_published": 0
+  },
+  {
+   "group": "hello",
+   "positives": 6,
+   "expected_action_detected": 6,
+   "exact_action_only": 6,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 6,
+   "arm_message_correct": 6,
+   "place_expected": 0,
+   "place_topic_published": 0
+  },
+  {
+   "group": "place:IR",
+   "positives": 6,
+   "expected_action_detected": 6,
+   "exact_action_only": 6,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 0,
+   "arm_message_correct": 0,
+   "place_expected": 6,
+   "place_topic_published": 0
+  },
+  {
+   "group": "place:admission",
+   "positives": 6,
+   "expected_action_detected": 6,
+   "exact_action_only": 6,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 0,
+   "arm_message_correct": 0,
+   "place_expected": 6,
+   "place_topic_published": 0
+  }
+ ]
+}

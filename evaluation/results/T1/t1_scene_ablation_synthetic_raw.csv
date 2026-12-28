@@ -1,0 +1,115 @@
+﻿experiment_id,run_id,trial_id,git_commit,configuration_id,timestamp_utc,session_id,classifier_model,summarizer_model,asr_model,tts_model,load_avg_1m,pair_id,matched_t1a_trial,question_id,input_language,question_type,input_mode,scene_enabled,audio_source,selected_output_language,reference_transcript,expected_answer,t0,t1,t2,t3,t4,t5,t6,t0_utc,t1_utc,t2_utc,t3_utc,t4_utc,t5_utc,t6_utc,asr_ms,classifier_ms,scene_ms,gemini_ms,summarize_ms,tts_first_chunk_ms,tts_to_playback_ms,playback_ms,wake_asr_ms,e2e_t0_t5_ms,total_t0_t6_ms,speech_file_end_to_t5_ms,talking_published_before_playback_ms,playback_output_latency_ms,asr_transcript,asr_language_code,generated_answer,spoken_text,scene_description,search_grounding_used,retrieved_sources,search_queries,llm_model,scene_model,rag_used,image_flag,tts_bytes,tts_bytes_kept,usage,groq_key_slot,answer_backend,search_tool,error_type,error_message,wake_attempts,retry_count,detected_output_language,detected_spoken_text_language,scene_source,status
+T1,20261227T114005-bfe3d6,T1B-P01-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-nemotron-qwenscene-v1,2026-12-27T11:40:52.056670+00:00,20261227T114005-bfe3d6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.7,P01,T1A-H003,S04,en,general,handsfree,True,synthetic,en,Who wrote the Indian national anthem?,Rabindranath Tagore,192419921.633403,192421162.632852,192421840.4707,192424550.415383,192432647.718072,192433488.601123,192442426.271933,2026-12-27T11:40:29.549491+00:00,2026-12-27T11:40:30.790490+00:00,2026-12-27T11:40:31.468328+00:00,2026-12-27T11:40:34.178272+00:00,2026-12-27T11:40:42.275575+00:00,2026-12-27T11:40:43.116456+00:00,2026-12-27T11:40:52.054130+00:00,1239.01,677.39,2286.68,7985.31,500.84,325.78,326.29,8937.67,431.97,13566.97,22504.64,14147.18,304.34,320.0,Who wrote the Indian National Anthem?,eng,Rabindranath Tagore wrote the Indian National Anthem.,"Yes—Rabindranath Tagore composed “Jana Gana Mana,” which became India’s national anthem; he wrote it in 1911 and it was officially adopted in 1950.","The image depicts an outdoor urban or semi-urban environment, likely in India (given the Hindi text ""डी.टी.यू. सुरक्षा"" on barriers and the general infrastructure), during twilight or early evening as the sky is dark blue but still lit, and streetlights are illuminated.
+
+Environmental Context for a Humanoid Robot:
+
+1. **Location & Infrastructure**:
+   - The scene is at or near a physical barrier/access point labeled “D.T.U. SECURITY” — possibly Delhi Technical University or similar institution.
+   - There are temporary yellow plastic traffic barriers with red stripes, some displaying “SPEED LIMIT 20 K.M.P.H.” and security-related text in English and Hindi.
+   - A metal mesh fence runs alongside the road, suggesting controlled access or construction zone.
+   - Road markings include white lane dividers and crosswalks visible in the background.
+   - Streetlights (tall poles with dual lamps) are active, indicating it’s dusk or nightfall.
+
+2. **Dynamic Elements**:
+   - A motorcyclist is moving rapidly from left to right (motion blur indicates speed).
+   - Pedestrians are present: one person walking away wearing a backpack, another standing near the barrier looking at a phone.
+   - Additional humans may be present further back near signage or gates.
+
+3. **Vegetation & Lighting**:
+   - Mature trees line the road, including palm trees and leafy canopies; overhead branches frame the top of the image.
+   - Artificial lighting is prominent — streetlights cast warm glows, contrasting with the cool blue sky.
+   - Some ambient light suggests nearby buildings or additional illumination sources out of frame.
+
+4. **Signage & Regulatory Cues**:
+   - Speed limit signs (20 km/h) indicate restricted vehicle speed — important for robot navigation and safety.
+   - Traffic warning sign (red triangle with pedestrian symbol) visible in mid-ground.
+   - Blue informational signboard in background (text unreadable but likely directional or institutional).
+
+5. **Robot-Relevant Environmental Factors**:
+   - **Obstacles**: Moving vehicles (motorcycle), static barriers, fences, pedestrians.
+   - **Lighting Conditions**: Low natural light + artificial lighting → potential glare or shadows affecting vision systems.
+   - **Ground Surface**: Paved asphalt road with painted lines; possibly wet or reflective under lights.
+   - **Human Behavior**: Unpredictable movements (pedestrians checking phones, sudden stops); need for social awareness.
+   - **Speed Control**: Must comply with posted 20 km/h limit if operating on-road.
+   - **Spatial Awareness**: Narrow passage between barriers and fence; limited maneuvering space.
+   - **Acoustic Environment**: Likely noise from motorbikes and possible ambient urban sounds.
+
+6. **Atmospheric Conditions**:
+   - Clear sky (no clouds visible), suggesting fair weather.
+   - No apparent rain, fog, or haze — good visibility conditions despite low light.
+
+---
+
+**Summary Input for Humanoid Robot**:
+
+> You are navigating a dimly lit urban roadside area near a secured institution (D.T.U.) during twilight. Active streetlights provide illumination. Be cautious of fast-moving motorcycles (current speed > safe threshold) and pedestrians who may move unpredictably. Observe the 20 km/h speed limit if driving/operating near traffic. Avoid collision with temporary yellow barriers, metal fencing, and signage. Watch for motion blur indicating quick transitions. Use visual cues (road markings, signs, human behavior) to adapt pathing. Maintain spatial awareness within narrow corridors. Prioritize safety around vulnerable road users. Environment is calm but dynamic — monitor continuously.
+
+This context enables the robot to plan safe, adaptive movement while respecting local rules and human presence.",True,"[{""title"": ""Getting Around & Campus Safety | Life at SRM - SRMIST"", ""uri"": ""https://www.srmist.edu.in/life-at-srm/getting-around-campus-safety/""}, {""title"": ""Campus Security Service & Fire Safety Service - SRMIST"", ""uri"": ""https://www.srmist.edu.in/life-at-srm/facilities-and-operations/campus-security-service-fire-safety-service/""}, {""title"": ""Facilities and Operations | Life at SRM - SRMIST"", ""uri"": ""https://www.srmist.edu.in/life-at-srm/facilities-and-operations/""}]",[],nvidia/nemotron-3.5-super-vl:free,qwen/qwen3.8-27b,False,False,454944,453120,"{""scene"": [1831, 790, null], ""gemini"": [3321, 322, null], ""tts_chars"": 147}",GROQ_API_KEY1,openrouter,OpenRouter web plugin,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T114005-bfe3d6,T1B-P01-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-nemotron-qwenscene-v1,2026-12-27T11:41:11.779080+00:00,20261227T114005-bfe3d6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.9,P01,T1A-H003,S04,en,general,handsfree,False,synthetic,en,Who wrote the Indian national anthem?,Rabindranath Tagore,192447546.810461,192448888.733069,192449215.14566,,192455017.43083,192455939.370941,192462150.520522,2026-12-27T11:40:57.174668+00:00,2026-12-27T11:40:58.516591+00:00,2026-12-27T11:40:58.843002+00:00,,2026-12-27T11:41:04.645288+00:00,2026-12-27T11:41:05.567227+00:00,2026-12-27T11:41:11.778378+00:00,1338.11,322.66,,5351.78,502.04,403.03,405.9,6211.15,381.08,8392.56,14603.71,9009.12,399.17,320.0,Who wrote the Indian National Anthem?,eng,"Rabindranath Tagore wrote the Indian National Anthem, originally composed as Bharoto Bhagyo Bidhata in Bengali.","Rabindranath Tagore authored the Indian National Anthem, originally titled “Bharoto Bhagyo Bidhata” in Bengali.",,True,"[{""title"": ""Jana Gana Mana"", ""uri"": ""https://en.wikipedia.org/wiki/Jana_Gana_Mana""}, {""title"": ""Rabindranath Tagore"", ""uri"": ""https://en.wikipedia.org/wiki/Rabindranath_Tagore""}, {""title"": ""National Anthem - Embassy of India | Finland and Estonia -"", ""uri"": ""https://www.indembhelsinki.gov.in/national-anthem.php""}]",[],nvidia/nemotron-3.5-super-vl:free,,False,False,322368,318720,"{""scene"": [null, null, null], ""gemini"": [1376, 340, null], ""tts_chars"": 111}",GROQ_API_KEY2,openrouter,OpenRouter web plugin,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T114005-bfe3d6,T1B-P02-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-nemotron-qwenscene-v1,2026-12-27T11:41:40.252892+00:00,20261227T114005-bfe3d6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.3,P02,T1A-H021,S02,en,general,handsfree,False,synthetic,en,How many days are there in a leap year?,366,192480269.874051,192481085.563869,192481551.910791,,192487744.042626,192488572.103164,192490623.156985,2026-12-27T11:41:29.897732+00:00,2026-12-27T11:41:30.713421+00:00,2026-12-27T11:41:31.179768+00:00,,2026-12-27T11:41:37.371900+00:00,2026-12-27T11:41:38.199960+00:00,2026-12-27T11:41:40.251015+00:00,813.96,465.59,,5812.57,575.09,237.33,241.8,2051.05,535.28,8302.23,10353.28,7961.16,230.35,320.0,How many days are there in a-,eng,365 days in a year.,A year contains 365 days.,,True,"[{""title"": ""About - SRMIST"", ""uri"": ""https://www.srmist.edu.in/about-us/""}, {""title"": ""Environmental Management System | - SRMIST"", ""uri"": ""https://www.srmist.edu.in/environmental-management-system/""}, {""title"": ""webstor.srmist.edu.in"", ""uri"": ""https://webstor.srmist.edu.in/web_assets/downloads/2024/hr-policy.pdf""}]",[],nvidia/nemotron-3.5-super-vl:free,,False,False,126624,122880,"{""scene"": [null, null, null], ""gemini"": [2875, 479, null], ""tts_chars"": 25}",GROQ_API_KEY,openrouter,OpenRouter web plugin,,,2,1,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T114005-bfe3d6,T1B-P02-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-nemotron-qwenscene-v1,2026-12-27T11:42:19.520234+00:00,20261227T114005-bfe3d6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.2,P02,T1A-H021,S02,en,general,handsfree,True,synthetic,en,How many days are there in a leap year?,366,192508737.987035,192509484.614714,192509927.247735,192512985.510581,192520145.858388,192521273.135186,192529889.111236,2026-12-27T11:41:58.365844+00:00,2026-12-27T11:41:59.112472+00:00,2026-12-27T11:41:59.555104+00:00,2026-12-27T11:42:02.613367+00:00,2026-12-27T11:42:09.773714+00:00,2026-12-27T11:42:10.900992+00:00,2026-12-27T11:42:19.516967+00:00,740.97,442.16,2679.01,7160.07,590.71,521.67,524.68,8615.98,490.95,12535.15,21151.12,12201.89,514.36,320.0,How many days are there in a-,eng,A week has 7 days. A month has 28 to 31 days. A year has 365 days or 366 days in a leap year.,"A week is 7 days; months range from 28 to 31 days; a year has 365 days, or 366 days in a leap year.","Based on the visual input, here is a general environmental context suitable for a humanoid robot's perception system:
+
+**Environmental Context Summary:**
+The robot is situated in an urban outdoor environment during twilight/dusk hours. The lighting conditions are mixed, with natural ambient light fading and artificial streetlights illuminated. The area appears to be a controlled or restricted zone, indicated by security barriers and signage.
+
+---
+
+**Detailed Environmental Breakdown:**
+
+### 1. **Lighting & Atmospheric Conditions**
+- **Time of Day:** Dusk/Twilight — sky is clear blue with no direct sunlight; shadows are soft.
+- **Artificial Lighting:** Multiple streetlights are active, casting warm yellow glow. Some lamps have dual heads (curved arms). One prominent lamp fixture is visible close-up in one frame.
+- **Visibility:** Good overall visibility despite low light; no fog, rain, or haze detected.
+- **Sky:** Clear, gradient blue sky — no clouds visible.
+
+### 2. **Roadway & Infrastructure**
+- **Surface:** Paved asphalt road with visible lane markings (white dashed lines, crosswalks).
+- **Barriers:** Yellow plastic water-filled barriers labeled “D.T.U. SECURITY” and “SPEED LIMIT 20 K.M.P.H.” present along roadside and near pedestrian zones.
+- **Fencing:** Metal mesh fencing (yellow-painted frames) encloses some areas, possibly restricting access or directing foot traffic.
+- **Signage:** 
+  - Red triangular warning sign with red arrow (possibly indicating curve or hazard ahead).
+  - Blue information board partially visible (text illegible but likely institutional).
+  - Hindi text visible on one barrier: “डी.टी.यू. सुरक्षा” (D.T.U. Security).
+- **Curbs:** Black-and-white striped curbs line the edges of walkways and roads — typical Indian urban design for visibility.
+
+### 3. **Vegetation & Landscaping**
+- **Trees:** Mature deciduous trees with dense foliage dominate background. Some show purple flowers (likely Jacaranda), suggesting tropical/subtropical climate.
+- **Palms:** Several palm trees visible near barriers and behind fencing.
+- **Shrubs/Bushes:** Manicured green shrubs planted along curbs and within fenced areas.
+- **Flowers:** Small bougainvillea or similar flowering plants visible near curbs.
+
+### 4. **Human Activity & Objects**
+- **Pedestrians:** 
+  - At least two individuals walking near barriers — one carrying backpack, another in white top. Both appear to be moving casually, not racing.
+  - No signs of crowd density or urgency.
+- **Vehicles:** 
+  - Motorcycles/scooters visible in motion (motion blur present) — indicates active traffic flow.
+  - No cars directly visible in foreground, but implied presence due to road infrastructure.
+- **Security Elements:** 
+  - “D.T.U. SECURITY” barriers suggest this is a campus or institutionally secured perimeter (Delhi Technological University, likely).
+  - Speed limit enforcement (20 km/h) implies pedestrian-heavy or safety-sensitive zone.
+
+### 5. **Spatial Layout & Navigation Cues**
+- **Pathways:** Defined walking paths alongside roads, separated by curbs and barriers.
+- **Obstacles:** Barriers and fences create semi-restricted zones — robot should detect these as non-traversable unless authorized.
+- **Directionality:** Road curves slightly rightward in distance; signage may indicate turn or hazard ahead.
+- **Elevation:** Flat terrain — no stairs, slopes, or elevated platforms visible.
+
+### 6. **Inferred Location & Context**
+- **Location Type:** University campus or government/institutional complex in India (based on Hindi script, D.T.U. reference, and urban planning style).
+- **Purpose:** Controlled access point with security checkpoints, pedestrian zones, and regulated vehicle speed.
+- **Robot Implications:** 
+  - Must prioritize pedestrian safety.
+  - Should obey posted speed limits if navigating roadway.
+  - Treat barriers/fences as static obstacles unless explicitly allowed to bypass.
+  - Monitor for sudden movements from vehicles or pedestrians near barriers.
+  - Use lighting cues to adjust sensor sensitivity (e.g., IR or night vision mode if needed).
+
+---
+
+**Summary for Robot Input:**
+
+> *Environment: Urban institutional campus at dusk. Clear skies, artificial lighting active. Roadway with 20 kph speed limit, marked lanes, and security barriers (“D.T.U. Security”). Pedestrians present near barriers; motorcycles moving on adjacent road. Lush vegetation including palms and flowering trees. No adverse weather. Robot should navigate cautiously, respect barriers, monitor human and vehicular movement, and prepare for potential low-light operation.*
+
+This context enables the robot to make informed decisions about path planning, obstacle avoidance, social navigation, and sensor calibration based on real-world conditions.",True,"[{""title"": ""Getting Around & Campus Safety | Life at SRM - SRMIST"", ""uri"": ""https://www.srmist.edu.in/life-at-srm/getting-around-campus-safety/""}, {""title"": ""Facilities and Operations | Life at SRM - SRMIST"", ""uri"": ""https://www.srmist.edu.in/life-at-srm/facilities-and-operations/""}, {""title"": ""Environmental Management System | - SRMIST"", ""uri"": ""https://www.srmist.edu.in/environmental-management-system/""}]",[],nvidia/nemotron-3.5-super-vl:free,qwen/qwen3.8-27b,False,False,436896,433920,"{""scene"": [1831, 1040, null], ""gemini"": [3639, 546, null], ""tts_chars"": 99}",GROQ_API_KEY1,openrouter,OpenRouter web plugin,,,2,1,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T114005-bfe3d6,T1B-P03-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-nemotron-qwenscene-v1,2026-12-27T11:42:49.014166+00:00,20261227T114005-bfe3d6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.0,P03,T1A-H005,S10,en,campus,handsfree,False,synthetic,en,Which building houses the University Central Library?,The University Administrative Building / Block,192535548.910319,192536630.874317,192537294.538811,,192543903.596881,192544851.387797,192559385.682144,2026-12-27T11:42:25.176768+00:00,2026-12-27T11:42:26.258731+00:00,2026-12-27T11:42:26.922395+00:00,,2026-12-27T11:42:33.531454+00:00,2026-12-27T11:42:34.479245+00:00,2026-12-27T11:42:49.013537+00:00,1078.81,663.22,,6220.22,499.85,432.28,436.28,14534.29,493.12,9302.48,23836.77,9325.15,428.21,320.0,Which building houses the university central library?,eng,"University Building (UB Block), also known as the University Administrative Block.","The University Building (UB Block), also called the University Administrative Block, is the main hub for campus administration. It houses the offices of senior officials, key academic departments, and student services, serving as the central point for university operations.",,True,"[{""title"": ""YEARLY STATUS REPORT - 2023-2024"", ""uri"": ""https://webstor.srmist.edu.in/web_assets/downloads/2025/aqar-23-24-srmist.pdf""}, {""title"": ""SELF STUDY REPORT"", ""uri"": ""https://webstor.srmist.edu.in/web_assets/downloads/2024/ssr-4th-cycle-accreditation.pdf""}, {""title"": ""HANDBOOK 2025 - 2026"", ""uri"": ""https://webstor.srmist.edu.in/web_assets/downloads/2025/hand-book-2025-26.pdf""}]",[],nvidia/nemotron-3.5-super-vl:free,,False,False,725520,721920,"{""scene"": [null, null, null], ""gemini"": [1273, 187, null], ""tts_chars"": 274}",GROQ_API_KEY2,openrouter,OpenRouter web plugin,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success

@@ -1,0 +1,305 @@
+{
+ "note": "Negatives include words containing trigger substrings (first, bird, their, kilobyte, Othello, standby).",
+ "utterances": [
+  {
+   "question_id": "A01",
+   "text": "Hello Eva, how are you?",
+   "polarity": "positive",
+   "expected_action": "hello"
+  },
+  {
+   "question_id": "A02",
+   "text": "Hello, nice to meet you",
+   "polarity": "positive",
+   "expected_action": "hello"
+  },
+  {
+   "question_id": "A03",
+   "text": "Well hello there",
+   "polarity": "positive",
+   "expected_action": "hello"
+  },
+  {
+   "question_id": "A04",
+   "text": "Say hello to my friends",
+   "polarity": "positive",
+   "expected_action": "hello"
+  },
+  {
+   "question_id": "A05",
+   "text": "Hello, can you hear me?",
+   "polarity": "positive",
+   "expected_action": "hello"
+  },
+  {
+   "question_id": "A06",
+   "text": "Hello, good morning",
+   "polarity": "positive",
+   "expected_action": "hello"
+  },
+  {
+   "question_id": "A07",
+   "text": "Bye Eva, see you tomorrow",
+   "polarity": "positive",
+   "expected_action": "bye"
+  },
+  {
+   "question_id": "A08",
+   "text": "Okay bye",
+   "polarity": "positive",
+   "expected_action": "bye"
+  },
+  {
+   "question_id": "A09",
+   "text": "Goodbye and thank you",
+   "polarity": "positive",
+   "expected_action": "bye"
+  },
+  {
+   "question_id": "A10",
+   "text": "Bye bye",
+   "polarity": "positive",
+   "expected_action": "bye"
+  },
+  {
+   "question_id": "A11",
+   "text": "Thanks for the help, bye",
+   "polarity": "positive",
+   "expected_action": "bye"
+  },
+  {
+   "question_id": "A12",
+   "text": "I have to go now, bye",
+   "polarity": "positive",
+   "expected_action": "bye"
+  },
+  {
+   "question_id": "A13",
+   "text": "Can you do a handshake?",
+   "polarity": "positive",
+   "expected_action": "handshake"
+  },
+  {
+   "question_id": "A14",
+   "text": "Give me a handshake",
+   "polarity": "positive",
+   "expected_action": "handshake"
+  },
+  {
+   "question_id": "A15",
+   "text": "I want a handshake please",
+   "polarity": "positive",
+   "expected_action": "handshake"
+  },
+  {
+   "question_id": "A16",
+   "text": "Let's do a handshake",
+   "polarity": "positive",
+   "expected_action": "handshake"
+  },
+  {
+   "question_id": "A17",
+   "text": "Handshake with my professor",
+   "polarity": "positive",
+   "expected_action": "handshake"
+  },
+  {
+   "question_id": "A18",
+   "text": "How about a handshake?",
+   "polarity": "positive",
+   "expected_action": "handshake"
+  },
+  {
+   "question_id": "A19",
+   "text": "Take me to the admission office",
+   "polarity": "positive",
+   "expected_action": "place:admission"
+  },
+  {
+   "question_id": "A20",
+   "text": "Where is the admissions block?",
+   "polarity": "positive",
+   "expected_action": "place:admission"
+  },
+  {
+   "question_id": "A21",
+   "text": "How do I apply for a course here?",
+   "polarity": "positive",
+   "expected_action": "place:admission"
+  },
+  {
+   "question_id": "A22",
+   "text": "I want to enroll in the university",
+   "polarity": "positive",
+   "expected_action": "place:admission"
+  },
+  {
+   "question_id": "A23",
+   "text": "Guide me to the enrollment desk",
+   "polarity": "positive",
+   "expected_action": "place:admission"
+  },
+  {
+   "question_id": "A24",
+   "text": "Please show me the way to admissions",
+   "polarity": "positive",
+   "expected_action": "place:admission"
+  },
+  {
+   "question_id": "A25",
+   "text": "Take me to international relations",
+   "polarity": "positive",
+   "expected_action": "place:IR"
+  },
+  {
+   "question_id": "A26",
+   "text": "Where is the IR office?",
+   "polarity": "positive",
+   "expected_action": "place:IR"
+  },
+  {
+   "question_id": "A27",
+   "text": "Guide me to the international relations department",
+   "polarity": "positive",
+   "expected_action": "place:IR"
+  },
+  {
+   "question_id": "A28",
+   "text": "I need to visit the IR block",
+   "polarity": "positive",
+   "expected_action": "place:IR"
+  },
+  {
+   "question_id": "A29",
+   "text": "Where can I find the foreign affairs office?",
+   "polarity": "positive",
+   "expected_action": "place:IR"
+  },
+  {
+   "question_id": "A30",
+   "text": "Please lead me to IR",
+   "polarity": "positive",
+   "expected_action": "place:IR"
+  },
+  {
+   "question_id": "A31",
+   "text": "What is the weather today?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A32",
+   "text": "Tell me about the first president of India",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A33",
+   "text": "Which bird is the national bird?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A34",
+   "text": "When is your birthday?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A35",
+   "text": "How many bytes are in a kilobyte?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A36",
+   "text": "Who won the third match?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A37",
+   "text": "What do students do in their free time?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A38",
+   "text": "Shake the bottle before opening it",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A39",
+   "text": "How do airplanes fly?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A40",
+   "text": "What is an Othello board game?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A41",
+   "text": "Explain virtual reality to me",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A42",
+   "text": "Who directed that movie?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A43",
+   "text": "What are the hostel rules?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A44",
+   "text": "Is the library open now?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A45",
+   "text": "Tell me a joke",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A46",
+   "text": "What is your name?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A47",
+   "text": "Who is the dean?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A48",
+   "text": "Describe the solar system",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A49",
+   "text": "How does a circuit work?",
+   "polarity": "negative",
+   "expected_action": "none"
+  },
+  {
+   "question_id": "A50",
+   "text": "What is standby mode?",
+   "polarity": "negative",
+   "expected_action": "none"
+  }
+ ]
+}

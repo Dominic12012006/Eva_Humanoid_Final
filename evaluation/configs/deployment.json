@@ -1,0 +1,22 @@
+{
+  "configuration_id": "eva-alt-gptoss120b-flashlite-v1",
+  "wake_word": "assistant",
+  "scene_enabled": true,
+  "murf_chunk_adapter": true,
+  "mic_device": "system default (production index 25 does not exist on the laptop)",
+  "ros_domain_id": 77,
+  "ros_localhost_only": true,
+  "models": {
+    "wake_asr": "Google Web Speech API via SpeechRecognition.recognize_google (en-US default)",
+    "command_asr": "scribe_v1",
+    "classifier": "groq/openai/gpt-oss-120b (deployed: llama-3.3-70b-versatile, retired)",
+    "summarizer": "groq/openai/gpt-oss-120b (deployed: llama-3.3-70b-versatile, retired)",
+    "scene": "gemini-3-flash-preview",
+    "answer": "gemini-2.5-flash-lite (deployed: gemini-2.5-flash; its Search grounding needs billing)",
+    "answer_tools": [
+      "google_search"
+    ],
+    "tts": "murf FALCON / voice Anisha / region IN / 24 kHz PCM"
+  },
+  "alternative_configuration": "Two replaced models: gpt-oss-120b for the retired llama-3.3-70b-versatile, and gemini-2.5-flash-lite for gemini-2.5-flash. Prompts, tools and code path are as deployed."
+}

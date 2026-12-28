@@ -1,0 +1,11 @@
+﻿population,stage,trials,failed,n,median_ms,p90_ms,max_ms
+all,asr_ms,20,2,18,1598.7,1918.8,2117.8
+all,classifier_ms,20,2,18,432.7,596.9,742.1
+all,scene_ms,20,2,18,1616.1,2625.2,2926.5
+all,gemini_ms,20,2,18,1812.7,4262.5,6721.0
+all,summarize_ms,20,2,12,576.2,811.3,919.1
+all,tts_first_chunk_ms,20,2,18,319.1,453.3,499.5
+all,tts_to_playback_ms,20,2,18,319.5,453.8,499.6
+all,playback_ms,20,2,18,5332.8,11727.4,17255.4
+all,e2e_t0_t5_ms,20,2,18,6417.0,9303.7,12426.3
+all,total_t0_t6_ms,20,2,18,13423.4,18969.8,24575.5

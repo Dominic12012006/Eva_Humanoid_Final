@@ -1,0 +1,282 @@
+﻿experiment_id,run_id,trial_id,git_commit,configuration_id,timestamp_utc,session_id,classifier_model,summarizer_model,asr_model,tts_model,load_avg_1m,pair_id,matched_t1a_trial,question_id,input_language,question_type,input_mode,scene_enabled,audio_source,speaker,selected_output_language,reference_transcript,expected_answer,t0,t1,t2,t3,t4,t5,t6,t0_utc,t1_utc,t2_utc,t3_utc,t4_utc,t5_utc,t6_utc,asr_ms,classifier_ms,scene_ms,gemini_ms,summarize_ms,tts_first_chunk_ms,tts_to_playback_ms,playback_ms,wake_asr_ms,e2e_t0_t5_ms,total_t0_t6_ms,speech_file_end_to_t5_ms,talking_published_before_playback_ms,playback_output_latency_ms,asr_transcript,asr_language_code,generated_answer,spoken_text,scene_description,search_grounding_used,retrieved_sources,search_queries,llm_model,scene_model,rag_used,image_flag,tts_bytes,tts_bytes_kept,usage,groq_answer_key_slot,groq_key_slot,answer_backend,search_tool,error_type,error_message,wake_attempts,retry_count,detected_output_language,detected_spoken_text_language,scene_source,status
+T1,20261227T195353-622b33,T1B-P01-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:54:16.496160+00:00,20261227T195353-622b33,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.3,P01,T1A-H003,S04,en,general,handsfree,True,human,P1,en,Who wrote the Indian national anthem?,Rabindranath Tagore,222038179.468015,222039978.205044,222040422.709212,222041326.535513,222041909.0472,222042572.277883,222046867.923769,2026-12-27T19:54:07.807323+00:00,2026-12-27T19:54:09.606059+00:00,2026-12-27T19:54:10.050565+00:00,2026-12-27T19:54:10.954389+00:00,2026-12-27T19:54:11.536901+00:00,2026-12-27T19:54:12.200132+00:00,2026-12-27T19:54:16.495778+00:00,1798.22,444.31,770.18,562.28,478.54,182.21,182.74,4295.65,347.75,4392.81,8688.46,4996.2,177.72,320.0,Who wrote the Indian National Anthem?,eng,Rabindranath Tagore wrote the Indian National Anthem.,"Yes, Rabindranath Tagore composed India’s national anthem, “Jana Gana Mana.”","{
+""environment"": ""outdoor"",
+""weather"": ""clear_sky"",
+""time"": ""dusk_or_tropical_lighting"",
+""lighting_conditions"": [
+""artificial_street_lights_on"",
+""ambient_dusk_glow""
+],
+""visible_objects"": [
+""street_lamps"",
+""trees"",
+""palm_trees"",
+""fencing_barriers"",
+""speed_limit_sign"",
+""pedestrians"",
+""pole""
+],
+""scene_type"": ""urban_park_or_campus_perimeter""
+}",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,228672,226560,"{""scene"": [1831, 120, null], ""gemini"": [764, 73, null], ""tts_chars"": 76}",GROQ_API_KEY2,GROQ_API_KEY1,groq,Groq browser_search,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195353-622b33,T1B-P01-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:54:47.531524+00:00,20261227T195353-622b33,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.3,P01,T1A-H003,S04,en,general,handsfree,False,human,P1,en,Who wrote the Indian national anthem?,Rabindranath Tagore,222053412.37916,222054481.97842,222054860.912073,,222055505.95014,222056325.728556,222077903.289153,2026-12-27T19:54:23.040234+00:00,2026-12-27T19:54:24.109833+00:00,2026-12-27T19:54:24.488766+00:00,,2026-12-27T19:54:25.133804+00:00,2026-12-27T19:54:25.953582+00:00,2026-12-27T19:54:47.531143+00:00,1069.02,378.75,,512.25,655.23,162.21,162.58,21577.56,355.4,2913.35,24490.91,3515.88,159.96,320.0,Who wrote the Indian National Anthem?,eng,Rabindranath Tagore.,"Rabindranath Tagore (1861‑1941) was an Indian poet, musician and philosopher who reshaped Bengali literature and music. He became the first non‑European to win the Nobel Prize in Literature in 1913 for his collection *Gitanjali*. His works explore universal themes of humanity, nature, and spirituality, and his legacy endures worldwide.",,False,[],[],openai/gpt-oss-120b,,False,False,1063632,1059840,"{""scene"": [null, null, null], ""gemini"": [663, 65, null], ""tts_chars"": 337}",GROQ_API_KEY3,GROQ_API_KEY2,groq,Groq browser_search,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195353-622b33,T1B-P02-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:55:00.969806+00:00,20261227T195353-622b33,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.2,P02,T1A-H021,S02,en,general,handsfree,False,human,P2,en,How many days are there in a leap year?,366,222086084.481256,222087367.270369,222087787.313772,,222088390.739113,222088808.398526,222091341.577118,2026-12-27T19:54:55.712336+00:00,2026-12-27T19:54:56.995124+00:00,2026-12-27T19:54:57.415167+00:00,,2026-12-27T19:54:58.018593+00:00,2026-12-27T19:54:58.436252+00:00,2026-12-27T19:55:00.969431+00:00,1282.32,419.85,,474.39,240.4,174.92,175.22,2533.18,471.61,2723.92,5257.1,1949.24,170.92,320.0,How many days are there in leap year?,eng,A leap year has 366 days.,A leap year consists of 366 days.,,False,[],[],openai/gpt-oss-120b,,False,False,149616,145920,"{""scene"": [null, null, null], ""gemini"": [667, 61, null], ""tts_chars"": 33}",GROQ_API_KEY4,GROQ_API_KEY3,groq,Groq browser_search,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195353-622b33,T1B-P02-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:55:16.453852+00:00,20261227T195353-622b33,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.6,P02,T1A-H021,S02,en,general,handsfree,True,human,P2,en,How many days are there in a leap year?,366,222099671.632841,222100731.404856,222101101.886092,222103859.115327,222104237.15018,222104607.195765,222106824.989472,2026-12-27T19:55:09.299488+00:00,2026-12-27T19:55:10.359259+00:00,2026-12-27T19:55:10.729740+00:00,2026-12-27T19:55:13.486970+00:00,2026-12-27T19:55:13.865004+00:00,2026-12-27T19:55:14.235049+00:00,2026-12-27T19:55:16.452843+00:00,1059.17,370.31,2629.02,377.94,217.12,149.97,150.71,2217.79,372.15,4935.56,7153.36,4416.82,148.07,320.0,How many days are there in leap year?,eng,A leap year has 366 days.,A leap year contains 366 days.,"Based on the provided images, here is a general environmental context suitable for input to a humanoid robot:
+
+---
+
+**Environmental Context for Humanoid Robot Navigation & Interaction**
+
+**1. Time & Lighting Conditions:**
+- **Time of Day:** Dusk or early evening (sky is clear blue with fading daylight; streetlights are illuminated).
+- **Illumination:** Artificial lighting from multiple ornamental street lamps (double-head, curved poles) is active. Lights cast warm yellow glow on pavement and barriers. Natural ambient light is low but sufficient for visibility without full darkness.
+- **Visibility:** Good overall visibility. Shadows are long but not obstructive. No fog, rain, or snow. Dry ground conditions.
+
+**2. Location & Infrastructure:**
+- **Setting:** Urban roadside near institutional or restricted area (indicated by “D.T.U. SECURITY” barriers — likely Delhi Technological University or similar).
+- **Road Type:** Paved asphalt road with marked crosswalks (zebra stripes visible in some frames).
+- **Traffic Control Elements:**
+  - Yellow plastic traffic barriers labeled “D.T.U. SECURITY” and “SPEED LIMIT 20 K.M.P.H.”
+  - Metal mesh fencing attached to barriers, forming temporary enclosures or pedestrian channels.
+  - Traffic signs: Red triangular “No Horn” sign visible in distance.
+  - Hindi text on barriers (“डी.टी.यू. सुरक्षा”) indicating high-security zone.
+- **Pedestrian Pathways:** Defined walking areas behind barriers; people seen walking through gated sections.
+
+**3. Dynamic Entities Present:**
+- **Vehicles:**
+  - Motorbike moving left-to-right in foreground (motion blur indicates speed ~moderate).
+  - No cars directly visible in immediate path, but road is open for vehicular traffic.
+- **Pedestrians:**
+  - At least 3 individuals visible:
+    - One person with backpack walking away from camera through fenced area.
+    - One woman in white top standing near barrier, looking at phone.
+    - Another partially visible person near right edge.
+  - Pedestrians are moving slowly, not rushing. Some appear to be using mobile devices.
+- **Animals:** None visible.
+
+**4. Vegetation & Natural Elements:**
+- **Trees:** Mature trees with dense foliage line both sides of the road. Includes palm trees and broadleaf species.
+- **Flora:** Purple flowering tree branches visible overhead (possibly Bauhinia or similar). Well-maintained shrubs along kerbs.
+- **Sky:** Clear, gradient blue — no clouds detected. Favorable for outdoor activities.
+
+**5. Safety & Behavioral Cues:**
+- **Speed Zone:** Explicitly marked 20 km/h limit — robot should anticipate slower vehicle speeds.
+- **Security Zone:** Barriers and signage indicate controlled access — robot should avoid entering restricted areas unless authorized.
+- **Pedestrian Behavior:** People are calm, walking at normal pace, some distracted by phones — robot should maintain safe distance and be prepared for sudden stops or turns.
+- **Vehicle Behavior:** Motorbike is moving but not aggressively; likely following speed limit. No honking observed.
+
+**6. Environmental Hazards / Considerations:**
+- **Slippery Surfaces:** None detected — dry pavement.
+- **Obstacles:** Fixed barriers and fences define boundaries — robot must plan around them.
+- **Light Glare:** Streetlights may cause local glare on sensors at close range — recommend adaptive exposure control.
+- **Noise Level:** Likely moderate — motorbike engine sound present, but no loud construction or crowd noise.
+
+**7. Contextual Inference:**
+- This appears to be a main entrance/exit corridor to a university campus during non-peak hours.
+- Security presence is implied by barriers and signage — robot should behave respectfully, avoid loitering, and comply with posted rules.
+- Ideal for testing navigation in mixed-use zones (vehicles + pedestrians + fixed obstacles) under twilight lighting.
+
+---
+
+**Summary for Robot Controller:**
+
+> *You are navigating a calm, well-lit urban street at dusk near a secured university campus. Maintain low speed (<20 km/h equivalent), yield to pedestrians crossing or walking near barriers, respect no-horn zones, and stay within demarcated pathways. Be mindful of temporary fencing and signage. Lighting is adequate but watch for shadows and glare from streetlamps. No immediate hazards — proceed with cautious awareness of dynamic agents (motorbikes, pedestrians).*
+
+--- 
+
+This description provides sufficient spatial, temporal, social, and safety cues for autonomous decision-making in this environment.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,133536,130560,"{""scene"": [1831, 971, null], ""gemini"": [1587, 54, null], ""tts_chars"": 30}",GROQ_API_KEY,GROQ_API_KEY4,groq,Groq browser_search,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195353-622b33,T1B-P03-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:55:38.915336+00:00,20261227T195353-622b33,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.6,P03,T1A-H005,S10,en,campus,handsfree,False,human,P1,en,Which building houses the University Central Library?,The University Administrative Building / Block,222114586.783674,222116159.432519,222116795.9368,,222119357.302947,222120356.662764,222129287.083933,2026-12-27T19:55:24.214639+00:00,2026-12-27T19:55:25.787287+00:00,2026-12-27T19:55:26.423791+00:00,,2026-12-27T19:55:28.985157+00:00,2026-12-27T19:55:29.984516+00:00,2026-12-27T19:55:38.914940+00:00,1572.11,636.31,,2429.28,587.7,409.19,409.64,8930.42,518.92,5769.88,14700.3,6326.61,401.23,320.0,Which building houses the university central library?,eng,"The university central library is located in the iconic University Building (UB Block), the 15‑storey University Administrative Block on the SRMIST campus.【2†L100-L102】【2†L111-L112】","The university’s central library is housed in the iconic University Building (UB Block), the 15‑storey University Administrative Block on the SRMIST campus.",,True,"[""{\""cursor\"": 0, \""id\"": 0}"", ""{\""cursor\"": 1, \""loc\"": 96}""]","[""{\""query\"": \""SRM University central library building name\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,,False,True,456048,453120,"{""scene"": [null, null, null], ""gemini"": [10068, 320, null], ""tts_chars"": 156}",GROQ_API_KEY1,GROQ_API_KEY,groq,Groq browser_search,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195353-622b33,T1B-P03-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:55:58.561670+00:00,20261227T195353-622b33,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.5,P03,T1A-H005,S10,en,campus,handsfree,True,human,P1,en,Which building houses the University Central Library?,The University Administrative Building / Block,222136890.006985,222138584.805668,222139063.069964,222141234.824194,222143294.495924,222144317.951176,222148933.476727,2026-12-27T19:55:46.517862+00:00,2026-12-27T19:55:48.212660+00:00,2026-12-27T19:55:48.690924+00:00,2026-12-27T19:55:50.862678+00:00,2026-12-27T19:55:52.922350+00:00,2026-12-27T19:55:53.945805+00:00,2026-12-27T19:55:58.561331+00:00,1694.29,478.08,2038.21,2059.57,611.94,408.95,409.47,4615.53,336.68,7427.94,12043.47,7985.05,407.74,320.0,Which building houses the university central library?,eng,The university central library is housed in the University Building (UB Block).,"The central university library is located in the University Building, also called the UB Block.","Based on the provided images, here is a general environmental context structured as input for a humanoid robot. The environment is depicted during twilight or early evening, with artificial lighting active.
+
+**Environmental Context for Humanoid Robot:**
+
+- **Time of Day & Lighting:**
+  - Twilight/dusk phase; sky shows gradient from pale blue to darker tones.
+  - Artificial streetlights (dual-head poles) and security barrier lights are illuminated.
+  - Ambient light is low; robot should rely on its own sensors (cameras, LiDAR, IR) augmented by visible artificial lighting.
+
+- **Location Type:**
+  - Urban or semi-urban roadway adjacent to a secured institution.
+  - Likely near Delhi Technological University (DTU), as indicated by “D.T.U. SECURITY” barriers.
+  - Road has painted crosswalks, curbs with black-and-white stripes, and traffic signage.
+
+- **Traffic & Movement:**
+  - Active vehicular traffic: at least one motorcycle in motion (blurred in image), suggesting moderate flow.
+  - Pedestrians present: two individuals walking near the barrier (one with backpack), one standing farther away.
+  - No immediate signs of heavy congestion, but caution required due to mixed traffic.
+
+- **Infrastructure & Barriers:**
+  - Yellow plastic security barriers with red reflective stripes labeled “D.T.U. SECURITY”, “SPEED LIMIT 20 K.M./H.R.”, and Hindi text (“डी.टी.यू. सुरक्षा”).
+  - Metal mesh fencing atop barriers for pedestrian control.
+  - Street furniture: decorative lampposts, traffic signs (including triangular warning sign with hand symbol — likely “Stop” or “Caution”), directional boards.
+  - Curved road ahead with visible lane markings.
+
+- **Vegetation & Landscape:**
+  - Dense tree canopy overhead and along roadside — tall deciduous trees and palm trees.
+  - Manicured shrubs and small trees lining the curb.
+  - Some purple flowering vines visible on upper branches (possibly Jacaranda or similar).
+  - Greenery provides partial shade but does not obstruct visibility significantly.
+
+- **Safety & Compliance Notes:**
+  - Speed limit explicitly marked: 20 km/h — robot must comply if operating on this road.
+  - Presence of security barriers indicates restricted access zone; robot should not attempt to breach unless authorized.
+  - Pedestrian crossings marked — robot must yield and scan for jaywalking or unexpected movement.
+  - Reflective surfaces on barriers aid night navigation but may cause sensor glare — calibrate camera exposure accordingly.
+
+- **Sensor Considerations:**
+  - Use wide-angle vision for scene understanding; focus on moving objects (vehicles, pedestrians).
+  - Employ thermal or infrared to detect hidden movement in shadows under trees.
+  - Audio sensors useful for detecting approaching vehicles (motorcycles have distinct sound signatures).
+  - GPS mapping should account for GPS multipath errors near tall trees and metal structures.
+
+- **Potential Hazards:**
+  - Low-light conditions reduce contrast for object detection.
+  - Blurred vehicle suggests motion blur — robot should use temporal fusion (e.g., optical flow) to track fast-moving objects.
+  - Pedestrians may be distracted (e.g., looking at phone) — increased collision risk.
+  - Uneven terrain possible near curbs or under tree roots — ensure balance and gait adaptation.
+
+- **Operational Advice:**
+  - Proceed at ≤ 20 km/h.
+  - Maintain safe distance from barriers and pedestrians.
+  - Constantly update obstacle map; prioritize human and vehicle trajectories.
+  - If stationary, face forward to monitor road activity; if moving, use predictive path planning around dynamic obstacles.
+
+This environment requires cautious, sensor-fused navigation with emphasis on pedestrian safety, speed compliance, and adaptation to low-light and vegetated urban settings.
+
+---  
+*Note: All observations derived from visual data across multiple frames; no audio or olfactory inputs available.*",True,"[""{\""cursor\"": 0, \""id\"": 0}""]","[""{\""query\"": \""SRMIST KTR University central library building\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,244656,241920,"{""scene"": [1831, 845, null], ""gemini"": [7551, 217, null], ""tts_chars"": 95}",GROQ_API_KEY2,GROQ_API_KEY1,groq,Groq browser_search,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195353-622b33,T1B-P05-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:56:22.663308+00:00,20261227T195353-622b33,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.4,P05,T1A-H016,S12,en,handbook,handsfree,True,human,P3,en,How many books can an undergraduate student borrow from the library?,3 books (15 days); 2 more with CGPA of 8.5 or higher,222156351.836399,222157775.79522,222158065.35059,222160350.954525,222163554.679101,222164412.474156,222173035.105757,2026-12-27T19:56:05.979691+00:00,2026-12-27T19:56:07.403650+00:00,2026-12-27T19:56:07.693204+00:00,2026-12-27T19:56:09.978809+00:00,2026-12-27T19:56:13.182533+00:00,2026-12-27T19:56:14.040328+00:00,2026-12-27T19:56:22.662960+00:00,1423.46,289.36,2169.03,3203.61,524.35,330.63,331.08,8622.63,342.42,8060.64,16683.27,8292.74,328.82,320.0,How many books can an undergraduate student borrow from the library?,eng,"An undergraduate student may borrow **3 books** (loan period = 15 days).  
+If the student has a CGPA ≥ 8.5, the library issues **2 additional books**, allowing up to **5 books** in total【2†L278-L281】【2†L282-L283】.","Undergraduate students may borrow 3 books for 15 days.  
+If their CGPA is 8.5 or higher, they receive 2 extra books, allowing a total of 5 books.","Based on the provided images, here is a general environmental context suitable for input into a humanoid robot’s perception and navigation system:
+
+—
+
+**ENVIRONMENTAL CONTEXT FOR HUMANOID ROBOT**
+
+**1. Time & Lighting Conditions:**
+- Dusk or early evening (twilight). Sky is clear with soft blue gradient.
+- Artificial lighting active: Streetlights are illuminated (warm white/yellow glow), providing ambient illumination.
+- Natural light diminishing — robot should rely more on artificial lighting and its own sensors.
+
+**2. Location Type:**
+- Urban/semi-urban roadway adjacent to a landscaped green area (trees, shrubs, palm trees).
+- Likely near an institutional or secured facility — indicated by “D.T.U. SECURITY” barriers (possibly Delhi Technological University).
+- Pedestrian crossing (zebra crossing) visible in background.
+
+**3. Road Infrastructure:**
+- Paved asphalt road with painted lane markings and crosswalks.
+- Temporary traffic control measures present: Yellow plastic barriers labeled “D.T.U. SECURITY” and “SPEED LIMIT 20 KM/H”.
+- Metal mesh fencing/railings installed along roadside — possibly for pedestrian safety or construction zone demarcation.
+- Traffic signs visible: Red triangular warning sign (likely “Children Ahead” or “Pedestrian Crossing”), and Hindi text (“पी.टी.यू. सुरक्षा” = P.T.U./D.T.U. Security).
+
+**4. Dynamic Objects & Agents:**
+- Motorbike passing at speed (motion blur indicates movement) — robot must detect and predict trajectory.
+- Pedestrians present: One person walking with backpack near fence; another standing nearby. Robot should maintain social distance and yield if necessary.
+- No visible vehicles other than the motorbike in immediate vicinity.
+
+**5. Vegetation & Environment:**
+- Dense tree canopy overhead and alongside road — potential occlusion of sky or distant objects.
+- Well-maintained landscaping: trimmed bushes, palm trees, flowering plants (purple blossoms visible).
+- Possible wind-induced foliage movement — could affect visual tracking or sensor noise.
+
+**6. Safety & Compliance Notes:**
+- Enforced speed limit: 20 km/h — robot should operate within this if moving on road.
+- Barriers indicate restricted or controlled access zone — robot should not attempt to cross without authorization.
+- Presence of security personnel/barriers implies heightened caution required.
+
+**7. Sensor Implications for Robot:**
+- Visual sensors should account for low-light conditions + glare from streetlights.
+- LiDAR/camera fusion recommended due to mixed static/dynamic objects and partial occlusions from trees/barriers.
+- Audio sensors may pick up engine sounds from passing vehicles or ambient crowd noise.
+- Navigation system should map temporary barriers as hard obstacles and respect marked pedestrian zones.
+
+**8. Cultural/Linguistic Context:**
+- Text in Hindi present — robot’s NLP or signage recognition module should support Devanagari script.
+- Local regulations implied (e.g., speed limits, barrier placement) — robot should comply with local norms even if not explicitly understood.
+
+—
+
+**Summary Input for Robot:**
+
+> *You are in a dusk-lit urban roadside environment near D.T.U., with active streetlights, dense vegetation, and temporary security barriers enforcing a 20 km/h speed limit. A motorbike is moving laterally across your field of view; pedestrians are present near the fence. Maintain awareness of dynamic traffic, avoid barriers, respect pedestrian crossings, and operate at reduced speed. Prepare for variable lighting and possible occlusions from foliage. Interpret Hindi signage for compliance. Prioritize safety around humans and moving vehicles.*
+
+—
+
+This context allows the humanoid robot to adapt its behavior, sensing priorities, and decision-making logic to the real-world scene depicted.",True,"[""{\""cursor\"": 0, \""id\"": 0}"", ""{\""cursor\"": 1, \""loc\"": 270}""]","[""{\""query\"": \""SRMIST KTR University library borrowing limit undergraduate student\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,439488,437760,"{""scene"": [1831, 796, null], ""gemini"": [19251, 372, null], ""tts_chars"": 145}",GROQ_API_KEY3,GROQ_API_KEY2,groq,Groq browser_search,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195642-c06f95,T1B-P05-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:57:10.613613+00:00,20261227T195642-c06f95,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.6,P05,T1A-H016,S12,en,handbook,handsfree,False,human,P3,en,How many books can an undergraduate student borrow from the library?,3 books (15 days); 2 more with CGPA of 8.5 or higher,222208167.175866,222209711.367744,222210177.478903,,222212926.809971,222213487.358804,222220985.426098,2026-12-27T19:56:57.795030+00:00,2026-12-27T19:56:59.339222+00:00,2026-12-27T19:56:59.805334+00:00,,2026-12-27T19:57:02.554664+00:00,2026-12-27T19:57:03.115212+00:00,2026-12-27T19:57:10.613281+00:00,1543.68,465.91,,2581.34,374.81,182.92,183.52,7498.07,456.45,5320.18,12818.25,5552.01,178.17,320.0,How many books can an undergraduate student borrow from the library?,eng,An undergraduate student may borrow **3 books** for a period of 15 days. Students with a CGPA of 8.5 or higher are eligible for **2 additional books**.【2†L276-L281】【2†L282-L283】,"Undergraduate students can check out three books for 15 days. If a student’s CGPA is 8.5 or higher, they may borrow two additional books.",,True,"[""{\""cursor\"": 0, \""id\"": 0}"", ""{\""cursor\"": 1, \""loc\"": 270}""]","[""{\""query\"": \""SRMIST KTR University library borrowing limit undergraduate\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,,False,False,380160,380160,"{""scene"": [null, null, null], ""gemini"": [16384, 322, null], ""tts_chars"": 137}",GROQ_API_KEY1,GROQ_API_KEY,groq,Groq browser_search,,,1,0,eng,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195642-c06f95,T1B-P07-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:57:24.380486+00:00,20261227T195642-c06f95,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.5,P07,T1A-H007,S05,hi,general,handsfree,False,human,P2,hi,दुनिया का सबसे बड़ा महासागर कौन सा है?,Pacific Ocean,222229327.387759,222230817.690789,222231033.644655,,222231702.25072,222232533.110731,222234751.970393,2026-12-27T19:57:18.955243+00:00,2026-12-27T19:57:20.445545+00:00,2026-12-27T19:57:20.661499+00:00,,2026-12-27T19:57:21.330105+00:00,2026-12-27T19:57:22.160966+00:00,2026-12-27T19:57:24.379824+00:00,1489.58,215.75,,544.85,662.49,165.4,166.34,2218.86,450.06,3205.72,5424.58,3155.42,163.13,320.0,दुनिया का सबसे बड़ा महासागर कौन सा है?,eng,पैसिफ़िक महासागर दुनिया का सबसे बड़ा महासागर है।,पैसिफ़िक महासागर विश्व का सबसे बड़ा समुद्र है।,,False,[],[],openai/gpt-oss-120b,,False,False,131472,130560,"{""scene"": [null, null, null], ""gemini"": [669, 88, null], ""tts_chars"": 46}",GROQ_API_KEY2,GROQ_API_KEY1,groq,Groq browser_search,,,1,0,hin,hin,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195642-c06f95,T1B-P07-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:57:49.715129+00:00,20261227T195642-c06f95,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.5,P07,T1A-H007,S05,hi,general,handsfree,True,human,P2,hi,दुनिया का सबसे बड़ा महासागर कौन सा है?,Pacific Ocean,222243147.362271,222244887.645527,222245316.399167,222246933.231301,222247241.841195,222247947.060083,222260086.956354,2026-12-27T19:57:32.775218+00:00,2026-12-27T19:57:34.515500+00:00,2026-12-27T19:57:34.944254+00:00,2026-12-27T19:57:36.561086+00:00,2026-12-27T19:57:36.869695+00:00,2026-12-27T19:57:37.574916+00:00,2026-12-27T19:57:49.714811+00:00,1739.24,428.57,1494.1,308.45,524.05,177.67,179.14,12139.9,478.39,4799.7,16939.59,4750.66,176.41,320.0,दुनिया का सबसे बड़ा महासागर कौन सा है?,eng,पैसिफिक महासागर दुनिया का सबसे बड़ा महासागर है।,"पैसिफिक महासागर वास्तव में दुनिया का सबसे बड़ा महासागर है, लगभग 63 मिलियन वर्ग मील (163 मिलियन वर्ग किमी) क्षेत्रफल के साथ, जो पृथ्वी की सतह के लगभग एक‑तीहाई हिस्सा घेरता है।","{
+    ""overall_setting"": ""semi-urban road intersection during twilight, with active traffic and pedestrian activity near a secured area"",
+    ""sky_and_lighting"": ""clear blue sky transitioning into dusk; streetlights are on, casting warm yellow glow; ambient light is low but sufficient for visibility"",
+    ""vegetation"": ""dense trees with broad canopies line the roadside; palm trees visible in mid-ground; flowering branches (possibly jacaranda) hang from upper right; lush green shrubbery and potted plants along curbs and barriers"",
+    ""road_infrastructure"": ""multi-lane paved road with white crosswalk stripes; metal mesh traffic barriers (yellow-orange with red accents) installed across lanes; warning signs mounted on barriers; traffic light pole visible; overhead electrical wires crisscross above road"",
+    ""signage"": ""prominent yellow plastic barrier signs reading 'D.T.U. SECURITY' and 'SPEED LIMIT 20 K.M.HR.'; triangular pedestrian crossing sign; Hindi text on some barriers ('डी. टी. यू. सुरक्षा'); additional informational boards in background"",
+    ""vehicles"": ""motorbike moving left-to-right in foreground (motion-blurred); no other vehicles clearly visible in motion"",
+    ""pedestrians"": ""two individuals walking rightward along barrier edge — one wearing backpack, another in white top; both appear calm and moving at normal pace; no immediate interaction with robot expected"",
+    ""barriers_and_obstacles"": ""physical security barriers block direct vehicular access to certain zones; mesh fencing restricts sidewalk access near entrance; curbs and landscaped medians divide traffic flows"",
+    ""safety_context"": ""area is under institutional security control (D.T.U. likely Delhi Technological University); speed limit enforced at 20 km/h; pedestrians using designated paths; no visible hazards like open manholes or debris"",
+    ""robot_navigation_notes"": ""maintain low speed due to 20 km/h zone; yield to pedestrians near barriers; avoid crossing double lines or entering restricted zones behind mesh fences; watch for sudden vehicle movements from adjacent lanes; use ambient lighting cues (streetlights) for spatial orientation; vegetation may obscure distant objects — rely on close-range sensors"",
+    ""atmosphere"": ""calm, orderly urban environment with institutional presence; transitional daylight suggests early evening routine; no signs of emergency or congestion""
+}",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,609744,606720,"{""scene"": [1831, 497, null], ""gemini"": [1145, 86, null], ""tts_chars"": 174}",GROQ_API_KEY4,GROQ_API_KEY2,groq,Groq browser_search,,,1,0,hin,hin,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195642-c06f95,T1B-P09-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:58:10.198602+00:00,20261227T195642-c06f95,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.4,P09,T1A-H010,S06,hi,campus,handsfree,False,human,P3,hi,कैंपस में सिटी यूनियन बैंक कहाँ है?,Near the Clock Tower,222267393.246029,222268632.250677,222269163.201266,,222272829.583558,222273869.795264,222280569.93038,2026-12-27T19:57:57.021101+00:00,2026-12-27T19:57:58.260105+00:00,2026-12-27T19:57:58.791055+00:00,,2026-12-27T19:58:02.457438+00:00,2026-12-27T19:58:03.497649+00:00,2026-12-27T19:58:10.197785+00:00,1238.47,530.76,,3536.79,699.59,338.29,338.62,6700.14,389.19,6476.55,13176.68,7311.76,335.89,320.0,Campus में City Union Bank कहाँ है?,eng,"City Union Bank कैंपस के University Building में स्थित है, पॉथेरी (SRM Nagar) के मुख्य प्रवेश द्वार के पास।","City Union Bank कैंपस के University Building में, पॉथेरी (SRM Nagar) के मुख्य प्रवेश द्वार के पास स्थित है।",,True,"[""{\""cursor\"": 0, \""id\"": 0}"", ""{\""cursor\"": 0, \""id\"": 8}"", ""{\""cursor\"": 3, \""id\"": 1}""]","[""{\""query\"": \""City Union Bank SRM University KTR campus location\"", \""topn\"": 10, \""source\"": \""news\""}"", ""{\""query\"": \""City Union Bank SRM University campus location near\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,,False,False,343680,341760,"{""scene"": [null, null, null], ""gemini"": [16956, 394, null], ""tts_chars"": 107}",GROQ_API_KEY,GROQ_API_KEY4,groq,Groq browser_search,,,1,0,hin,hin,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195642-c06f95,T1B-P09-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:58:33.176676+00:00,20261227T195642-c06f95,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.4,P09,T1A-H010,S06,hi,campus,handsfree,True,human,P3,hi,कैंपस में सिटी यूनियन बैंक कहाँ है?,Near the Clock Tower,222287893.467068,222289117.4663,222289925.987312,222291575.4753,222294333.580368,222295254.714964,222303548.34726,2026-12-27T19:58:17.521322+00:00,2026-12-27T19:58:18.745321+00:00,2026-12-27T19:58:19.553841+00:00,2026-12-27T19:58:21.203329+00:00,2026-12-27T19:58:23.961435+00:00,2026-12-27T19:58:24.882569+00:00,2026-12-27T19:58:33.176201+00:00,1223.5,808.33,1517.58,2758.01,509.34,409.15,409.67,8293.63,400.18,7361.25,15654.88,8196.67,407.4,320.0,Campus में City Union Bank कहाँ है?,eng,City Union Bank कैंपस के University Building में स्थित है। मुख्य प्रवेश द्वार से अंदर जाकर प्रशासनिक इमारत (University Building) के भीतर आप बैंक काउंटर पा सकते हैं【3†L17-L19】,City Union Bank कैंपस के University Building (प्रशासनिक इमारत) के भीतर स्थित है। मुख्य प्रवेश द्वार से अंदर जाकर आप बैंक काउंटर पा सकते हैं।,"The image depicts an outdoor urban environment during twilight or early evening, as indicated by the dim natural light and illuminated street lamps. The scene is likely near a controlled or restricted area, possibly a government or institutional facility, given the presence of barriers marked “D.T.U. SECURITY” with a posted speed limit of 20 K.M.P.H.
+
+Key environmental elements include:
+
+- **Roadway**: A paved road with visible crosswalk markings and traffic flow (a motorcycle in motion suggests active transit).
+- **Barriers & Signage**: Yellow plastic security barriers with red stripes are placed to restrict access or guide traffic. Signage includes speed limits and Hindi text (“डी.टी.यू. सुरक्षा”), indicating this may be in India, specifically near Delhi Technological University (DTU).
+- **Pedestrian Activity**: Individuals are seen walking on a pedestrian overpass or bridge structure adjacent to the road — one person is carrying a backpack, suggesting student or commuter activity.
+- **Vegetation**: Lush green trees and shrubs line the area, including palm trees and flowering plants (possibly Bauhinia or similar), contributing to a landscaped, semi-tropical ambiance.
+- **Lighting Infrastructure**: Multiple streetlights are lit, casting warm glows against the cooling blue sky. Some have dual-head fixtures; others are single lamp posts.
+- **Sky & Atmosphere**: Clear, gradient blue sky transitioning from day to night — no clouds, calm weather.
+- **Background Structures**: Faintly visible institutional signage (blue boards) and fencing suggest proximity to campus or official premises.
+- **Traffic Control Elements**: Road signs (e.g., triangular warning sign) and painted curb lines (black-and-white) indicate regulated traffic zones.
+
+This environment implies a mix of vehicular and pedestrian movement within a secured, landscaped institutional zone during low-light conditions — ideal for robots designed to navigate shared spaces with dynamic human and vehicle traffic while respecting signage, boundaries, and lighting cues.
+
+For a humanoid robot operating here, key inputs would include:
+- Real-time mapping of barrier positions and restricted zones
+- Pedestrian detection and predictive pathing
+- Vehicle speed monitoring (especially motorcycles)
+- Light-level adaptation for vision systems
+- Language/region-specific sign recognition (Hindi + English)
+- Awareness of elevated walkways and vertical transitions
+
+Overall, it’s a moderate-complexity urban-campus interface during dusk, requiring cautious, context-aware navigation.",True,"[""{\""cursor\"": 0, \""id\"": 0}"", ""{\""cursor\"": 2, \""id\"": 0}""]","[""{\""query\"": \""City Union Bank campus SRMIST KTR University location\"", \""topn\"": 10, \""source\"": \""news\""}"", ""{\""query\"": \""City Union Bank SRM IST Potheri campus location\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,qwen/qwen3.8-27b,False,True,420480,418560,"{""scene"": [1831, 509, null], ""gemini"": [18199, 450, null], ""tts_chars"": 140}",GROQ_API_KEY1,GROQ_API_KEY,groq,Groq browser_search,,,1,0,hin,hin,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195855-708bcc,T1B-P11-on,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T19:59:24.576472+00:00,20261227T195855-708bcc,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.5,P11,T1A-H001,S11,hi,handbook,handsfree,True,human,P2,hi,हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?,75 percent,222342665.532075,222344191.242729,222344654.52523,222346495.856902,222351070.469803,222351929.99799,222354948.294647,2026-12-27T19:59:12.293387+00:00,2026-12-27T19:59:13.819097+00:00,2026-12-27T19:59:14.282380+00:00,2026-12-27T19:59:16.123711+00:00,2026-12-27T19:59:20.698324+00:00,2026-12-27T19:59:21.557851+00:00,2026-12-27T19:59:24.576148+00:00,1525.21,463.09,1700.14,4555.53,604.63,252.15,252.7,3018.3,456.51,9264.47,12282.76,8854.48,247.47,320.0,हर course में न्यूनतम कितनी उपस्थिति ज़रूरी है?,eng,हर कोर्स में न्यूनतम 75 % उपस्थिति आवश्यक है【9†L911-L915】,हर कोर्स में न्यूनतम 75 % उपस्थिति अनिवार्य है।,"The environment depicted in the image is an urban outdoor setting, likely near a institutional or academic campus (given the ""D.T.U. SECURITY"" signage, which may refer to Delhi Technical University or similar). The time of day appears to be dusk or early evening, as indicated by the dim blue sky and the illuminated streetlights.
+
+Key environmental elements include:
+
+- **Roadway & Traffic**: A paved road with visible lane markings. There is moderate vehicle activity — at least one motorcycle is in motion, slightly blurred, indicating movement. Pedestrians are present on sidewalks and crossings.
+
+- **Infrastructure**:
+  - Yellow plastic traffic barriers labeled “D.T.U. SECURITY” with a posted speed limit of 20 K.M.P.H.
+  - Metal pedestrian guardrails along walkways.
+  - Streetlights with dual curved arms, currently lit, casting warm yellow light.
+  - Traffic signs including a triangular warning sign (possibly indicating school zone or caution) and directional/regulatory signage.
+  - Paved crosswalks and curbs with black-and-white striped patterns for visibility.
+
+- **Vegetation**: Lush greenery dominates the background — tall trees with dense canopies, palm trees, and manicured shrubs lining the roadsides. Some trees have purple flowers visible. This suggests a well-maintained park-like or campus environment.
+
+- **Atmosphere & Lighting**:
+  - Twilight sky transitioning from pale blue to darker tones.
+  - Artificial lighting from street lamps provides local illumination.
+  - Overall ambiance is calm but active — typical of a university or government campus during late afternoon/early evening hours.
+
+- **Human Activity**:
+  - Pedestrians walking or standing near barriers; one person carries a backpack.
+  - Possible students or staff given the context.
+  - No signs of crowds or congestion — orderly and functional flow.
+
+- **Safety & Regulation**:
+  - Clear signage indicating security presence and speed limits.
+  - Physical barriers suggest controlled access zones.
+  - Well-lit areas imply attention to pedestrian and vehicular safety.
+
+—
+
+**Environment Input Summary for Humanoid Robot:**
+
+> You are situated on a paved urban roadway adjacent to a secured institutional area (likely D.T.U. campus). It is dusk; ambient natural light is low, supplemented by bright overhead streetlights. The scene includes moving vehicles (motorcycles), stationary pedestrians, and physical barriers marking restricted or controlled zones. Vegetation is abundant and lush, framing the roadway. Signage indicates a 20 km/h speed limit and active security monitoring. The atmosphere is calm, orderly, and functional — suitable for supervised navigation with standard pedestrian/vehicle awareness protocols. Be mindful of potential intersections, pedestrian crossings, and sudden movements from two-wheelers. Maintain situational awareness of both static infrastructure (barriers, poles, signs) and dynamic agents (people, vehicles).
+
+This context allows the robot to plan safe paths, anticipate human behavior, adjust speed accordingly, and respond appropriately to environmental cues such as lighting changes or barrier placements.",True,"[""{\""cursor\"": 0, \""id\"": 0}"", ""{\""cursor\"": 0, \""id\"": 5}""]","[""{\""query\"": \""SRM University attendance requirement each course minimum attendance\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,170880,168960,"{""scene"": [1831, 632, null], ""gemini"": [57938, 443, null], ""tts_chars"": 47}",GROQ_API_KEY2,GROQ_API_KEY,groq,Groq browser_search,,,1,0,hin,hin,reference photo (frontend/public/srm1.webp),success
+T1,20261227T195946-3c821d,T1B-P11-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T20:00:20.204276+00:00,20261227T195946-3c821d,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.4,P11,T1A-H001,S11,hi,handbook,handsfree,False,human,P2,hi,हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?,75 percent,222393975.209872,222395340.708326,222395783.572379,,222396440.672727,222397157.486726,222410576.098818,2026-12-27T20:00:03.603065+00:00,2026-12-27T20:00:04.968562+00:00,2026-12-27T20:00:05.411427+00:00,,2026-12-27T20:00:06.068527+00:00,2026-12-27T20:00:06.785341+00:00,2026-12-27T20:00:20.203953+00:00,1365.01,442.69,,489.7,490.81,222.89,223.52,13418.61,558.32,3182.28,16600.89,2795.37,214.23,320.0,हर course में न्यूनतम कितनी उपस्थिति ज़रूरी है?,eng,"SRMIST KTR विश्वविद्यालय में सभी कोर्सों के लिए न्यूनतम उपस्थिती 75 % निर्धारित है। कुछ विशेष पाठ्यक्रमों में अलग नियम हो सकते हैं, पर सामान्यतः 75 % से कम होने पर परीक्षा में बैठने की अनुमति नहीं मिलती।","SRMIST KTR विश्वविद्यालय में अधिकांश कोर्सों के लिये न्यूनतम 75 % उपस्थिती अनिवार्य है। 75 % से कम होने पर आमतौर पर परीक्षा में बैठने की अनुमति नहीं मिलती, जबकि कुछ विशेष पाठ्यक्रमों में अलग नियम हो सकते हैं।",,False,[],[],openai/gpt-oss-120b,,False,False,665184,664320,"{""scene"": [null, null, null], ""gemini"": [679, 159, null], ""tts_chars"": 208}",GROQ_API_KEY4,GROQ_API_KEY,groq,Groq browser_search,,,1,0,hin,hin,reference photo (frontend/public/srm1.webp),success

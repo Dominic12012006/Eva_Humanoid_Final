@@ -1,0 +1,1128 @@
+{
+ "seed": 20261227,
+ "note": "45 distinct recordings serve 100 trials; trials sharing a recording are not independent.",
+ "trials": [
+  {
+   "trial_id": "T1A-H001",
+   "input_mode": "handsfree",
+   "question_id": "S11",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H002",
+   "input_mode": "handsfree",
+   "question_id": "S12",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H003",
+   "input_mode": "handsfree",
+   "question_id": "S04",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H004",
+   "input_mode": "handsfree",
+   "question_id": "S11",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H005",
+   "input_mode": "handsfree",
+   "question_id": "S10",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H006",
+   "input_mode": "handsfree",
+   "question_id": "S15",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H007",
+   "input_mode": "handsfree",
+   "question_id": "S05",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H008",
+   "input_mode": "handsfree",
+   "question_id": "S15",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H009",
+   "input_mode": "handsfree",
+   "question_id": "S04",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H010",
+   "input_mode": "handsfree",
+   "question_id": "S06",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H011",
+   "input_mode": "handsfree",
+   "question_id": "S07",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H012",
+   "input_mode": "handsfree",
+   "question_id": "S02",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H013",
+   "input_mode": "handsfree",
+   "question_id": "S07",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H014",
+   "input_mode": "handsfree",
+   "question_id": "S03",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H015",
+   "input_mode": "handsfree",
+   "question_id": "S10",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H016",
+   "input_mode": "handsfree",
+   "question_id": "S12",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H017",
+   "input_mode": "handsfree",
+   "question_id": "S03",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H018",
+   "input_mode": "handsfree",
+   "question_id": "S01",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H019",
+   "input_mode": "handsfree",
+   "question_id": "S13",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H020",
+   "input_mode": "handsfree",
+   "question_id": "S06",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H021",
+   "input_mode": "handsfree",
+   "question_id": "S02",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H022",
+   "input_mode": "handsfree",
+   "question_id": "S12",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H023",
+   "input_mode": "handsfree",
+   "question_id": "S01",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H024",
+   "input_mode": "handsfree",
+   "question_id": "S02",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H025",
+   "input_mode": "handsfree",
+   "question_id": "S10",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H026",
+   "input_mode": "handsfree",
+   "question_id": "S08",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H027",
+   "input_mode": "handsfree",
+   "question_id": "S01",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H028",
+   "input_mode": "handsfree",
+   "question_id": "S14",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H029",
+   "input_mode": "handsfree",
+   "question_id": "S15",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H030",
+   "input_mode": "handsfree",
+   "question_id": "S13",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H031",
+   "input_mode": "handsfree",
+   "question_id": "S12",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H032",
+   "input_mode": "handsfree",
+   "question_id": "S10",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H033",
+   "input_mode": "handsfree",
+   "question_id": "S02",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H034",
+   "input_mode": "handsfree",
+   "question_id": "S09",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H035",
+   "input_mode": "handsfree",
+   "question_id": "S04",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H036",
+   "input_mode": "handsfree",
+   "question_id": "S03",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H037",
+   "input_mode": "handsfree",
+   "question_id": "S15",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H038",
+   "input_mode": "handsfree",
+   "question_id": "S11",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H039",
+   "input_mode": "handsfree",
+   "question_id": "S05",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H040",
+   "input_mode": "handsfree",
+   "question_id": "S06",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H041",
+   "input_mode": "handsfree",
+   "question_id": "S14",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H042",
+   "input_mode": "handsfree",
+   "question_id": "S08",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H043",
+   "input_mode": "handsfree",
+   "question_id": "S03",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H044",
+   "input_mode": "handsfree",
+   "question_id": "S07",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H045",
+   "input_mode": "handsfree",
+   "question_id": "S02",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H046",
+   "input_mode": "handsfree",
+   "question_id": "S04",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H047",
+   "input_mode": "handsfree",
+   "question_id": "S10",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H048",
+   "input_mode": "handsfree",
+   "question_id": "S11",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H049",
+   "input_mode": "handsfree",
+   "question_id": "S09",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H050",
+   "input_mode": "handsfree",
+   "question_id": "S13",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H051",
+   "input_mode": "handsfree",
+   "question_id": "S07",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H052",
+   "input_mode": "handsfree",
+   "question_id": "S05",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H053",
+   "input_mode": "handsfree",
+   "question_id": "S07",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H054",
+   "input_mode": "handsfree",
+   "question_id": "S08",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H055",
+   "input_mode": "handsfree",
+   "question_id": "S05",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H056",
+   "input_mode": "handsfree",
+   "question_id": "S14",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 1,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H057",
+   "input_mode": "handsfree",
+   "question_id": "S14",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H058",
+   "input_mode": "handsfree",
+   "question_id": "S08",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H059",
+   "input_mode": "handsfree",
+   "question_id": "S11",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-H060",
+   "input_mode": "handsfree",
+   "question_id": "S09",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T001",
+   "input_mode": "touch",
+   "question_id": "S06",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T002",
+   "input_mode": "touch",
+   "question_id": "S09",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T003",
+   "input_mode": "touch",
+   "question_id": "S07",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T004",
+   "input_mode": "touch",
+   "question_id": "S12",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T005",
+   "input_mode": "touch",
+   "question_id": "S10",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T006",
+   "input_mode": "touch",
+   "question_id": "S02",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T007",
+   "input_mode": "touch",
+   "question_id": "S15",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T008",
+   "input_mode": "touch",
+   "question_id": "S09",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T009",
+   "input_mode": "touch",
+   "question_id": "S02",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T010",
+   "input_mode": "touch",
+   "question_id": "S11",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T011",
+   "input_mode": "touch",
+   "question_id": "S09",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T012",
+   "input_mode": "touch",
+   "question_id": "S13",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T013",
+   "input_mode": "touch",
+   "question_id": "S01",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T014",
+   "input_mode": "touch",
+   "question_id": "S13",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T015",
+   "input_mode": "touch",
+   "question_id": "S13",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T016",
+   "input_mode": "touch",
+   "question_id": "S14",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T017",
+   "input_mode": "touch",
+   "question_id": "S08",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T018",
+   "input_mode": "touch",
+   "question_id": "S05",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T019",
+   "input_mode": "touch",
+   "question_id": "S14",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T020",
+   "input_mode": "touch",
+   "question_id": "S08",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T021",
+   "input_mode": "touch",
+   "question_id": "S03",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T022",
+   "input_mode": "touch",
+   "question_id": "S15",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T023",
+   "input_mode": "touch",
+   "question_id": "S05",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T024",
+   "input_mode": "touch",
+   "question_id": "S15",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T025",
+   "input_mode": "touch",
+   "question_id": "S04",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T026",
+   "input_mode": "touch",
+   "question_id": "S04",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T027",
+   "input_mode": "touch",
+   "question_id": "S06",
+   "input_language": "hi",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T028",
+   "input_mode": "touch",
+   "question_id": "S07",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T029",
+   "input_mode": "touch",
+   "question_id": "S07",
+   "input_language": "ta",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T030",
+   "input_mode": "touch",
+   "question_id": "S03",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T031",
+   "input_mode": "touch",
+   "question_id": "S14",
+   "input_language": "en",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T032",
+   "input_mode": "touch",
+   "question_id": "S02",
+   "input_language": "hi",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T033",
+   "input_mode": "touch",
+   "question_id": "S06",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T034",
+   "input_mode": "touch",
+   "question_id": "S05",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T035",
+   "input_mode": "touch",
+   "question_id": "S08",
+   "input_language": "en",
+   "question_type": "campus",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T036",
+   "input_mode": "touch",
+   "question_id": "S12",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T037",
+   "input_mode": "touch",
+   "question_id": "S03",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T038",
+   "input_mode": "touch",
+   "question_id": "S04",
+   "input_language": "en",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T039",
+   "input_mode": "touch",
+   "question_id": "S01",
+   "input_language": "ta",
+   "question_type": "general",
+   "repeat": 0,
+   "scene_enabled": true
+  },
+  {
+   "trial_id": "T1A-T040",
+   "input_mode": "touch",
+   "question_id": "S11",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "repeat": 0,
+   "scene_enabled": true
+  }
+ ],
+ "ablation_pairs": [
+  {
+   "pair_id": "P01",
+   "matched_t1a_trial": "T1A-H003",
+   "question_id": "S04",
+   "input_language": "en",
+   "question_type": "general",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P02",
+   "matched_t1a_trial": "T1A-H021",
+   "question_id": "S02",
+   "input_language": "en",
+   "question_type": "general",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P03",
+   "matched_t1a_trial": "T1A-H005",
+   "question_id": "S10",
+   "input_language": "en",
+   "question_type": "campus",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P04",
+   "matched_t1a_trial": "T1A-H013",
+   "question_id": "S07",
+   "input_language": "en",
+   "question_type": "campus",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P05",
+   "matched_t1a_trial": "T1A-H016",
+   "question_id": "S12",
+   "input_language": "en",
+   "question_type": "handbook",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P06",
+   "matched_t1a_trial": "T1A-H019",
+   "question_id": "S13",
+   "input_language": "en",
+   "question_type": "handbook",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P07",
+   "matched_t1a_trial": "T1A-H007",
+   "question_id": "S05",
+   "input_language": "hi",
+   "question_type": "general",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P08",
+   "matched_t1a_trial": "T1A-H012",
+   "question_id": "S02",
+   "input_language": "hi",
+   "question_type": "general",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P09",
+   "matched_t1a_trial": "T1A-H010",
+   "question_id": "S06",
+   "input_language": "hi",
+   "question_type": "campus",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P10",
+   "matched_t1a_trial": "T1A-H011",
+   "question_id": "S07",
+   "input_language": "hi",
+   "question_type": "campus",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P11",
+   "matched_t1a_trial": "T1A-H001",
+   "question_id": "S11",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P12",
+   "matched_t1a_trial": "T1A-H002",
+   "question_id": "S12",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P13",
+   "matched_t1a_trial": "T1A-H009",
+   "question_id": "S04",
+   "input_language": "ta",
+   "question_type": "general",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P14",
+   "matched_t1a_trial": "T1A-H014",
+   "question_id": "S03",
+   "input_language": "ta",
+   "question_type": "general",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P15",
+   "matched_t1a_trial": "T1A-H020",
+   "question_id": "S06",
+   "input_language": "ta",
+   "question_type": "campus",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P16",
+   "matched_t1a_trial": "T1A-H026",
+   "question_id": "S08",
+   "input_language": "ta",
+   "question_type": "campus",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P17",
+   "matched_t1a_trial": "T1A-H004",
+   "question_id": "S11",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P18",
+   "matched_t1a_trial": "T1A-H028",
+   "question_id": "S14",
+   "input_language": "ta",
+   "question_type": "handbook",
+   "order": [
+    "off",
+    "on"
+   ]
+  },
+  {
+   "pair_id": "P19",
+   "matched_t1a_trial": "T1A-H006",
+   "question_id": "S15",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "order": [
+    "on",
+    "off"
+   ]
+  },
+  {
+   "pair_id": "P20",
+   "matched_t1a_trial": "T1A-H008",
+   "question_id": "S15",
+   "input_language": "hi",
+   "question_type": "handbook",
+   "order": [
+    "off",
+    "on"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "T1-A": [
+  "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+  "Webcam scenes not captured",
+  "Groq free tier: 100 requests per day"
+ ],
+ "T1-B": [
+  "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+  "Webcam scenes not captured",
+  "Groq free tier: 100 requests per day"
+ ],
+ "T2": [
+  "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+  "Webcam scenes not captured",
+  "Two human scorers",
+  "Groq free tier: 100 requests per day"
+ ],
+ "T2-B": [
+  "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+  "RAG is not in the deployed code; this arm is a reconstruction from chunks.py and commented code",
+  "Two human scorers"
+ ],
+ "T3": [
+  "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+  "Webcam scenes not captured",
+  "Hindi and Tamil reviewers",
+  "Groq free tier: 100 requests per day"
+ ],
+ "T6 speech": [
+  "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+  "Webcam scenes not captured",
+  "Groq free tier: 100 requests per day"
+ ],
+ "T1-B synthetic, alternative models": [
+  "Groq free limits: 100 requests and 200,000 tokens a day per key; OpenRouter web search is billed and the account balance is negative; remaining pairs will be run as a full set on Groq answers"
+ ],
+ "T3 synthetic, alternative models": [
+  "Groq free limits: 100 requests and 200,000 tokens a day per key; OpenRouter web search is billed and the account balance is negative"
+ ]
+}

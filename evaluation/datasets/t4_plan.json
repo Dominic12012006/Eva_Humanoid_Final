@@ -1,0 +1,21 @@
+{
+ "normal": 50,
+ "noise": 30,
+ "noise_snr_db": 10,
+ "carriers": [
+  "{}",
+  "Hey {}",
+  "Hello {}",
+  "Okay {}",
+  "{} please listen",
+  "{} I have a question",
+  "Hi {} can you help me",
+  "{} are you there",
+  "Excuse me {}",
+  "{} tell me something"
+ ],
+ "wake_words": [
+  "assistant",
+  "eva"
+ ]
+}

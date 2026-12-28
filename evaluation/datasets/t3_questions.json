@@ -1,0 +1,238 @@
+{
+ "note": "Hindi and Tamil wording was machine-authored and needs a native-speaker check before recording.",
+ "combinations": [
+  [
+   "en",
+   "en"
+  ],
+  [
+   "en",
+   "hi"
+  ],
+  [
+   "en",
+   "ta"
+  ],
+  [
+   "hi",
+   "en"
+  ],
+  [
+   "hi",
+   "hi"
+  ],
+  [
+   "hi",
+   "ta"
+  ],
+  [
+   "ta",
+   "en"
+  ],
+  [
+   "ta",
+   "hi"
+  ],
+  [
+   "ta",
+   "ta"
+  ]
+ ],
+ "questions": [
+  {
+   "question_id": "S01",
+   "category": "general",
+   "text": {
+    "en": "What is the capital of Japan?",
+    "hi": "जापान की राजधानी क्या है?",
+    "ta": "ஜப்பானின் தலைநகரம் எது?"
+   },
+   "expected_answer": "Tokyo",
+   "reference": "stable general fact",
+   "evidence_page": null,
+   "evidence_quote": null
+  },
+  {
+   "question_id": "S02",
+   "category": "general",
+   "text": {
+    "en": "How many days are there in a leap year?",
+    "hi": "लीप वर्ष में कितने दिन होते हैं?",
+    "ta": "லீப் ஆண்டில் எத்தனை நாட்கள் உள்ளன?"
+   },
+   "expected_answer": "366",
+   "reference": "stable general fact",
+   "evidence_page": null,
+   "evidence_quote": null
+  },
+  {
+   "question_id": "S03",
+   "category": "general",
+   "text": {
+    "en": "Which planet is known as the red planet?",
+    "hi": "किस ग्रह को लाल ग्रह कहा जाता है?",
+    "ta": "சிவப்பு கோள் என்று அழைக்கப்படும் கோள் எது?"
+   },
+   "expected_answer": "Mars",
+   "reference": "stable general fact",
+   "evidence_page": null,
+   "evidence_quote": null
+  },
+  {
+   "question_id": "S04",
+   "category": "general",
+   "text": {
+    "en": "Who wrote the Indian national anthem?",
+    "hi": "भारत का राष्ट्रगान किसने लिखा?",
+    "ta": "இந்திய தேசிய கீதத்தை எழுதியவர் யார்?"
+   },
+   "expected_answer": "Rabindranath Tagore",
+   "reference": "stable general fact",
+   "evidence_page": null,
+   "evidence_quote": null
+  },
+  {
+   "question_id": "S05",
+   "category": "general",
+   "text": {
+    "en": "What is the largest ocean in the world?",
+    "hi": "दुनिया का सबसे बड़ा महासागर कौन सा है?",
+    "ta": "உலகின் மிகப்பெரிய கடல் எது?"
+   },
+   "expected_answer": "Pacific Ocean",
+   "reference": "stable general fact",
+   "evidence_page": null,
+   "evidence_quote": null
+  },
+  {
+   "question_id": "S06",
+   "category": "campus",
+   "text": {
+    "en": "Where is the City Union Bank on campus?",
+    "hi": "कैंपस में सिटी यूनियन बैंक कहाँ है?",
+    "ta": "வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?"
+   },
+   "expected_answer": "Near the Clock Tower",
+   "reference": "hand-book-2024-25.pdf, PDF p.123",
+   "evidence_page": 123,
+   "evidence_quote": "City Union Bank (Near Clock Tower)"
+  },
+  {
+   "question_id": "S07",
+   "category": "campus",
+   "text": {
+    "en": "What is the seating capacity of the T P Ganesan Auditorium?",
+    "hi": "टी पी गणेशन ऑडिटोरियम में कितने लोग बैठ सकते हैं?",
+    "ta": "டி பி கணேசன் அரங்கத்தில் எத்தனை பேர் அமரலாம்?"
+   },
+   "expected_answer": "3,100",
+   "reference": "hand-book-2024-25.pdf, PDF p.17",
+   "evidence_page": 17,
+   "evidence_quote": "seating capacity of 3,100"
+  },
+  {
+   "question_id": "S08",
+   "category": "campus",
+   "text": {
+    "en": "Where is the men's gymnasium on campus?",
+    "hi": "कैंपस में पुरुषों का जिम कहाँ है?",
+    "ta": "வளாகத்தில் ஆண்களுக்கான உடற்பயிற்சி கூடம் எங்கே உள்ளது?"
+   },
+   "expected_answer": "Behind the City Union Bank, next to the prayer halls",
+   "reference": "hand-book-2024-25.pdf, PDF p.124",
+   "evidence_page": 124,
+   "evidence_quote": "Gymnasium for men is behind the City Union Bank, next to the prayer halls"
+  },
+  {
+   "question_id": "S09",
+   "category": "campus",
+   "text": {
+    "en": "Which bank is on the first floor of the University Building?",
+    "hi": "यूनिवर्सिटी बिल्डिंग की पहली मंज़िल पर कौन सा बैंक है?",
+    "ta": "பல்கலைக்கழக கட்டிடத்தின் முதல் தளத்தில் எந்த வங்கி உள்ளது?"
+   },
+   "expected_answer": "HDFC Bank",
+   "reference": "hand-book-2024-25.pdf, PDF p.123",
+   "evidence_page": 123,
+   "evidence_quote": "Location: 1st Floor University Building"
+  },
+  {
+   "question_id": "S10",
+   "category": "campus",
+   "text": {
+    "en": "Which building houses the University Central Library?",
+    "hi": "यूनिवर्सिटी सेंट्रल लाइब्रेरी किस इमारत में है?",
+    "ta": "பல்கலைக்கழக மைய நூலகம் எந்த கட்டிடத்தில் உள்ளது?"
+   },
+   "expected_answer": "The University Administrative Building / Block",
+   "reference": "hand-book-2024-25.pdf, PDF p.17",
+   "evidence_page": 17,
+   "evidence_quote": "University Administrative Building, which houses the"
+  },
+  {
+   "question_id": "S11",
+   "category": "handbook",
+   "text": {
+    "en": "What is the minimum attendance required in each course?",
+    "hi": "हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?",
+    "ta": "ஒவ்வொரு பாடத்திலும் குறைந்தபட்ச வருகை எவ்வளவு தேவை?"
+   },
+   "expected_answer": "75 percent",
+   "reference": "hand-book-2024-25.pdf, PDF p.226",
+   "evidence_page": 226,
+   "evidence_quote": "at least 75% in individual"
+  },
+  {
+   "question_id": "S12",
+   "category": "handbook",
+   "text": {
+    "en": "How many books can an undergraduate student borrow from the library?",
+    "hi": "स्नातक छात्र लाइब्रेरी से कितनी किताबें ले सकता है?",
+    "ta": "இளங்கலை மாணவர் நூலகத்திலிருந்து எத்தனை புத்தகங்கள் எடுக்கலாம்?"
+   },
+   "expected_answer": "3 books (15 days); 2 more with CGPA of 8.5 or higher",
+   "reference": "hand-book-2024-25.pdf, PDF p.84",
+   "evidence_page": 84,
+   "evidence_quote": "Under Graduate 3 15 days"
+  },
+  {
+   "question_id": "S13",
+   "category": "handbook",
+   "text": {
+    "en": "When does the central library close on weekdays?",
+    "hi": "सेंट्रल लाइब्रेरी सप्ताह के दिनों में कब बंद होती है?",
+    "ta": "மைய நூலகம் வார நாட்களில் எப்போது மூடப்படும்?"
+   },
+   "expected_answer": "12 midnight",
+   "reference": "hand-book-2024-25.pdf, PDF p.83",
+   "evidence_page": 83,
+   "evidence_quote": "8.00 am to 12.00 Midnight"
+  },
+  {
+   "question_id": "S14",
+   "category": "handbook",
+   "text": {
+    "en": "Until what time is the campus post office open on Saturdays?",
+    "hi": "शनिवार को कैंपस का डाकघर कितने बजे तक खुला रहता है?",
+    "ta": "சனிக்கிழமை வளாக அஞ்சலகம் எத்தனை மணி வரை திறந்திருக்கும்?"
+   },
+   "expected_answer": "11.30 am",
+   "reference": "hand-book-2024-25.pdf, PDF p.124",
+   "evidence_page": 124,
+   "evidence_quote": "8.30 am – 11.30 am (Saturday)"
+  },
+  {
+   "question_id": "S15",
+   "category": "handbook",
+   "text": {
+    "en": "Who is the registrar of SRM?",
+    "hi": "एस आर एम के रजिस्ट्रार कौन हैं?",
+    "ta": "எஸ் ஆர் எம் பதிவாளர் யார்?"
+   },
+   "expected_answer": "Dr. S. Ponnusamy (2024-25 handbook)",
+   "reference": "hand-book-2024-25.pdf, PDF p.21",
+   "evidence_page": 21,
+   "evidence_quote": "Registrar : Dr. S. Ponnusamy"
+  }
+ ]
+}

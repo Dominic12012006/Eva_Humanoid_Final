@@ -1,0 +1,348 @@
+{
+ "chunks": 788,
+ "questions": 20,
+ "evidence_in_top3": 11,
+ "evidence_in_index": 20,
+ "rows": [
+  {
+   "question_id": "C01",
+   "question": "Where is the City Union Bank on campus?",
+   "evidence_quote": "City Union Bank (Near Clock Tower)",
+   "ids": [
+    "doc_197",
+    "doc_198",
+    "doc_199"
+   ],
+   "distances": [
+    0.6180988550186157,
+    0.7375511527061462,
+    0.8067976832389832
+   ],
+   "evidence_rank": 1,
+   "in_index": true
+  },
+  {
+   "question_id": "C02",
+   "question": "What is the seating capacity of the T P Ganesan Auditorium?",
+   "evidence_quote": "seating capacity of 3,100",
+   "ids": [
+    "doc_209",
+    "doc_197",
+    "doc_782"
+   ],
+   "distances": [
+    0.7726408243179321,
+    0.8142662644386292,
+    0.8217328190803528
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  },
+  {
+   "question_id": "C03",
+   "question": "Where is the men's gymnasium on campus?",
+   "evidence_quote": "Gymnasium for men is behind the City Union Bank, next to the prayer halls",
+   "ids": [
+    "doc_197",
+    "doc_759",
+    "doc_782"
+   ],
+   "distances": [
+    0.7874130606651306,
+    0.7924700379371643,
+    0.8076879978179932
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  },
+  {
+   "question_id": "C04",
+   "question": "Which bank is on the first floor of the University Building?",
+   "evidence_quote": "Location: 1st Floor University Building",
+   "ids": [
+    "doc_197",
+    "doc_128",
+    "doc_198"
+   ],
+   "distances": [
+    0.704940676689148,
+    0.8342938423156738,
+    0.839956521987915
+   ],
+   "evidence_rank": 3,
+   "in_index": true
+  },
+  {
+   "question_id": "C05",
+   "question": "Which building houses the University Central Library?",
+   "evidence_quote": "University Administrative Building, which houses the",
+   "ids": [
+    "doc_197",
+    "doc_117",
+    "doc_128"
+   ],
+   "distances": [
+    0.7385191917419434,
+    0.8171287178993225,
+    0.8213235139846802
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  },
+  {
+   "question_id": "C06",
+   "question": "What is the minimum attendance required in each course?",
+   "evidence_quote": "at least 75% in individual",
+   "ids": [
+    "doc_429",
+    "doc_460",
+    "doc_428"
+   ],
+   "distances": [
+    0.6290603876113892,
+    0.6943662166595459,
+    0.6958678960800171
+   ],
+   "evidence_rank": 3,
+   "in_index": true
+  },
+  {
+   "question_id": "C07",
+   "question": "How many books can an undergraduate student borrow from the library?",
+   "evidence_quote": "Under Graduate 3 15 days",
+   "ids": [
+    "doc_124",
+    "doc_126",
+    "doc_122"
+   ],
+   "distances": [
+    0.5555404424667358,
+    0.6516304016113281,
+    0.6670599579811096
+   ],
+   "evidence_rank": 3,
+   "in_index": true
+  },
+  {
+   "question_id": "C08",
+   "question": "When does the central library close on weekdays?",
+   "evidence_quote": "8.00 am to 12.00 Midnight",
+   "ids": [
+    "doc_126",
+    "doc_121",
+    "doc_197"
+   ],
+   "distances": [
+    0.732942521572113,
+    0.7624321579933167,
+    0.7722204923629761
+   ],
+   "evidence_rank": 2,
+   "in_index": true
+  },
+  {
+   "question_id": "C09",
+   "question": "Until what time is the campus post office open on Saturdays?",
+   "evidence_quote": "8.30 am – 11.30 am (Saturday)",
+   "ids": [
+    "doc_197",
+    "doc_781",
+    "doc_198"
+   ],
+   "distances": [
+    0.7515153884887695,
+    0.8354359865188599,
+    0.8377503752708435
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  },
+  {
+   "question_id": "C10",
+   "question": "Who is the registrar of SRM?",
+   "evidence_quote": "Registrar : Dr. S. Ponnusamy",
+   "ids": [
+    "doc_167",
+    "doc_782",
+    "doc_777"
+   ],
+   "distances": [
+    0.7076858282089233,
+    0.7556779384613037,
+    0.7564727067947388
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  },
+  {
+   "question_id": "C11",
+   "question": "Who is the founder chancellor of SRM?",
+   "evidence_quote": "Founder Chancellor : Dr. T. R. Paarivendhar",
+   "ids": [
+    "doc_2",
+    "doc_167",
+    "doc_782"
+   ],
+   "distances": [
+    0.7145992517471313,
+    0.7161044478416443,
+    0.7431166768074036
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  },
+  {
+   "question_id": "C12",
+   "question": "What NAAC grade does SRM hold?",
+   "evidence_quote": "highest Grade of 'A++'",
+   "ids": [
+    "doc_17",
+    "doc_782",
+    "doc_463"
+   ],
+   "distances": [
+    0.6496439576148987,
+    0.6881176233291626,
+    0.7002583742141724
+   ],
+   "evidence_rank": 1,
+   "in_index": true
+  },
+  {
+   "question_id": "C13",
+   "question": "In which year did SRM host the Indian Science Congress?",
+   "evidence_quote": "In 2011, SRM University further enhanced",
+   "ids": [
+    "doc_0",
+    "doc_167",
+    "doc_481"
+   ],
+   "distances": [
+    0.6204120516777039,
+    0.6381565928459167,
+    0.6581772565841675
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  },
+  {
+   "question_id": "C14",
+   "question": "How many volumes does the University Central Library have?",
+   "evidence_quote": "152,743 volumes",
+   "ids": [
+    "doc_124",
+    "doc_128",
+    "doc_118"
+   ],
+   "distances": [
+    0.7547508478164673,
+    0.7977563142776489,
+    0.8003721237182617
+   ],
+   "evidence_rank": 3,
+   "in_index": true
+  },
+  {
+   "question_id": "C15",
+   "question": "When was the Department of Physical Education established?",
+   "evidence_quote": "established in the year 1987",
+   "ids": [
+    "doc_759",
+    "doc_171",
+    "doc_669"
+   ],
+   "distances": [
+    0.7921894788742065,
+    0.8057794570922852,
+    0.8139136433601379
+   ],
+   "evidence_rank": 2,
+   "in_index": true
+  },
+  {
+   "question_id": "C16",
+   "question": "When was the SRM NCC Army Wing established?",
+   "evidence_quote": "established in August 1996",
+   "ids": [
+    "doc_186",
+    "doc_187",
+    "doc_782"
+   ],
+   "distances": [
+    0.6599867343902588,
+    0.6615065336227417,
+    0.6990306973457336
+   ],
+   "evidence_rank": 1,
+   "in_index": true
+  },
+  {
+   "question_id": "C17",
+   "question": "What are the working hours of the Indian Bank on campus?",
+   "evidence_quote": "10.00 am – 3.30 pm (Monday to Saturday)",
+   "ids": [
+    "doc_197",
+    "doc_198",
+    "doc_199"
+   ],
+   "distances": [
+    0.5489434003829956,
+    0.6315301656723022,
+    0.7511701583862305
+   ],
+   "evidence_rank": 1,
+   "in_index": true
+  },
+  {
+   "question_id": "C18",
+   "question": "How many books can teaching faculty borrow from the library?",
+   "evidence_quote": "Teaching Faculty 8 Full semester",
+   "ids": [
+    "doc_124",
+    "doc_126",
+    "doc_125"
+   ],
+   "distances": [
+    0.5718562602996826,
+    0.6682860851287842,
+    0.6994950175285339
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  },
+  {
+   "question_id": "C19",
+   "question": "What was SRM's NIRF 2024 rank in the engineering category?",
+   "evidence_quote": "Engineering : 13",
+   "ids": [
+    "doc_17",
+    "doc_18",
+    "doc_9"
+   ],
+   "distances": [
+    0.6562886238098145,
+    0.6609672904014587,
+    0.6662619709968567
+   ],
+   "evidence_rank": 3,
+   "in_index": true
+  },
+  {
+   "question_id": "C20",
+   "question": "Where is the student counselling office in the University Building?",
+   "evidence_quote": "Room No. 7, 4th Floor - University Building",
+   "ids": [
+    "doc_161",
+    "doc_197",
+    "doc_163"
+   ],
+   "distances": [
+    0.67685866355896,
+    0.7205073833465576,
+    0.7248784303665161
+   ],
+   "evidence_rank": null,
+   "in_index": true
+  }
+ ]
+}

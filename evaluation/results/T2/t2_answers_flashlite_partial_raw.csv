@@ -1,0 +1,289 @@
+﻿experiment_id,run_id,trial_id,git_commit,configuration_id,timestamp_utc,session_id,classifier_model,summarizer_model,asr_model,tts_model,load_avg_1m,question_id,question_type,input_mode,audio_source,input_language,question,expected_answer,reference,context_transcript,scene_enabled,t0,t1,t2,t3,t4,t5,t6,t0_utc,t1_utc,t2_utc,t3_utc,t4_utc,t5_utc,t6_utc,asr_ms,classifier_ms,scene_ms,gemini_ms,summarize_ms,tts_first_chunk_ms,tts_to_playback_ms,playback_ms,wake_asr_ms,e2e_t0_t5_ms,total_t0_t6_ms,talking_published_before_playback_ms,playback_output_latency_ms,asr_transcript,asr_language_code,generated_answer,spoken_text,scene_description,search_grounding_used,retrieved_sources,search_queries,llm_model,scene_model,rag_used,image_flag,tts_bytes,tts_bytes_kept,usage,error_type,error_message,answer_latency_ms,scene_source,status
+T2,20261227T100335-e7d4c6,M01,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:04:56.674697+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,20.5,M01,memory,text_injection,,en,What is my name?,Ravi,preceding turn / stable fact,"[{""user"": ""My name is Ravi and I am a visitor."", ""assistant"": ""Welcome to SRMIST KTR University, Ravi. How may I assist you today?""}]",True,186673961.204126,186673961.863103,186674372.89467,186685337.516754,186686250.19064,,,2026-12-27T10:04:43.589062+00:00,2026-12-27T10:04:43.589717+00:00,2026-12-27T10:04:44.000751+00:00,2026-12-27T10:04:54.965375+00:00,2026-12-27T10:04:55.878049+00:00,,,,410.75,10346.41,912.14,737.34,,,,,,,,,,,Your name is Ravi.,"Sure, you can call me Ravi.","To provide a comprehensive environmental context for a humanoid robot, the image can be broken down into the following spatial and semantic categories:
+
+### **1. General Setting & Lighting**
+*   **Location Type:** Outdoor paved road, likely a campus or controlled access area (indicated by ""D.T.U. SECURITY"" markings).
+*   **Time of Day/Lighting:** Dusk/Twilight. Ambient light is low. High-contrast artificial illumination is provided by several warm-toned overhead streetlights. This creates areas of high glare and deep shadows, which may affect optical sensor calibration and depth perception.
+*   **Terrain:** Flat asphalt road surface. A painted white-striped crosswalk is visible in the foreground/mid-ground, indicating a designated pedestrian zone.
+
+### **2. Static Obstacles (Structural & Navigational)**
+*   **Low-Level Barriers:** Multiple yellow high-visibility plastic ""Jersey"" style barriers are positioned to direct traffic. They are approximately 0.8 to 1.0 meters high. 
+    *   *Semantic Cues:* The barriers contain text: ""D.T.U. SECURITY"", ""SPEED LIMIT 20 K.M.P.H.""
+*   **Mesh Fencing:** Metal mesh barriers (yellow) are placed along the right side and mid-ground. These are semi-transparent to sensors like LiDAR but represent solid physical boundaries.
+*   **Vertical Obstacles:** Multiple metal lampposts are positioned along the roadway. 
+*   **Signage:** 
+    *   A red triangular warning sign (Yield/Caution) is located in the mid-ground. 
+    *   A blue rectangular informational sign is visible further back.
+*   **Vegetation Boundaries:** The environment is lined with dense mature trees and low-lying shrubs in planters. These define the non-navigable edges of the roadway.
+
+### **3. Dynamic Obstacles & Agents**
+*   **High-Speed Moving Object:** A motorcycle/scooter is moving rapidly from left to right in the immediate foreground. This represents a high-priority collision risk and creates motion blur for visual sensors.
+*   **Static/Low-Motion Pedestrians:** Two human agents are standing near the metal barrier on the right side of the road. 
+    *   *Agent 1:* Wearing a dark backpack and light shirt.
+    *   *Agent 2:* Wearing a white shirt. 
+    *   *Robot Instruction:* Monitor these agents for sudden movement into the navigable path.
+
+### **4. Navigational Path Analysis**
+*   **Primary Path:** The asphalt road directly ahead.
+*   **Restricted Areas:** The areas behind the yellow plastic and metal mesh barriers are restricted.
+*   **Turning/Interaction Points:** The crosswalk suggests a point where pedestrians and vehicles interact; the robot should prioritize sensor sweeps in this area.
+
+### **5. Sensor Hazards**
+*   **Glare:** Bright light sources from streetlights may cause ""lens flare"" or saturation in camera modules.
+*   **Shadows:** Deep shadows between barriers and under trees may hide smaller obstacles or ground-level changes.
+*   **Reflective Surfaces:** The yellow barriers and metal mesh may cause signal bounce for certain types of ultrasonic or laser-based sensors.",False,[],[],gemini-2.5-flash-lite,gemini-3-flash-preview,False,True,,,"{""scene"": [1090, 688, 905], ""gemini"": [906, 5, null], ""tts_chars"": null}",,,12289.0,reference photo (frontend/public/srm1.webp),success
+T2,20261227T100335-e7d4c6,M02,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:05:41.384255+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,22.2,M02,memory,text_injection,,en,Which subject did I say I am studying?,Mechanical engineering,preceding turn / stable fact,"[{""user"": ""I am studying mechanical engineering."", ""assistant"": ""Mechanical engineering is a core discipline.""}]",True,186716260.315817,186716260.974383,186716522.357376,186729747.543847,186730847.342134,,,2026-12-27T10:05:25.888173+00:00,2026-12-27T10:05:25.888829+00:00,2026-12-27T10:05:26.150213+00:00,2026-12-27T10:05:39.375404+00:00,2026-12-27T10:05:40.475199+00:00,,,,261.06,12305.78,1099.52,816.75,,,,,,,,,,,Mechanical engineering.,"Mechanical engineering focuses on designing, analyzing, and manufacturing mechanical systems. It combines thermodynamics, fluid dynamics, materials science, and robotics to apply physics in solving real‑world problems.","To provide a comprehensive environmental context for a humanoid robot, the scene can be broken down into spatial, perceptual, and semantic layers:
+
+### 1. High-Level Scene Classification
+*   **Environment Type:** Outdoor, urban/campus security checkpoint or entrance area.
+*   **Time State:** Twilight/Dusk (low natural light, active artificial lighting).
+*   **Traffic Level:** Low-moderate (pedestrians and light motorized vehicles present).
+
+### 2. Spatial Geometry and Navigation
+*   **Ground Surface:** Primarily dark asphalt roadway. A white zebra crosswalk is visible in the mid-ground. The surface appears potentially damp, which may affect traction and cause light reflections.
+*   **Primary Path:** A central roadway oriented forward and slightly to the right. 
+*   **Navigation Constraints (Barriers):** 
+    *   The path is heavily restricted by ""D.T.U. Security"" barriers. 
+    *   **Foreground Left/Center:** Large yellow and red plastic modular barriers (water/sand-filled type) indicating a ""20 KMPH"" speed limit.
+    *   **Foreground Right:** Heavy-duty yellow metal mesh security fencing on wheels, partially blocking the pedestrian/road interface.
+    *   **Mid-ground:** Additional metal and plastic barriers creating a ""choke point"" for traffic control.
+*   **Vertical Obstacles:** Multiple utility/light poles and mature trees with overhanging canopies flanking the road.
+
+### 3. Perceptual Conditions (Sensory Input)
+*   **Lighting Environment:** 
+    *   **Primary sources:** Multiple dual-head streetlights emitting warm-spectrum (orange/yellow) light. 
+    *   **Characteristics:** High-contrast lighting. Areas directly beneath lamps are high-intensity ""hot spots,"" while gaps between lights and areas under tree canopies are in deep shadow. This creates significant dynamic range challenges for visual sensors.
+    *   **Glint/Glare:** Potential for specular reflections off the yellow metal barriers and the wet asphalt.
+*   **Atmospheric Conditions:** Clear but dark. No active precipitation, but ground moisture suggests high humidity or recent rain.
+
+### 4. Dynamic Elements (Moving Objects)
+*   **Motorized Traffic:** A scooter/motorcycle is moving from left to right in the foreground (motion-blurred). This indicates a zone of active, potentially fast-moving lateral transit.
+*   **Pedestrians:** Two humans are stationary near the metal barrier on the right (mid-ground). Another human is visible further back near the trees.
+*   **Audio Environment (Inferred):** Likely includes low-frequency hum from streetlights, intermittent high-frequency noise from passing scooters, and rustling leaves from the dense foliage.
+
+### 5. Semantic Context and Risk Assessment
+*   **Zone Type:** Restricted/Monitored. The ""D.T.U. SECURITY"" signage suggests a campus or institutional entrance where behavior should be predictable and compliant with local regulations.
+*   **Signage:** 
+    *   Speed limit: 20 KMPH.
+    *   Warning Sign: A red triangular caution sign (looks like a roundabout or intersection warning) is visible in the center mid-ground.
+*   **Robot Navigation Strategy:** 
+    *   Maintain high-frequency scanning for lateral moving objects (scooters).
+    *   Use active lighting or IR sensors to navigate deep shadow zones between streetlights.
+    *   Treat all yellow/red structures as hard ""no-go"" boundaries.
+    *   The zebra crossing is the safest point for transitioning between road and sidewalk areas.",False,[],[],gemini-2.5-flash-lite,gemini-3-flash-preview,False,False,,,"{""scene"": [1090, 767, 975], ""gemini"": [979, 3, null], ""tts_chars"": null}",,,14587.0,reference photo (frontend/public/srm1.webp),success
+T2,20261227T100335-e7d4c6,M03,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:06:32.365385+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,24.3,M03,memory,text_injection,,en,What is the population of that city?,Refers to Paris: about 2.1 million (city) or 11-13 million (metro),preceding turn / stable fact,"[{""user"": ""What is the capital of France?"", ""assistant"": ""Paris.""}]",True,186761119.102214,186761119.888291,186761530.882349,186779760.416383,186781874.544734,,,2026-12-27T10:06:10.746959+00:00,2026-12-27T10:06:10.747743+00:00,2026-12-27T10:06:11.158739+00:00,2026-12-27T10:06:29.388278+00:00,2026-12-27T10:06:31.502404+00:00,,,,410.74,15580.2,2113.82,689.03,,,,,,,,,,,The estimated population of Paris is 2.04 million as of January 2026. The metropolitan population is 13.3 million as of 2023.,"Paris has about 2.0 million residents in the city proper (2026 estimate), while its metro area houses roughly 13.3 million people (2023).","To provide a comprehensive environmental context for a humanoid robot, the scene can be broken down into spatial, semantic, and dynamic components:
+
+### 1. Global Context & Lighting
+*   **Environment Type:** Outdoor campus or restricted access road (marked ""D.T.U. Security""). 
+*   **Time of Day/Lighting:** Twilight/Dusk. Low ambient natural light with high-intensity, warm-toned artificial point sources (street lamps). This creates high-contrast areas with deep shadows and potential glare for optical sensors.
+*   **Weather/Atmosphere:** Clear sky, dry conditions.
+
+### 2. Terrain & Surface Geometry
+*   **Primary Surface:** Flat, dark asphalt roadway.
+*   **Markings:** White painted zebra-stripe crosswalk in the mid-ground, indicating a designated pedestrian crossing zone.
+*   **Secondary Surfaces:** Concrete curbing and slightly elevated paved pedestrian areas/sidewalks to the right.
+
+### 3. Static Obstacles & Infrastructure
+*   **Physical Barriers (Primary Hazards):**
+    *   **Foreground/Mid-ground Left:** Heavy-duty yellow plastic ""Jersey"" style water-filled barriers. Large text indicates ""D.T.U. SECURITY"" and ""SPEED LIMIT 20 K.M.P.H.""
+    *   **Right Mid-ground:** A large, yellow-painted metal mesh security gate/barrier positioned across a portion of the road/sidewalk.
+*   **Vertical Infrastructure:** Multiple tall metal streetlamp poles located on both sides of the roadway. 
+*   **Signage:** 
+    *   A triangular red-bordered warning sign (roundabout/caution) in the center mid-ground.
+    *   A blue informational rectangular sign in the background.
+*   **Vegetation:** Dense mature trees line the background and sides, creating a high-canopy ceiling. Smaller manicured bushes in circular concrete planters act as low-level obstacles near the road center.
+
+### 4. Dynamic Actors & Motion
+*   **Motorized Traffic:** A motorcyclist is moving rapidly from the bottom-left toward the mid-ground. Due to high motion blur, the exact velocity is difficult to determine, but it represents a high-priority dynamic hazard.
+*   **Pedestrians:** Two human actors are present on the right sidewalk near the metal barrier. They appear stationary or moving at a low walking pace. One actor is wearing a backpack.
+
+### 5. Navigation & Interaction Constraints
+*   **Path Planning:** The clear path of travel for a robot is constrained to the center of the asphalt between the yellow plastic barriers on the left and the metal mesh barrier on the right.
+*   **Sensory Challenges:** Infrared or LIDAR sensors may experience varying returns from the different materials (matte plastic, reflective metal mesh, and organic foliage). High-contrast lighting may require wide-dynamic-range camera settings to avoid losing detail in shadows or blowing out highlights near streetlamps.",True,"[{""title"": ""wikipedia.org"", ""uri"": ""https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmjGeGXZE8tYV5BKIsXnmm3e9_O9AvVTML9RS2WimnB0yuv4WSayGHHCEQYg-bHey4VxfnHciRc6K_GdvxE4DiYNkzdWu-9kE8hkewPmnLG0U5nnkTPM0W3G_X4Z5T""}]","[""population of Paris"", ""Paris population""]",gemini-2.5-flash-lite,gemini-3-flash-preview,False,True,,,"{""scene"": [1090, 621, 838], ""gemini"": [827, 57, null], ""tts_chars"": null}",,,20755.4,reference photo (frontend/public/srm1.webp),success
+T2,20261227T100335-e7d4c6,M04,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:07:14.595115+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,21.3,M04,memory,text_injection,,en,Was he ever a member of parliament?,"Yes, Dr. Paarivendhar, 17th Lok Sabha (handbook PDF p.20)",preceding turn / stable fact,"[{""user"": ""Who is the founder chancellor of SRM?"", ""assistant"": ""Dr. T. R. Paarivendhar is the founder chancellor of SRM Institute of Science and Technology.""}]",True,186812802.957515,186812804.350084,186813323.644197,186823467.261702,186824394.185276,,,2026-12-27T10:07:02.430815+00:00,2026-12-27T10:07:02.432207+00:00,2026-12-27T10:07:02.951500+00:00,2026-12-27T10:07:13.095122+00:00,2026-12-27T10:07:14.022043+00:00,,,,518.95,9709.85,926.39,496.7,,,,,,,,,,,"Yes, Dr. T. R. Paarivendhar has been a Member of Parliament.","Indeed, Dr. T. R. Paarivendhar has served as a Member of Parliament.","This image provides an environmental context suitable for a humanoid robot navigating an outdoor campus or gated roadway during twilight.
+
+### **1. General Scene Classification**
+*   **Location Type:** Outdoor paved roadway, likely a controlled entrance or checkpoint at a university (Delhi Technological University/DTU).
+*   **Time of Day:** Late evening/twilight. The sky is dark blue, and artificial street lighting is the primary light source.
+*   **Atmosphere:** Calm, with controlled traffic flow indicated by security barriers.
+
+### **2. Surface and Navigation Data**
+*   **Terrain:** Flat, asphalt roadway.
+*   **Markings:** A high-visibility pedestrian crosswalk (white zebra stripes) is present in the foreground. Curbs are painted in alternating black and white blocks for visibility.
+*   **Navigable Space:** The roadway is partially constricted by security barriers, creating a defined but narrow path for vehicles and pedestrians.
+
+### **3. Static Obstacles and Infrastructure**
+*   **Security Barriers:** Multiple bright yellow and orange barriers are positioned across and alongside the road.
+    *   **Types:** Metal mesh ""A-frame"" fences and heavy-duty plastic jersey barriers.
+    *   **Text/Signage:** Barriers are labeled ""D.T.U. SECURITY"" and ""SPEED LIMIT 20 K.M.P.H.""
+*   **Lighting Infrastructure:** Tall, multi-lamp streetlight poles casting warm yellow light.
+*   **Foliage:** Dense mature trees provide a high canopy. Smaller shrubs and potted plants are placed along the road dividers.
+*   **Signage:** A red triangular caution sign (indicating a roundabout or ""yield"") is visible in the background.
+
+### **4. Dynamic Entities (Agents)**
+*   **Vehicles:** A motorcycle is in motion on the left side of the frame, moving from left to right (represented as a motion blur).
+*   **Humans:** Two pedestrians are stationary on the right side of the road, standing near the metal barriers. One is wearing a backpack.
+
+### **5. Sensor/Perception Challenges**
+*   **Lighting:** Mixed lighting conditions (low natural light vs. bright artificial point sources) may create deep shadows and lens flare.
+*   **Transparency:** The metal mesh barriers are semi-transparent, which may require sophisticated depth sensing to distinguish as solid obstacles.
+*   **Motion Blur:** Fast-moving objects (like the motorcycle) may be difficult to track or categorize accurately in low-light conditions.",False,[],[],gemini-2.5-flash-lite,gemini-3-flash-preview,False,False,,,"{""scene"": [1090, 527, 917], ""gemini"": [753, 19, null], ""tts_chars"": null}",,,11591.2,reference photo (frontend/public/srm1.webp),success
+T2,20261227T100335-e7d4c6,M05,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:07:59.280598+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,20.4,M05,memory,text_injection,,en,How many moons does it have?,Two (Phobos and Deimos),preceding turn / stable fact,"[{""user"": ""Tell me about the planet Mars."", ""assistant"": ""Mars is the fourth planet from the Sun. It is known as the \""Red Planet\"" due to the iron minerals and dust on its surface, which give it a reddish-orange appearance. Mars is a cold, desert-like world with a very thin atmosphere primarily composed of carbon dioxide.\n\nThe planet has a diameter of about 4,220 miles (6,791 km), making it roughly half the size of Earth. Despite its smaller size, Mars has a surface area comparable to Earth's dry land. Its gravity is about 38% of Earth's surface gravity.\n\nA year on Mars is longer than an Earth year, lasting 687 Earth days, while a Martian day, called a sol, is similar to Earth's, at about 24 hours and 40 minutes. Mars experiences seasons similar to Earth due to its axial tilt.\n\nMars is home to Olympus Mons, the tallest mountain in the solar system, which is about three times the height of Mount Everest. The planet also features Valles Marineris, a canyon system that is among the deepest and longest in the solar system.\n\nCurrently, Mars is explored by robotic missions, such as NASA's Perseverance rover and Mars Reconnaissance Orbiter.""}]",True,186856627.115571,186856628.767346,186857090.987208,186868195.906319,186869158.219913,,,2026-12-27T10:07:46.254973+00:00,2026-12-27T10:07:46.256623+00:00,2026-12-27T10:07:46.718844+00:00,2026-12-27T10:07:57.823764+00:00,2026-12-27T10:07:58.786077+00:00,,,,459.78,10637.36,960.91,429.76,,,,,,,,,,,Mars has two moons: Phobos and Deimos.,"Mars is orbited by two small moons, called Phobos and Deimos.","This environment is a controlled-access roadway at dusk, characterized by security checkpoints and transitionary lighting. For a humanoid robot, the environment is defined by structured navigational paths, high-visibility obstacles, and variable lighting conditions.
+
+### 1. Global Context
+*   **Location Type:** Institutional entrance/security checkpoint (indicated by ""D.T.U. SECURITY"" signage).
+*   **Time of Day:** Late dusk/twilight. The sky is a deep blue with fading natural light.
+*   **Ambient Condition:** Cool, low-light environment with significant artificial point-source illumination.
+
+### 2. Terrain and Navigational Surface
+*   **Surface Material:** Level, dark asphalt roadway.
+*   **Markings:** A white-striped pedestrian crosswalk (zebra crossing) is visible in the mid-ground, indicating a designated crossing zone.
+*   **Navigational Constraints:** The path is heavily constrained by man-made barriers. Movement is restricted to the gaps between barriers and the paved road surface.
+*   **Boundaries:** The road is bordered by low concrete curbs and elevated planted areas containing bushes and mature trees.
+
+### 3. Obstacle Map (Static)
+*   **Immediate Foreground:** 
+    *   **Right:** A large, waist-high metal mesh security gate/fence positioned at an angle. 
+    *   **Left/Bottom:** Heavy-duty, high-visibility yellow/orange plastic water-filled barriers (approx. 1 meter height) with printed text.
+*   **Mid-Ground:** 
+    *   A secondary line of yellow plastic barriers blocking the main thoroughfare, creating a zig-zag or ""chicaned"" path for traffic.
+    *   Vertical streetlight poles (metallic, thin diameter).
+*   **Peripheral:** 
+    *   Dense vegetation, including mature trees with an overhanging canopy and smaller shrubs at ground level. These represent non-navigable soft boundaries.
+
+### 4. Dynamic Agents (Moving Objects)
+*   **Vehicular:** A high-speed dynamic obstacle (motorcycle) is passing from left to right in the mid-foreground. Motion blur indicates a speed significantly higher than walking pace.
+*   **Human:** Two human pedestrians are stationary or moving slowly near the barriers on the right side of the road. 
+
+### 5. Illumination and Sensor Environment
+*   **Primary Light Sources:** Multiple double-headed, warm-toned (yellow/orange) LED or sodium-vapor streetlights elevated on poles. 
+*   **Sensor Challenges:** 
+    *   **High Contrast:** Bright light ""pools"" directly under lamps contrasted with deep shadows under the tree canopy.
+    *   **Bloom/Glare:** Looking directly toward light sources may cause sensor saturation or lens flare.
+    *   **Motion Blur:** Fast-moving objects (motorcycles) may be difficult to track accurately in low light.
+
+### 6. Semantic and Symbolic Information
+*   **Textual Cues:** Barriers clearly state ""D.T.U. SECURITY"" and ""SPEED LIMIT 20 K.M.P.H."" This identifies the zone as a restricted speed area.
+*   **Visual Cues:** A red-bordered triangular warning sign (likely indicating a roundabout or intersection ahead) is visible in the center background. High-visibility yellow/orange color schemes on barriers denote ""caution"" and ""no-go"" zones.",False,[],[],gemini-2.5-flash-lite,gemini-3-flash-preview,False,True,,,"{""scene"": [1090, 719, 876], ""gemini"": [1179, 11, null], ""tts_chars"": null}",,,12531.1,reference photo (frontend/public/srm1.webp),success
+T2,20261227T100335-e7d4c6,M06,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:08:40.796959+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,19.8,M06,memory,text_injection,,en,What is my favourite colour?,Green,preceding turn / stable fact,"[{""user"": ""My favourite colour is green."", ""assistant"": ""Your favorite color is green.""}]",True,186898397.145063,186898399.079068,186898881.487735,186909506.864167,186910401.288961,,,2026-12-27T10:08:28.025003+00:00,2026-12-27T10:08:28.026936+00:00,2026-12-27T10:08:28.509344+00:00,2026-12-27T10:08:39.134721+00:00,2026-12-27T10:08:40.029146+00:00,,,,481.98,10194.33,894.16,709.52,,,,,,,,,,,Your favorite color is green.,"I don’t have personal preferences, but if I could pick a favorite color, I’d choose green.","This environmental context is designed as a data input for a humanoid robot's navigation and perception systems, describing the scene from a ground-level perspective.
+
+### **1. Global Context & Mission Parameters**
+*   **Location Type:** Outdoor roadway, likely a campus or facility entrance/checkpoint (indicated by ""D.T.U. SECURITY"" signage).
+*   **Time/Lighting:** Dusk/Early evening. Ambient light is low. Primary illumination is provided by warm-toned artificial street lamps.
+*   **Atmospheric Conditions:** Clear, dry. High contrast between illuminated areas and deep shadows under trees.
+
+### **2. Surface & Terrain Map**
+*   **Primary Surface:** Dark asphalt roadway.
+*   **Tactile Markers:** A white-striped pedestrian zebra crossing is located directly ahead.
+*   **Boundaries:** Concrete curbs separate the roadway from elevated dirt/planted areas.
+*   **Traversal Status:** Mostly level, but cluttered with man-made obstacles.
+
+### **3. Static Obstacles & Navigation Hazards**
+*   **Temporary Barriers:** Multiple yellow plastic ""jersey"" style barriers labeled ""D.T.U. SECURITY"" are positioned to channel traffic. They are approximately 0.8 to 1 meter in height.
+*   **Fixed Fencing:** Large, yellow metal mesh security gates/barriers are placed across the road, creating a narrow designated passage.
+*   **Infrastructure:** Multiple tall, dual-arm metal lamp posts are situated along the roadside.
+*   **Vegetation:** Dense tree lines and bushes (palms and deciduous) line the perimeter, acting as non-traversable boundaries.
+*   **Signage:** 
+    *   Speed limit warnings on barriers: ""SPEED LIMIT 20 K.M.P.H.""
+    *   Red triangular warning sign (triangular shape) in the mid-ground.
+    *   Blue information boards in the background.
+
+### **4. Dynamic Elements & Moving Hazards**
+*   **High-Priority Hazard:** A motorcycle is moving toward the camera position from the left mid-ground. Motion blur suggests a speed higher than walking pace; requires immediate tracking.
+*   **Pedestrians:** Two human figures are stationary/slow-moving on the right side near the metal barriers. One is wearing a dark backpack. Monitor for unpredictable movement across the roadway.
+
+### **5. Sensor Constraints & Perception Notes**
+*   **Visual Noise:** High-intensity point sources of light (street lamps) may cause lens flare or sensor saturation.
+*   **Shadow Zones:** Areas between the pools of light are in deep shadow; IR or LiDAR may be required for accurate depth perception of obstacles in these zones.
+*   **Navigation Path:** The robot must navigate a ""slalom"" or ""choke point"" created by the staggered yellow plastic and metal barriers.
+*   **Social Navigation:** The robot should yield to the approaching motorcycle and maintain a respectful social distance from the pedestrians on the right.",False,[],[],gemini-2.5-flash-lite,gemini-3-flash-preview,False,False,,,"{""scene"": [1090, 626, 926], ""gemini"": [831, 6, null], ""tts_chars"": null}",,,12004.1,reference photo (frontend/public/srm1.webp),success
+T2,20261227T100335-e7d4c6,M07,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:09:24.622628+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,21.6,M07,memory,text_injection,,en,Which century did he live in?,16th-17th century (1564-1616),preceding turn / stable fact,"[{""user"": ""Who wrote Romeo and Juliet?"", ""assistant"": ""William Shakespeare wrote Romeo and Juliet.""}]",True,186940895.62168,186940903.597343,186941836.357255,186953375.594854,186954234.35022,,,2026-12-27T10:09:10.523478+00:00,2026-12-27T10:09:10.531462+00:00,2026-12-27T10:09:11.464214+00:00,2026-12-27T10:09:23.003452+00:00,2026-12-27T10:09:23.862208+00:00,,,,924.32,10523.61,858.48,612.61,,,,,,,,,,,William Shakespeare lived in the 16th and 17th centuries.,"Correct—Shakespeare was born in 1564 and died in 1616, living across the late 16th century and early 17th century.","This environmental context is designed as a data-rich summary for a humanoid robot’s perception and navigation systems.
+
+### **Global Context**
+*   **Environment Type:** Outdoor, paved roadway/campus entrance.
+*   **Time of Day:** Twilight/Dusk. High ambient sky light mixed with artificial point-source lighting.
+*   **Location Identifier:** Delhi Technological University (DTU) campus (based on signage).
+*   **General Navigation State:** Complex, semi-structured environment with multiple static and dynamic obstacles.
+
+### **Terrain and Surfaces**
+*   **Primary Surface:** Flat, dark asphalt roadway.
+*   **Navigation Markers:** A white painted zebra-striped crosswalk is located in the mid-ground, spanning the width of the road.
+*   **Boundaries:** Concrete curbs separate the roadway from elevated planter beds and pedestrian areas.
+
+### **Static Obstacles (Fixed & Semi-Permanent)**
+*   **Yellow Plastic Barriers:** Multiple large, interlocking yellow plastic safety barriers are positioned on the road surface. These are marked ""D.T.U. SECURITY"" and ""SPEED LIMIT 20 K.M.P.H."" These represent significant non-traversable volumes.
+*   **Metal Fencing:** Yellow-painted metal mesh barricades are positioned to the right and center, further restricting movement paths.
+*   **Street Lighting:** Multiple tall, metal lamp posts with curved arms.
+    *   *Note for Vision Sensors:* These provide warm-toned illumination but create high-contrast shadows and potential glare on the camera lens.
+*   **Vegetation:** Dense overhead tree canopy and smaller bushes in planters along the curb. These are non-traversable but do not immediately block the main path.
+*   **Signage:** A red triangular warning sign and a blue information board are visible in the mid-ground.
+
+### **Dynamic Agents (Moving/Potential Movement)**
+*   **Motorized Vehicle:** A motorcycle/scooter is currently in motion on the left side of the frame, moving across the robot's potential field of view. Its blurred state indicates significant velocity relative to the camera.
+*   **Pedestrians:** Two human agents are standing near the metal barrier on the right side of the road. One is wearing a backpack. While currently stationary, they are unpredictable dynamic agents.
+
+### **Navigation Strategy Recommendations**
+*   **Path Planning:** The primary clear path lies through the center-right, navigating through the gap between the yellow plastic barriers and the metal mesh fence, following the crosswalk.
+*   **Sensor Calibration:** Adjust visual gain for low-light/mixed-light conditions. Be aware of long shadows cast by streetlights which may be misidentified as ground features.
+*   **Hazard Detection:** High priority on tracking the moving motorcycle on the left and monitoring the pedestrians on the right for sudden movement into the roadway.",False,[],[],gemini-2.5-flash-lite,gemini-3-flash-preview,False,False,,,"{""scene"": [1090, 601, 947], ""gemini"": [809, 16, null], ""tts_chars"": null}",,,13338.7,reference photo (frontend/public/srm1.webp),success
+T2,20261227T100335-e7d4c6,M08,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:10:08.247634+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,21.9,M08,memory,text_injection,,en,What time is my meeting?,Four o'clock,preceding turn / stable fact,"[{""user"": ""I have a meeting at four o'clock."", ""assistant"": ""I can help you find your meeting location. Please specify the building or department.""}]",True,186983825.125844,186983825.770723,186984333.368041,186996005.829009,186998062.335488,,,2026-12-27T10:09:53.452983+00:00,2026-12-27T10:09:53.453625+00:00,2026-12-27T10:09:53.961225+00:00,2026-12-27T10:10:05.633687+00:00,2026-12-27T10:10:07.690193+00:00,,,,506.24,11044.49,2056.08,460.06,,,,,,,,,,,I do not have access to your personal schedule. Please refer to the university's official calendar or your department for meeting times.,I don’t have access to your personal schedule—please check the university’s official calendar or contact your department for meeting times.,"**Environmental Context for Humanoid Robot Input:**
+
+**1. Global Context & Location:**
+*   **Setting:** Controlled outdoor roadway entrance/checkpoint, likely a university campus (Signage indicates ""D.T.U. SECURITY"" - Delhi Technological University).
+*   **Time/Lighting:** Twilight/Dusk. Low natural ambient light (deep blue sky). Significant artificial illumination from multiple overhead street lamps providing warm-toned, non-uniform light.
+*   **General Terrain:** Flat, paved asphalt roadway transitioning into landscaped areas with soil and vegetation.
+
+**2. Navigation & Surface Data:**
+*   **Primary Surface:** Level asphalt road.
+*   **Markings:** A white-striped pedestrian crosswalk is visible in the mid-ground, spanning the width of the accessible road.
+*   **Path Constraints:** The navigable path is narrowed and defined by several layers of security barriers.
+
+**3. Static Obstacle Map:**
+*   **Traffic Barriers:** 
+    *   Multiple yellow metal mesh fences/gates (approx. 1 meter high) positioned across the road.
+    *   Several heavy-duty, solid yellow plastic ""Jersey"" style barriers (marked ""D.T.U. SECURITY"") placed at ground level.
+*   **Infrastructure:** Multiple tall, vertical metallic street light poles with curved arms.
+*   **Vegetation:** Large, mature trees with dense canopies overhanging the road. Potted shrubs and dense bushes define the perimeter of the paved area.
+*   **Signage:** Low-level text on barriers (Speed Limit 20 K.M.P.H.). One triangular red-bordered warning sign (yield or hazard) located centrally in the background. Blue rectangular informational signboards in the far mid-ground.
+
+**4. Dynamic Entities & Hazards:**
+*   **Active Vehicle:** A single motorcycle is moving at moderate speed from the left foreground toward the right, appearing blurred (high-priority avoidance zone).
+*   **Pedestrians:** Two stationary human subjects are standing near a barrier on the right side of the road.
+*   **Potential Hazards:** Low visibility in shadowed areas between street lamps; potential for glare when sensors are oriented toward artificial light sources.
+
+**5. Operational Parameters/Directives:**
+*   **Speed Regulation:** Environment indicates a 20 K.M.P.H. maximum speed limit.
+*   **Access Control:** This is a restricted zone; proceed toward the ""D.T.U. SECURITY"" checkpoint with caution.
+*   **Sensor Warning:** High contrast between bright light pools and deep shadows may require HDR (High Dynamic Range) visual processing for accurate obstacle detection.",True,[],"[""SRMIST KTR University meeting schedule"", ""SRMIST KTR University academic calendar 2026""]",gemini-2.5-flash-lite,gemini-3-flash-preview,False,True,,,"{""scene"": [1090, 557, 923], ""gemini"": [776, 60, null], ""tts_chars"": null}",,,14237.2,reference photo (frontend/public/srm1.webp),success
+T2,20261227T100335-e7d4c6,M09,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-flashlite-v1,2026-12-27T10:10:49.884496+00:00,20261227T100335-e7d4c6,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,20.8,M09,memory,text_injection,,en,Does it live on land or in water?,In water (blue whale),preceding turn / stable fact,"[{""user"": ""What is the largest animal on Earth?"", ""assistant"": ""The blue whale is the largest animal on Earth.""}]",True,187028097.152457,187028098.605382,187028689.596753,187038888.170618,187039804.21248,,,2026-12-27T10:10:37.725009+00:00,2026-12-27T10:10:37.726461+00:00,2026-12-27T10:10:38.317453+00:00,2026-12-27T10:10:48.516032+00:00,2026-12-27T10:10:49.432070+00:00,,,,589.83,9357.95,915.68,383.94,,,,,,,,,,,The blue whale lives in the ocean.,Blue whales inhabit the ocean.,"To provide an environmental context for a humanoid robot, the scene can be broken down into the following categories:
+
+### 1. General Atmospheric Conditions
+*   **Time of Day:** Dusk or dawn (low ambient light, sky is a pale blue).
+*   **Lighting:** Primary illumination comes from multiple overhead warm-toned (yellow) streetlights. This creates high-contrast areas of light and deep shadow, particularly under the tree canopy.
+*   **Weather:** Clear; no precipitation or fog visible.
+
+### 2. Terrain and Navigation Surfaces
+*   **Primary Surface:** Flat, dark asphalt roadway.
+*   **Navigation Markings:** A white-striped pedestrian crosswalk (zebra crossing) is located directly ahead on the road surface.
+*   **Secondary Surfaces:** Concrete curbs separate the road from planted areas. Some areas appear to be paved sidewalks behind the barriers.
+
+### 3. Static Obstacles and Perimeter Infrastructure
+*   **Traffic Barriers:** 
+    *   **Plastic:** Several heavy-duty yellow plastic water-filled style barriers (labeled ""D.T.U. SECURITY"") are positioned in the foreground and mid-ground to direct traffic.
+    *   **Metal:** Large metal-framed mesh barriers are positioned to the right and center-mid-ground, creating a physical fence-like perimeter.
+*   **Vertical Obstacles:** 
+    *   Multiple tall, arched metal streetlight poles are placed along the road edges.
+    *   A triangular road warning sign (indicating a roundabout or intersection ahead) is visible in the mid-ground.
+    *   A blue rectangular information board is located further back on the left.
+*   **Vegetation:** 
+    *   Dense, high-canopy trees line both sides of the road.
+    *   Medium-sized bushes in planters and palm trees are interspersed along the roadside, creating visual and physical blocks.
+
+### 4. Dynamic Objects and Potential Hazards
+*   **High-Speed Hazard:** A motorcycle is moving rapidly from right to left in the immediate foreground (indicated by significant motion blur). 
+*   **Human Presence:** Two pedestrians are standing stationary near the metal barriers on the right side of the road. They represent unpredictable dynamic elements.
+*   **Speed Constraints:** Signage on the barriers indicates a ""SPEED LIMIT 20 K.M.P.H.,"" suggesting a controlled, low-speed environment.
+
+### 5. Spatial Geometry for Path Planning
+*   **Path Clearance:** The primary navigable path for the robot is forward across the zebra crossing, though it must navigate between the various yellow and metal barriers which narrow the available corridor.
+*   **Overhead Clearance:** Generally high due to the tall streetlights, though low-hanging branches from the trees on the left and right may need to be monitored by height sensors.",False,[],[],gemini-2.5-flash-lite,gemini-3-flash-preview,False,True,,,"{""scene"": [1090, 589, 833], ""gemini"": [806, 8, null], ""tts_chars"": null}",,,11707.1,reference photo (frontend/public/srm1.webp),success

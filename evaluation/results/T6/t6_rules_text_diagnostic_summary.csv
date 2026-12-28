@@ -1,0 +1,7 @@
+﻿group,positives,expected_action_detected,exact_action_only,negatives,false_triggers,arm_expected,arm_message_correct,place_expected,place_topic_published
+all,30,30,30,20,10,18,18,12,0
+bye,6,6,6,0,0,6,6,0,0
+handshake,6,6,6,0,0,6,6,0,0
+hello,6,6,6,0,0,6,6,0,0
+place:IR,6,6,6,0,0,0,0,6,0
+place:admission,6,6,6,0,0,0,0,6,0

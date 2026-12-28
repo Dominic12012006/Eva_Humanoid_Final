@@ -1,0 +1,228 @@
+{
+ "T1-A synthetic, alternative models": {
+  "expected": 20,
+  "attempted": 20,
+  "successful": 20,
+  "failed": 0,
+  "pending": 0,
+  "status": "COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": false,
+  "blockers": [],
+  "results": "evaluation/results/T1/t1_latency_synthetic_raw.csv"
+ },
+ "T1-B synthetic, alternative models": {
+  "expected": 20,
+  "attempted": 5,
+  "successful": 5,
+  "failed": 0,
+  "pending": 15,
+  "status": "PARTIALLY_COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": false,
+  "blockers": [
+   "Groq free limits: 100 requests and 200,000 tokens a day per key; OpenRouter web search is billed and the account balance is negative; remaining pairs will be run as a full set on Groq answers"
+  ],
+  "results": "evaluation/results/T1/t1_scene_ablation_synthetic_raw.csv"
+ },
+ "T3 synthetic, alternative models": {
+  "expected": 45,
+  "attempted": 15,
+  "successful": 15,
+  "failed": 0,
+  "pending": 30,
+  "status": "PARTIALLY_COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": false,
+  "blockers": [
+   "Groq free limits: 100 requests and 200,000 tokens a day per key; OpenRouter web search is billed and the account balance is negative"
+  ],
+  "results": "evaluation/results/T3/t3_multilingual_synthetic_raw.csv"
+ },
+ "T6 synthetic speech, alternative models": {
+  "expected": 20,
+  "attempted": 20,
+  "successful": 20,
+  "failed": 0,
+  "pending": 0,
+  "status": "COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": false,
+  "blockers": [],
+  "results": "evaluation/results/T6/t6_actions_synthetic_raw.csv"
+ },
+ "T1-A": {
+  "expected": 100,
+  "attempted": 20,
+  "successful": 18,
+  "failed": 2,
+  "pending": 80,
+  "status": "PARTIALLY_COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": true,
+  "blockers": [
+   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+   "Webcam scenes not captured",
+   "Groq free tier: 100 requests per day"
+  ],
+  "results": "evaluation/results/T1/t1_latency_raw.csv"
+ },
+ "T1-B": {
+  "expected": 40,
+  "attempted": 14,
+  "successful": 14,
+  "failed": 0,
+  "pending": 26,
+  "status": "PARTIALLY_COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": true,
+  "blockers": [
+   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+   "Webcam scenes not captured",
+   "Groq free tier: 100 requests per day"
+  ],
+  "results": "evaluation/results/T1/t1_scene_ablation_groq_raw.csv"
+ },
+ "T2": {
+  "expected": 60,
+  "attempted": 50,
+  "successful": 45,
+  "failed": 5,
+  "pending": 10,
+  "status": "PARTIALLY_COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": true,
+  "blockers": [
+   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+   "Webcam scenes not captured",
+   "Two human scorers",
+   "Groq free tier: 100 requests per day"
+  ],
+  "results": "evaluation/results/T2/t2_answers_raw.csv"
+ },
+ "T2-B": {
+  "expected": 40,
+  "attempted": 0,
+  "successful": 0,
+  "failed": 0,
+  "pending": 40,
+  "status": "BLOCKED",
+  "validation": null,
+  "human_participation_required": true,
+  "blockers": [
+   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+   "RAG is not in the deployed code; this arm is a reconstruction from chunks.py and commented code",
+   "Two human scorers"
+  ],
+  "results": null
+ },
+ "T3": {
+  "expected": 135,
+  "attempted": 0,
+  "successful": 0,
+  "failed": 0,
+  "pending": 135,
+  "status": "BLOCKED",
+  "validation": null,
+  "human_participation_required": true,
+  "blockers": [
+   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+   "Webcam scenes not captured",
+   "Hindi and Tamil reviewers",
+   "Groq free tier: 100 requests per day"
+  ],
+  "results": null
+ },
+ "T4-A/B human": {
+  "expected": 160,
+  "attempted": 160,
+  "successful": 160,
+  "failed": 0,
+  "pending": 0,
+  "status": "COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": true,
+  "blockers": [],
+  "results": "evaluation/results/T4/t4_wake_word_raw.csv"
+ },
+ "T4-A/B synthetic diagnostic": {
+  "expected": 160,
+  "attempted": 160,
+  "successful": 160,
+  "failed": 0,
+  "pending": 0,
+  "status": "COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": false,
+  "blockers": [],
+  "results": "evaluation/results/T4/t4_wake_word_raw.csv"
+ },
+ "T4-C": {
+  "expected": 8,
+  "attempted": 8,
+  "successful": 8,
+  "failed": 0,
+  "pending": 0,
+  "status": "COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": false,
+  "blockers": [],
+  "results": "evaluation/results/T4/t4_negative_monitoring.csv"
+ },
+ "T5": {
+  "expected": 1080,
+  "attempted": 0,
+  "successful": 0,
+  "failed": 0,
+  "pending": 1080,
+  "status": "PENDING_HUMAN_INPUT",
+  "validation": null,
+  "human_participation_required": true,
+  "blockers": [],
+  "results": null
+ },
+ "T6 speech": {
+  "expected": 50,
+  "attempted": 0,
+  "successful": 0,
+  "failed": 0,
+  "pending": 50,
+  "status": "BLOCKED",
+  "validation": null,
+  "human_participation_required": true,
+  "blockers": [
+   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
+   "Webcam scenes not captured",
+   "Groq free tier: 100 requests per day"
+  ],
+  "results": null
+ },
+ "T6 rule diagnostic": {
+  "expected": 50,
+  "attempted": 50,
+  "successful": 50,
+  "failed": 0,
+  "pending": 0,
+  "status": "COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": false,
+  "blockers": [],
+  "results": "evaluation/results/T6/t6_rules_text_diagnostic_raw.csv"
+ },
+ "T3 synthetic ASR diagnostic": {
+  "expected": 90,
+  "attempted": 90,
+  "successful": 90,
+  "failed": 0,
+  "pending": 0,
+  "status": "COMPLETE",
+  "validation": "PASSED",
+  "human_participation_required": false,
+  "blockers": [],
+  "results": "evaluation/results/T3/t3_asr_synthetic_diagnostic_raw.csv"
+ },
+ "Physical experiments": {
+  "status": "NOT_APPLICABLE",
+  "note": "Section 11 exclusions: they need the robot."
+ }
+}

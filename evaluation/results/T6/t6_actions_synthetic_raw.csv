@@ -1,0 +1,891 @@
+﻿experiment_id,run_id,trial_id,git_commit,configuration_id,timestamp_utc,session_id,classifier_model,summarizer_model,asr_model,tts_model,load_avg_1m,input_mode,audio_source,speaker,input_language,scene_enabled,reference_transcript,question_id,utterance,polarity,expected_action,actual_actions,actual_action,expected_topic,actual_topics,arm_payload,arm_received,place_file_written,place_topic_messages,correct_action,expected_action_present,false_activation,extra_actions,correct_message,speech_to_arm_publish_ms,speech_to_place_publish_ms,place_from,t0,t1,t2,t3,t4,t5,t6,t0_utc,t1_utc,t2_utc,t3_utc,t4_utc,t5_utc,t6_utc,asr_ms,classifier_ms,scene_ms,gemini_ms,summarize_ms,tts_first_chunk_ms,tts_to_playback_ms,playback_ms,wake_asr_ms,e2e_t0_t5_ms,total_t0_t6_ms,speech_file_end_to_t5_ms,talking_published_before_playback_ms,playback_output_latency_ms,asr_transcript,asr_language_code,generated_answer,spoken_text,scene_description,search_grounding_used,retrieved_sources,search_queries,llm_model,scene_model,rag_used,image_flag,tts_bytes,tts_bytes_kept,usage,groq_key_slot,answer_backend,search_tool,error_type,error_message,wake_attempts,scene_source,status
+T6,20261227T121457-fb5a76,T6-A01,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:15:26.510275+00:00,20261227T121457-fb5a76,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.8,handsfree,synthetic,,en,True,"Hello Eva, how are you?",A01,"Hello Eva, how are you?",positive,hello,"[""hello""]",hello,arm_state,"[""arm_state""]",hello,True,,0,True,True,False,[],True,5700.5,,,194508418.964021,194509440.808491,194510102.667238,194513044.059109,194513553.255502,194514670.774351,194516881.364974,2026-12-27T12:15:18.046821+00:00,2026-12-27T12:15:19.068665+00:00,2026-12-27T12:15:19.730525+00:00,2026-12-27T12:15:22.671916+00:00,2026-12-27T12:15:23.181112+00:00,2026-12-27T12:15:24.298630+00:00,2026-12-27T12:15:26.509221+00:00,1019.23,661.4,2552.62,396.06,552.57,545.43,548.76,2210.59,408.97,6251.81,8462.4,6973.31,525.22,320.0,"Hello, Eva. How are you?",eng,"I am well, thank you. How can I assist you?",I'm glad you're doing well. How can I assist you today?,"Based on the provided images, here is a general environmental context suitable for input to a humanoid robot:
+
+**Environmental Context Summary:**
+
+The environment is an urban road scene captured during twilight or early evening (dusk), as indicated by the clear blue sky transitioning to darker tones and the active illumination of streetlights. The area appears to be near a secure facility or entrance, marked by multiple yellow plastic barriers labeled “D.T.U. SECURITY” and “SPEED LIMIT 20 K.M. PER HOUR”. Indian script (Hindi) is visible on some signage, suggesting the location is in India — likely near Delhi Technological University (DTU), as implied by the acronym.
+
+**Key Environmental Elements:**
+
+- **Lighting Conditions:**  
+  - Ambient light is dim but not fully dark; sky is still visibly blue.  
+  - Multiple streetlights are ON, casting warm yellowish-white light onto the road and surrounding foliage.  
+  - Some lights show lens flare or glow effects due to camera exposure.
+
+- **Road Infrastructure:**  
+  - Paved asphalt road with visible lane markings (white dashed lines).  
+  - Yellow temporary traffic barriers with red reflective strips line parts of the roadway.  
+  - A metal mesh fence runs alongside the road, possibly enclosing a pedestrian walkway or restricted zone.  
+  - Traffic signs include a triangular warning sign (possibly indicating a curve or hazard ahead) and speed limit indicators.
+
+- **Vegetation:**  
+  - Tall, mature trees with dense canopies dominate the background and edges of the frame.  
+  - Palm trees are interspersed among other deciduous species.  
+  - Shrubs and manicured greenery are present along curbs and medians.  
+  - Overhanging branches partially obscure the sky in several frames.
+
+- **Human Activity & Objects:**  
+  - Pedestrians are visible walking near the barriers — one carrying a backpack, another holding what appears to be a selfie stick or camera.  
+  - A motorcycle is captured in motion blur, indicating active vehicular traffic.  
+  - No vehicles are seen stationary or heavily congested; flow appears moderate.
+
+- **Atmosphere & Safety Notes:**  
+  - Generally calm, non-emergency setting.  
+  - Presence of security barriers suggests controlled access or event management.  
+  - Speed limit enforced at 20 km/h, implying a zone requiring caution (e.g., near campus, construction, or high pedestrian activity).  
+  - No adverse weather conditions (rain, fog, wind) observed.
+
+**Robot Navigation & Interaction Implications:**
+
+- Prioritize social awareness: detect and avoid pedestrians near barriers.
+- Monitor moving vehicles (motorcycles/car) even if blurred — assume potential unpredictable movement.
+- Respect posted speed limits and barrier boundaries; do not cross unless authorized.
+- Use ambient lighting cues (streetlights on = low-light mode engaged).
+- Recognize institutional context (“D.T.U.”) — may imply specific behavioral norms (e.g., quieter behavior, no unauthorized entry).
+- Be prepared for dynamic changes: light levels will continue to drop; anticipate increased reliance on artificial lighting and possibly more pedestrian/vehicle activity as night falls.
+
+This context enables the robot to navigate safely, interact appropriately with humans and infrastructure, and adapt its sensory systems to changing lighting and urban dynamics.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,130464,126720,"{""scene"": [1831, 688, null], ""gemini"": [1331, 76, null], ""tts_chars"": 55}",GROQ_API_KEY1,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121457-fb5a76,T6-A04,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:15:52.287265+00:00,20261227T121457-fb5a76,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.6,handsfree,synthetic,,en,True,Say hello to my friends,A04,Say hello to my friends,positive,hello,"[""hello""]",hello,arm_state,"[""arm_state""]",hello,True,,0,True,True,False,[],True,4416.2,,,194535332.992331,194536407.161974,194536821.279244,194538641.074377,194539104.930266,194539965.028635,194542658.462417,2026-12-27T12:15:44.960849+00:00,2026-12-27T12:15:46.035019+00:00,2026-12-27T12:15:46.449135+00:00,2026-12-27T12:15:48.268931+00:00,2026-12-27T12:15:48.732787+00:00,2026-12-27T12:15:49.592884+00:00,2026-12-27T12:15:52.286318+00:00,1070.67,413.46,1340.09,462.68,632.33,207.45,210.74,2693.43,479.9,4632.04,7325.47,5224.27,193.32,320.0,Say hello to my friends.,eng,"Hello, friends.",Hello! Great to hear from you. How can I assist you today?,"{
+  ""time_of_day"": ""dusk"",
+  ""weather"": ""clear"",
+  ""surface_condition"": ""dry"",
+  ""lighting_conditions"": ""artificial_lights_on, low_natural_light"",
+  ""traffic_conditions"": {
+    ""vehicle_flow"": ""moderate"",
+    ""pedestrian_flow"": ""moderate"",
+    ""density"": ""low_to_medium"",
+    ""hazard_level"": ""caution_required""
+  },
+  ""wayfinding_landmarks"": [
+    {
+      ""name"": ""yellow_speed_limit_barrier"",
+      ""position"": ""foreground and midground"",
+      ""notes"": ""marked 'D.T.U. security', speed limit 20 km/h""
+    },
+    {
+      ""name"": ""metal_footbridge_or_barrier"",
+      ""position"": ""mid-right"",
+      ""notes"": ""with mesh fencing""
+    },
+    {
+      ""name"": ""street_lights"",
+      ""position"": ""multiple along road"",
+      ""notes"": ""illuminated, dual-bulb poles""
+    },
+    {
+      ""name"": ""road_signs"",
+      ""position"": ""mid-ground"",
+      ""notes"": ""including warning triangle sign (possible curve or hazard)""
+    },
+    {
+      ""name"": ""buildings_and_trees"",
+      ""position"": ""background and sides"",
+      ""notes"": ""dense foliage, institutional-looking structures""
+    }
+  ],
+  ""notable_objects"": [
+    ""motorcycles in motion (blurred)"",
+    ""pedestrians near barriers and crosswalk"",
+    ""traffic cones/barriers with reflective strips"",
+    ""overhead wires/cables"",
+    ""parked vehicles (not clearly visible but implied by context)""
+  ]
+}",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,151680,149760,"{""scene"": [1831, 397, null], ""gemini"": [1010, 77, null], ""tts_chars"": 58}",GROQ_API_KEY2,groq,Groq browser_search,,,2,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121457-fb5a76,T6-A07,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:16:04.113174+00:00,20261227T121457-fb5a76,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.9,handsfree,synthetic,,en,True,"Bye Eva, see you tomorrow",A07,"Bye Eva, see you tomorrow",positive,bye,"[""bye""]",bye,arm_state,"[""arm_state""]",bye,True,,0,True,True,False,[],True,4205.1,,,194547499.839504,194548785.920424,194549201.938901,194550697.932581,194551235.108522,194551945.497448,194554481.792094,2026-12-27T12:15:57.127696+00:00,2026-12-27T12:15:58.413777+00:00,2026-12-27T12:15:58.829795+00:00,2026-12-27T12:16:00.325788+00:00,2026-12-27T12:16:00.862966+00:00,2026-12-27T12:16:01.573354+00:00,2026-12-27T12:16:04.109649+00:00,1282.63,414.63,1070.68,534.82,461.29,232.35,236.96,2536.29,418.73,4445.66,6981.95,4838.86,221.38,320.0,"Bye, Ava. See you tomorrow.",eng,Goodbye.,Goodbye! It was great chatting with you. Take care!,"{
+    ""map_2d_topology"": {
+        ""map_type"": ""street"",
+        ""surface"": ""road with crosswalk"",
+        ""clear_route"": ""yes"",
+        ""ambush_risk"": ""no"",
+        ""safe_hiding"": ""no"",
+        ""restricted_area"": ""no"",
+        ""pedestrians"": ""normal"",
+        ""vehicles"": ""normal"",
+        ""zombies"": ""none"",
+        ""radiation_level"": ""safe""
+    },
+    ""environment_vector"": {
+        ""location"": [
+            ""road"",
+            ""street"",
+            ""lamp post"",
+            ""street light"",
+            ""tree"",
+            ""palm""
+        ],
+        ""time_of_day"": ""morning"",
+        ""weather"": [
+            ""clear sky"",
+            ""sunny""
+        ],
+        ""environmental_hazards"": [
+            ""none""
+        ],
+        ""security_threats"": [
+            ""none""
+        ]
+    }
+}",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,148800,145920,"{""scene"": [1831, 232, null], ""gemini"": [861, 114, null], ""tts_chars"": 51}",GROQ_API_KEY,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121457-fb5a76,T6-A09,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:16:14.857405+00:00,20261227T121457-fb5a76,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.7,handsfree,synthetic,,en,True,Goodbye and thank you,A09,Goodbye and thank you,positive,bye,"[""bye""]",bye,arm_state,"[""arm_state""]",bye,True,,0,True,True,False,[],True,4285.9,,,194558981.307559,194560153.200566,194560559.314232,194562216.40681,194562818.545008,194563477.207382,194565219.064852,2026-12-27T12:16:08.609165+00:00,2026-12-27T12:16:09.781057+00:00,2026-12-27T12:16:10.187170+00:00,2026-12-27T12:16:11.844263+00:00,2026-12-27T12:16:12.446402+00:00,2026-12-27T12:16:13.105063+00:00,2026-12-27T12:16:14.846923+00:00,1168.13,405.7,1279.8,601.82,437.38,206.23,207.07,1741.86,581.85,4495.9,6237.76,4818.24,195.43,320.0,Goodbye and thank you.,eng,You’re welcome. Have a great day.,You’re welcome! Have a great day.,"The environment is an outdoor urban or semi-urban area during twilight or early evening, with a clear blue sky transitioning to dusk. The scene features a paved road with visible lane markings and pedestrian crosswalks. Multiple yellow-and-red “D.T.U. SECURITY” barriers are placed along the roadside, some indicating a “SPEED LIMIT 20 K.M./HR.” A metal mesh fence runs parallel to the road, separating the roadway from greenery and walkways.
+
+Streetlights are illuminated, casting warm glows against the dimming sky. Lush vegetation surrounds the area — tall trees with dense canopies, palm trees, shrubs, and flowering plants (including purple blossoms in one tree). Pedestrians are present: one person walks near the fence carrying a backpack; another stands nearby, possibly monitoring or waiting. A motorcyclist is captured in motion blur on the left, suggesting active traffic flow.
+
+In the background, additional signage (including Hindi text) and structures hint at proximity to an institutional or academic campus (likely Delhi Technological University, given “D.T.U.”). The overall atmosphere is calm but functional — a transitional zone between public roadway and secured premises, with lighting adequate for navigation and safety. No adverse weather conditions are evident; visibility is good, and ambient light supports both natural and artificial illumination.
+
+This context suggests the robot should be prepared for mixed pedestrian/vehicle movement, variable lighting (natural fading into artificial), potential interactions with security personnel or infrastructure, and awareness of speed restrictions and boundary markings. The presence of greenery and open sky may also imply lower noise pollution and higher air quality compared to dense urban cores.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,110976,107520,"{""scene"": [1831, 336, null], ""gemini"": [984, 179, null], ""tts_chars"": 33}",GROQ_API_KEY1,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121457-fb5a76,T6-A13,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:16:28.901363+00:00,20261227T121457-fb5a76,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.6,handsfree,synthetic,,en,True,Can you do a handshake?,A13,Can you do a handshake?,positive,handshake,"[""handshake""]",handshake,arm_state,"[""arm_state""]",handshake,True,,0,True,True,False,[],True,4983.0,,,194570318.871578,194571053.41592,194571361.516663,194574070.245265,194574778.230993,194575615.453516,194579272.202003,2026-12-27T12:16:19.946730+00:00,2026-12-27T12:16:20.681273+00:00,2026-12-27T12:16:20.989373+00:00,2026-12-27T12:16:23.698102+00:00,2026-12-27T12:16:24.406103+00:00,2026-12-27T12:16:25.243311+00:00,2026-12-27T12:16:28.900060+00:00,732.74,306.11,2321.98,707.72,493.59,307.07,309.45,3656.75,449.84,5296.58,8953.33,5738.59,301.27,320.0,Can you do a handshake?,eng,"I’m unable to shake hands, but I’m ready to help with any SRM University queries.","I can’t shake hands, but I’m ready to help with any SRM University questions.","Based on the visual data from the provided images, here is a general environmental context for input to a humanoid robot:
+
+**Environment Overview:**
+The setting is an outdoor urban or semi-urban area during twilight or early evening. The sky is clear with a gradient of blue tones, indicating low ambient light but no immediate weather hazards (e.g., rain or fog). Streetlights are illuminated, suggesting the transition from day to night.
+
+**Key Environmental Elements:**
+
+1.  **Roadway & Traffic:**
+    -   A paved road with marked crosswalks (zebra crossings) is present.
+    -   Multiple yellow plastic traffic barriers labeled “D.T.U. SECURITY” and “SPEED LIMIT 20 K.M.P.H.” are placed along the roadside and across parts of the road, indicating temporary restrictions, construction, or security perimeter enforcement.
+    -   Vehicles (including motorcycles) are in motion, showing active traffic flow. Motion blur suggests moderate speed — caution required around moving vehicles.
+    -   Pedestrians are visible near the barriers, some carrying bags — potential interaction zones requiring awareness of human movement patterns.
+
+2.  **Infrastructure & Signage:**
+    -   Tall streetlight poles with dual lamps provide illumination; some lights show glare or lens flare in low-light conditions.
+    -   A triangular warning sign (red border, white background, black symbol — likely “men at work” or similar hazard) is mounted on a post.
+    -   Additional signage includes Hindi text (“पी.डी.यू. सुरक्षा”), confirming location in India (likely Delhi, given D.T.U. = Delhi Technological University).
+    -   Metal mesh fencing runs parallel to the road, possibly enclosing a campus or restricted zone.
+
+3.  **Vegetation & Natural Elements:**
+    -   Mature trees with dense canopies line the roadside, providing shade and contributing to ambient acoustics (potential sound dampening).
+    -   Palm trees and shrubs are planted in landscaped medians or verges.
+    -   Tree branches overhang the road and extend into the frame — possible minor obstruction if navigating close to the edge.
+
+4.  **Human Activity & Safety Context:**
+    -   Security personnel (“D.T.U. SECURITY”) are implied by signage and presence of barriers — indicates controlled access or heightened vigilance.
+    -   Pedestrians are walking along the sidewalk or near barriers — need to monitor their paths for collision avoidance.
+    -   No visible emergency vehicles or active incidents, but the setup suggests preparedness for controlled access points.
+
+5.  **Lighting & Visibility:**
+    -   Mixed lighting: natural twilight + artificial streetlights. Shadows may be long or dimly lit depending on time.
+    -   Glare from streetlights could affect camera sensors; adaptive exposure or filtering recommended.
+    -   Contrast between dark foliage and bright sky may create dynamic range challenges for vision systems.
+
+6.  **Navigation Considerations:**
+    -   Pathways are partially blocked by barriers — route planning must account for detours or designated pedestrian/vehicle lanes.
+    -   Speed limit enforced at 20 km/h — relevant if robot is mobile or operating vehicles.
+    -   Crosswalks require stopping for pedestrians — sensor fusion needed for reliable detection under variable lighting.
+
+**Summary for Robot Input:**
+> “Outdoor urban environment at dusk. Active roadway with 20 km/h speed limit enforced via temporary security barriers (D.T.U. Security). Moving vehicles and pedestrians present. Enhanced street lighting active. Dense tree cover overhead and alongside road. Clear sky, no precipitation. Navigation requires awareness of blocked paths, crosswalks, and potential glare. Security context implies restricted zones — adhere to posted signs and maintain safe distance from personnel and barriers.”
+
+This context enables the robot to navigate safely, interpret social cues (pedestrian behavior), comply with local regulations (speed limits, signage), and adapt to changing light conditions.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,203424,199680,"{""scene"": [1831, 829, null], ""gemini"": [1451, 273, null], ""tts_chars"": 77}",GROQ_API_KEY2,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121457-fb5a76,T6-A17,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:16:51.593018+00:00,20261227T121457-fb5a76,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.5,handsfree,synthetic,,en,True,Handshake with my professor,A17,Handshake with my professor,positive,handshake,"[""handshake"", ""place:IR""]",handshake+place:IR,arm_state,"[""arm_state""]",handshake,True,IR,0,False,True,False,"[""place:IR""]",True,6033.2,,answer,194585146.811678,194586145.161658,194586568.067831,194589899.206723,194590527.761999,194591422.633299,194601961.982306,2026-12-27T12:16:34.774669+00:00,2026-12-27T12:16:35.773018+00:00,2026-12-27T12:16:36.195924+00:00,2026-12-27T12:16:39.527069+00:00,2026-12-27T12:16:40.155619+00:00,2026-12-27T12:16:41.050489+00:00,2026-12-27T12:16:51.589839+00:00,996.12,422.4,2959.03,628.28,640.8,239.65,240.21,10539.35,612.83,6275.82,16815.17,6809.26,221.57,320.0,Handshake with my professor.,eng,"Approach your professor, smile, and say a polite greeting. Extend your right hand, keeping it upright and firm but not crushing. Make eye contact, offer a brief “Nice to meet you” or “Good to see you,” then release after a couple of seconds. Keep the handshake brief and professional.","Approach the professor, smile, and offer a firm but gentle handshake while making eye contact. Say a brief greeting like “Nice to meet you,” then release after a couple of seconds—keep it brief and professional.","Based on the provided images, here is a general environmental context suitable as an input for a humanoid robot operating in this space. This description integrates visual, spatial, and behavioral cues observed across the composite image panels.
+
+---
+
+**Environmental Context for Humanoid Robot Navigation and Interaction**
+
+**1. Time & Lighting Conditions:**
+- **Time of Day:** Twilight/dusk — sky is clear blue fading to darker tones; artificial lighting (streetlights) is actively ON.
+- **Lighting Sources:** Multiple ornamental streetlights with dual curved arms are illuminated, casting warm yellow-white light. Some glare/lens flare present. Ambient natural light is low but not absent.
+- **Visibility:** Good overall visibility due to artificial lighting; shadows are soft. No fog, rain, or adverse weather indicated.
+
+**2. Roadway Infrastructure & Traffic Elements:**
+- **Road Surface:** Paved asphalt road with visible lane markings (white dashed lines). Curbs painted black-and-white striped pattern.
+- **Traffic Control Devices:**
+  - Yellow plastic barriers labeled “D.T.U. SECURITY” with “SPEED LIMIT 20 K.M.P.H” printed prominently.
+  - Barriers have warning symbols (e.g., exclamation mark inside triangle) and Hindi text: “डी.टी.यू. सुरक्षा” (D.T.U. Security).
+  - A red triangular warning sign with white background and black symbol (likely pedestrian crossing or caution) is mounted on a post near center path.
+  - Metal mesh fences/barricades line pedestrian walkways and border certain areas.
+- **Pedestrian Zone:** Clearly demarcated pathways with metal railings; people walking along them (see panel 1 and 4). One person carrying backpack, another holding phone/camera.
+- **Vehicle Traffic:** Motorcycles present (panel 5 shows motion blur of a bike), indicating active vehicle flow at moderate speed (consistent with 20 km/h limit).
+
+**3. Vegetation & Landscaping:**
+- **Trees:** Dense canopy of mature trees (including palm trees and broadleaf species) lining both sides of the road. Overhanging branches frame upper portions of view.
+- **Shrubs & Plants:** Manicured hedges, potted plants, and small ornamental shrubs placed along curbs and near lighting poles.
+- **Ground Cover:** Grass patches and mulched beds visible near barriers and fences.
+
+**4. Pedestrian Activity & Behavior:**
+- **Presence:** Several pedestrians visible — some walking, one standing near barrier (possibly taking photo or observing).
+- **Attire:** Casual clothing; no uniforms or safety gear among civilians.
+- **Movement Patterns:** Generally slow-paced, orderly movement along designated paths. No crossing behavior against traffic observed in stills.
+- **Interaction Potential:** Robots should anticipate unpredictable stops, turns, or photo-taking behaviors near barriers or scenic spots.
+
+**5. Architectural / Institutional Cues:**
+- **Institutional Identity:** Repeated “D.T.U.” branding suggests location is Delhi Technological University (formerly DAV College of Engineering) campus or adjacent access road.
+- **Security Presence:** Barriers and signage indicate controlled entry/exit zones; likely security personnel nearby (though not clearly visible in all frames).
+- **Facilities:** In background (panel 1), building facade with windows and blue informational signage visible — possibly academic building or administrative block.
+
+**6. Sensory & Environmental Hazards (for Robot Planning):**
+- **Motion Blur Indication:** Vehicles moving at ~20 km/h — robots must calculate dynamic avoidance zones.
+- **Glare from Lights:** Potential temporary vision impairment if robot’s cameras face directly into lamp fixtures.
+- **Uneven Surfaces:** Possible slight elevation changes at curbs or near barrier bases — requires wheel/footstep adaptation.
+- **Crowding Risk:** Pedestrians may cluster near barriers or crosswalks — need for social distance maintenance and path re-planning.
+- **Noise Levels (Inferred):** Moderate urban noise from engines, ambient chatter, possibly distant campus activity — audio systems should filter out engine hum.
+
+**7. Navigation & Mapping Considerations:**
+- **Waypoints:** Key anchors include intersection points, barrier ends, light pole locations, and pedestrian crossing signs.
+- **Obstacle Classes:** Static (barriers, fences, trees), Semi-static (parked bikes, temporary signs), Dynamic (bikes, pedestrians).
+- **No GPS Signal Assumption:** Indoor/outdoor transition zones possible; rely on visual landmarks (signs, trees, lights) and SLAM.
+
+**8. Cultural & Behavioral Notes (Indian Urban Context):**
+- **Traffic Discipline:** Mixed adherence — bikes may weave; pedestrians may jaywalk near barriers.
+- **Language:** Bilingual signage (English/Hindi) — useful for localization and user interaction if robot has voice interface.
+- **Social Norms:** People may stop to photograph scenery or interact with surroundings — robots should pause or yield gracefully.
+
+---
+
+**Summary for Robot Control System:**
+
+> You are navigating a twilight urban campus perimeter road with active motorcycle traffic (≤20 km/h), pedestrian walkways lined with metal fences, and repeated yellow D.T.U. Security barriers. Streetlights are on, creating localized glare. Trees form a dense overhead canopy. Pedestrians walk casually; some may stop to observe or photograph. Maintain cautious forward motion, monitor for sudden stops by bikes or pedestrians stepping off paths. Use visual landmarks (barriers, signs, lights) for localization. Avoid direct line-of-sight into lamps. Expect moderate ambient noise. Prioritize safety margins around barriers and curb transitions.
+
+---
+
+This context enables the robot to plan trajectories, adjust speeds, interpret signage, and adapt to human-vehicle interactions within a semi-controlled institutional environment during low-light conditions.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,533664,529920,"{""scene"": [1831, 1220, null], ""gemini"": [1821, 159, null], ""tts_chars"": 211}",GROQ_API_KEY,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121457-fb5a76,T6-A19,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:17:14.593495+00:00,20261227T121457-fb5a76,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.0,handsfree,synthetic,,en,True,Take me to the admission office,A19,Take me to the admission office,positive,place:admission,"[""place:admission""]",place:admission,/place,[],,False,admission,0,True,True,False,[],False,,,transcript,194607299.565281,194608137.772154,194608597.451752,194611050.14291,194611653.628927,194612353.271851,194624964.611993,2026-12-27T12:16:56.927422+00:00,2026-12-27T12:16:57.765629+00:00,2026-12-27T12:16:58.225309+00:00,2026-12-27T12:17:00.677999+00:00,2026-12-27T12:17:01.281486+00:00,2026-12-27T12:17:01.981126+00:00,2026-12-27T12:17:14.592468+00:00,829.19,457.22,1979.11,603.23,471.65,210.09,213.41,12611.34,515.47,5053.71,17665.05,5304.53,206.64,320.0,Take me to the admission office.,eng,"From the main gate, walk straight for about 150 meters, passing the information desk. Turn right at the first intersection, cross the paved walkway and you will see the Admission Office on the left side of the Administration Block.","From the main gate, walk straight about 150 m past the information desk. Turn right at the first intersection, cross the paved walkway, and the Admission Office will be on the left side of the Administration Block.","The image depicts a suburban or semi-urban roadside environment during twilight, with the following key elements:
+
+**1. Lighting & Atmosphere:**
+- The sky is clear and transitioning from blue to darker tones, indicating evening or early night.
+- Streetlights are illuminated (dual-head, warm white/yellow light), suggesting low ambient light conditions requiring artificial illumination.
+- Tree foliage is visible against the sky, some backlit by streetlights.
+
+**2. Road Infrastructure:**
+- Paved asphalt road with marked pedestrian crossing (zebra stripes).
+- Temporary yellow plastic barriers labeled “D.T.U. SECURITY” and “SPEED LIMIT 20 K.M.P.H.” — indicating controlled access zone, likely near a campus or secure facility.
+- Metal mesh fencing on top of barriers for security.
+- Traffic signage: red triangular warning sign (possibly “Caution” or “Road Work”), and directional/regulatory signs in background.
+
+**3. Vegetation & Landscaping:**
+- Lush green trees lining both sides of the road, including tall deciduous trees and palm trees.
+- Manicured shrubs and small plants along curbs.
+- Black-and-white painted curb stones (common in India for traffic delineation).
+
+**4. Human & Vehicle Activity:**
+- Pedestrians walking on sidewalk/road edge — one carrying backpack, another holding phone; casual attire suggests non-rushed movement.
+- Motorcycle in motion (blurry) on left side — indicates active traffic flow.
+- No visible cars or heavy vehicles in frame.
+
+**5. Security & Control Features:**
+- Barriers and fencing suggest restricted or monitored area.
+- “D.T.U.” likely refers to a specific institution (e.g., Delhi Technological University or similar), implying institutional perimeter control.
+- Speed limit enforcement noted at 20 km/h — low-speed zone for safety.
+
+**6. Environmental Context for Robot Navigation/Action:**
+- **Lighting Condition:** Low-light mode required; sensor calibration for dusk/nocturnal operation.
+- **Obstacles:** Static barriers, fencing, curbs, and potential pedestrian crossings.
+- **Dynamic Entities:** Moving motorcycles and pedestrians — need real-time detection and avoidance.
+- **Zoning:** Restricted speed zone (≤20 km/h), possibly no-entry or limited-access area.
+- **Surface Type:** Asphalt road with possible wet patches (reflection under lights).
+- **Acoustic/Visual Cues:** Streetlights create glare; tree shadows may reduce visibility in certain angles.
+
+This environment suggests a controlled, semi-pedestrianized zone adjacent to an institutional facility, requiring cautious navigation with attention to dynamic agents, speed restrictions, and physical barriers. The robot should prioritize pedestrian safety, maintain low speed, and be prepared to yield or stop if human interaction occurs near barriers or crosswalks.
+
+---  
+*Environment Input Summary for Humanoid Robot:*  
+→ Mode: Twilight/night vision active  
+→ Speed Cap: ≤20 km/h  
+→ Obstacle Types: Barriers, fences, curbs, vegetation  
+→ Dynamic Agents: Pedestrians, motorcycles  
+→ Zone Type: Institutional perimeter, restricted access  
+→ Safety Priority: High — human proximity and low-speed mandate  
+→ Sensor Focus: LiDAR/camera for close-range object detection, infrared for low-light contrast
+
+*Note: D.T.U. likely denotes a university or technical institute — confirm local context for precise boundary rules.*",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,629760,629760,"{""scene"": [1831, 720, null], ""gemini"": [1343, 149, null], ""tts_chars"": 214}",GROQ_API_KEY1,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121457-fb5a76,T6-A21,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:17:39.524116+00:00,20261227T121457-fb5a76,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.2,handsfree,synthetic,,en,True,How do I apply for a course here?,A21,How do I apply for a course here?,positive,place:admission,"[""place:admission""]",place:admission,/place,[],,False,admission,0,True,True,False,[],False,,,transcript,194630221.260969,194631522.304576,194632001.460644,194634813.598818,194635616.767225,194636639.120343,194649895.230966,2026-12-27T12:17:19.849118+00:00,2026-12-27T12:17:21.150161+00:00,2026-12-27T12:17:21.629317+00:00,2026-12-27T12:17:24.441455+00:00,2026-12-27T12:17:25.244625+00:00,2026-12-27T12:17:26.266978+00:00,2026-12-27T12:17:39.523088+00:00,1296.72,478.47,2265.98,802.9,586.53,423.26,426.4,13256.11,464.15,6417.86,19673.97,6881.1,419.24,320.0,How do I apply for a course here?,eng,"To apply for a course at SRMIST KTR University:
+
+1. Visit the university’s official website and navigate to the “Admissions” section.
+2. Choose the program you wish to join and click “Apply Online.”
+3. Register with a valid email address and create a password.
+4. Fill in the application form with personal, academic and contact details.
+5. Upload the required documents (photograph, signature, mark sheets, ID proof, etc.).
+6. Pay the application fee through the provided online payment options.
+7. Submit the form and note the application reference number.
+8. Keep an eye on your email and the portal for further instructions, such as entrance‑exam dates or document verification.","Visit SRMIST KTR’s website, go to Admissions, select your program, register, fill out the form and upload required documents, then pay the fee and submit, noting the reference number. Keep checking your email and the portal for further instructions.","Based on the provided images, here is a general environmental context description suitable for input to a humanoid robot:
+
+---
+
+**Environmental Context: D.T.U. Campus Perimeter (Evening/Hour of Twilight)**
+
+**Time & Lighting Conditions:**
+- The scene is captured during twilight/dusk — sky is clear blue with fading natural light.
+- Artificial lighting is active: multiple street lamps and decorative lampposts are illuminated, casting warm yellow glows.
+- Shadows are long and soft; ambient light is low but sufficient for visibility without relying entirely on artificial sources.
+
+**Location & Infrastructure:**
+- Location appears to be the entrance or perimeter campus area of Delhi Technological University (D.T.U.), as indicated by visible signage (“D.T.U. SECURITY”, “SPEED LIMIT 20 K.M.P.H”, Hindi text “डी.टी.यू. सुरक्षा”).
+- Road surface is paved asphalt with marked pedestrian crossings (zebra stripes) and curbs painted black-and-white.
+- Temporary traffic barriers (yellow plastic blocks with red reflective strips) are deployed across lanes, indicating controlled access or temporary restriction.
+- Metal mesh fences and railings line parts of the roadway, suggesting security checkpoints or pedestrian separation zones.
+- A one-way traffic sign (red triangle with white arrow) is visible, reinforcing directional flow control.
+
+**Pedestrian & Vehicle Activity:**
+- Pedestrians are present: at least two individuals walking near the barrier — one carrying a backpack, another holding a phone. One person appears masked (possibly due to health protocol or personal preference).
+- Motorized two-wheelers (motorcycles/scooters) are moving through the area — one captured in motion blur, indicating active traffic flow despite restrictions.
+- No heavy vehicles observed; environment suggests moderate urban campus traffic.
+
+**Vegetation & Landscaping:**
+- Lush greenery dominates the background: tall mature trees (including palm trees and broadleaf species), manicured shrubs, and flowerbeds with purple blossoms (possibly jacaranda or similar).
+- Trees overhang the road and sidewalks, contributing to a shaded, park-like atmosphere.
+- Streetlights are positioned among the trees, integrating infrastructure into natural elements.
+
+**Security & Regulation Elements:**
+- Multiple D.T.U. Security barriers explicitly mark restricted or controlled zones.
+- Speed limit posted at 20 km/h — appropriate for campus safety.
+- Presence of uniformed personnel or guards implied by security branding, though not clearly visible in all frames.
+- Information boards (blue) mounted on poles suggest directional or regulatory notices.
+
+**Atmosphere & Safety Considerations:**
+- Environment is calm and orderly — no signs of congestion, conflict, or emergency.
+- Lighting is adequate for safe navigation; however, motion blur on vehicles suggests potential need for dynamic obstacle detection.
+- Pedestrian paths are defined but not always physically separated — requires attentiveness to foot traffic near barriers.
+- Overall, this is a semi-urban, institutionally managed zone during transitional lighting hours — ideal for testing adaptive navigation, human-vehicle interaction awareness, and contextual regulation compliance.
+
+---
+
+**Robot Input Summary (for AI/Control System):**
+
+> *Environment: D.T.U. campus perimeter at dusk. Active street lighting. Moderate pedestrian and two-wheeled vehicle traffic. Controlled access via yellow/red security barriers with 20 km/h speed limit. Green, tree-lined streets with zebra crossings and one-way signage. Humans walking near barriers; some may be using phones. No immediate hazards, but require real-time monitoring for moving objects and adherence to posted limits. Atmosphere is calm, institutional, and environmentally rich.*
+
+This context allows the robot to adjust its perception modules (emphasizing low-light object recognition), planning algorithms (respecting speed limits and pedestrian zones), and social interaction protocols (acknowledging human presence, maintaining safe distances).",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,661440,660480,"{""scene"": [1831, 810, null], ""gemini"": [1435, 209, null], ""tts_chars"": 249}",GROQ_API_KEY2,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121843-6a2319,T6-A23,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:19:18.903682+00:00,20261227T121843-6a2319,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.0,handsfree,synthetic,,en,True,Guide me to the enrollment desk,A23,Guide me to the enrollment desk,positive,place:admission,"[""place:admission""]",place:admission,/place,[],,False,admission,0,True,True,False,[],False,,,transcript,194733684.579194,194734732.141878,194736599.829094,194737887.381913,194738526.5031,194739378.61566,194749271.05024,2026-12-27T12:19:03.312436+00:00,2026-12-27T12:19:04.359999+00:00,2026-12-27T12:19:06.227687+00:00,2026-12-27T12:19:07.515238+00:00,2026-12-27T12:19:08.154360+00:00,2026-12-27T12:19:09.006472+00:00,2026-12-27T12:19:18.898906+00:00,1042.53,1867.26,891.83,527.17,499.61,339.34,341.42,9892.43,622.66,5694.04,15586.47,6067.42,319.2,320.0,Guide me to the enrollment desk.,eng,"From the main entrance, walk straight ahead toward the central courtyard. When you reach the fountain, turn left and continue past the information kiosk. After about 50 meters, you will see the Enrollment Desk on your right beside the student services office.","From the main entrance go straight to the fountain, then turn left and pass the information kiosk. After about 50 meters, the Enrollment Desk will be on your right, next to the student services office.","The environment is an open, paved urban plaza at dusk with mixed vegetation. Key elements include overhead treetops with dense foliage, street lamps glowing softly above, and yellow security barriers marked “D.T.U. SECURITY, SPEED LIMIT 20 K.M.P.H.” A pedestrian crossing area is visible with a few people walking near railings, while a motorcycle passes by on the left.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,497040,495360,"{""scene"": [1831, 79, null], ""gemini"": [739, 169, null], ""tts_chars"": 201}",GROQ_API_KEY1,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121843-6a2319,T6-A25,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:19:42.856597+00:00,20261227T121843-6a2319,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.0,handsfree,synthetic,,en,True,Take me to international relations,A25,Take me to international relations,positive,place:IR,"[""place:IR""]",place:IR,/place,[],,False,IR,0,True,True,False,[],False,,,transcript,194754959.512769,194756078.476536,194756549.921156,194758935.088373,194760634.968742,194761568.926755,194773226.614068,2026-12-27T12:19:24.587369+00:00,2026-12-27T12:19:25.706335+00:00,2026-12-27T12:19:26.177778+00:00,2026-12-27T12:19:28.562946+00:00,2026-12-27T12:19:30.262826+00:00,2026-12-27T12:19:31.196783+00:00,2026-12-27T12:19:42.854471+00:00,1113.39,466.94,1926.51,1699.55,512.41,400.57,406.19,11657.69,536.81,6609.41,18267.1,6739.57,398.67,320.0,Take me to international relations.,eng,"International Relations is housed in the University Library Building, second floor, SRMIST Kattankulathur campus. Head to the library building and take the stairs or lift to the II Floor. 【1†L191-L199】","The International Relations department is located on the second floor (II Floor) of the University Library Building at SRMIST, Kattankulathur campus. Just go to the library and take the stairs or lift up to that floor.","Based on the provided images, here is a general environmental context suitable for input to a humanoid robot:
+
+---
+
+**Environment Input: Urban Campus/Institutional Perimeter at Dusk**
+
+**Location Type:**  
+Likely the exterior boundary of a university, educational institution, or secured campus — as indicated by “D.T.U. SECURITY” signage (possibly Delhi Technical University or similar) and controlled access points with barriers.
+
+**Time of Day & Lighting:**  
+- Twilight/dusk phase; sky is clear blue transitioning to evening.
+- Artificial lighting is active: streetlights (curved double-head fixtures) are illuminated, casting warm yellow glow.
+- Ambient light level is moderate — sufficient for visibility but requiring supplemental lighting for details.
+
+**Roadway & Traffic Context:**
+- Paved asphalt road with marked pedestrian crossing (zebra stripes visible).
+- Temporary traffic/barrier setup: Yellow plastic barriers labeled “D.T.U. SECURITY”, “SPEED LIMIT 20 K.M.P.H.”, and Hindi text (“डी.टी.यू. सुरक्षा”) indicating official control zone.
+- One motorbike in motion (blurred due to movement), suggesting active but low-speed traffic flow.
+- Pedestrians present near barriers — some standing, one walking toward camera, others possibly waiting or interacting with security.
+
+**Vegetation & Landscape:**
+- Mature trees with dense canopies lining both sides of the road — including broadleaf species and palm trees.
+- Manicured shrubs and small bushes along curbs.
+- Overhanging branches frame the top of the scene, confirming proximity to greenery.
+
+**Structures & Infrastructure:**
+- Metal mesh fencing atop barrier walls, likely for crowd control or security screening.
+- Multiple lampposts spaced along the roadway.
+- Signage includes bilingual text (English + Hindi), triangular warning signs (e.g., “No Entry” or “Caution”), and directional/informational boards.
+- No visible buildings directly in frame — focus is on perimeter controls and landscaping.
+
+**Human Activity:**
+- Low to moderate foot traffic near entry/exit point.
+- Individuals appear casually dressed; one carrying backpack — consistent with student or visitor population.
+- Security presence implied by labeled barriers and controlled access.
+
+**Atmospheric Conditions:**
+- Clear skies, no precipitation.
+- Calm air — no visible wind effects on foliage or clothing.
+- Air quality assumed good (no haze or smog).
+
+**Safety & Navigation Notes for Robot:**
+- Obstacles: Static barriers, fencing, potential pedestrian crossings.
+- Dynamic agents: Moving vehicles (motorcycles), unpredictable pedestrian paths.
+- Speed constraint: 20 km/h enforced within zone — robot should operate accordingly if moving.
+- Lighting transitions: Prepare for dimming ambient light; rely on artificial illumination after dusk.
+- Cultural/linguistic cues: Bilingual signage indicates need for multilateral recognition (if equipped).
+
+---
+
+This environment suggests a semi-public, regulated space where autonomy requires careful navigation around fixed infrastructure and dynamic human/vehicle movements, under gradually changing lighting conditions. The robot should prioritize safety, compliance with local speed limits, and awareness of cultural context (Hindi signage).
+
+--- 
+
+*Note: “D.T.U.” may refer to different institutions depending on region — contextually, it’s a secured institutional perimeter.*",True,"[""{\n  \""cursor\"": 0,\n  \""id\"": 0\n}""]","[""{\n  \""query\"": \""SRMIST KTR University international relations department location\"",\n  \""topn\"": 10,\n  \""source\"": \""news\""\n}""]",openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,579936,579840,"{""scene"": [1831, 703, null], ""gemini"": [7349, 273, null], ""tts_chars"": 218}",GROQ_API_KEY2,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121843-6a2319,T6-A26,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:20:01.833497+00:00,20261227T121843-6a2319,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,14.4,handsfree,synthetic,,en,True,Where is the IR office?,A26,Where is the IR office?,positive,place:IR,"[""place:IR""]",place:IR,/place,[],,False,IR,0,True,True,False,[],False,,,transcript,194777614.2754,194778586.979296,194779034.923072,194782758.565468,194785017.891185,194785734.520499,194792203.251267,2026-12-27T12:19:47.242132+00:00,2026-12-27T12:19:48.214837+00:00,2026-12-27T12:19:48.662779+00:00,2026-12-27T12:19:52.386422+00:00,2026-12-27T12:19:54.645748+00:00,2026-12-27T12:19:55.362379+00:00,2026-12-27T12:20:01.831107+00:00,970.71,446.03,3362.9,2259.04,402.58,299.72,304.17,6468.73,419.28,8120.25,14588.98,8345.92,296.05,320.0,Where is the IR office?,eng,The International Relations office is located on the 2nd floor of the Central Library building (West wing) at the SRMIST Kattankulathur campus.,The International Relations office is on the 2nd floor of the Central Library’s West wing at the SRMIST Kattankulathur campus.,"Based on the provided images, here is a **general environmental context** suitable as input for a humanoid robot’s perception and decision-making systems:
+
+---
+
+### 🌆 ENVIRONMENTAL CONTEXT SUMMARY
+
+#### 1. **LOCATION & TIME**
+- **Location**: Urban roadside area adjacent to **D.T.U. (Delhi Technological University)**, likely near campus entrance or perimeter.
+- **Time of Day**: Twilight / Dusk — sky is clear blue with fading daylight; artificial streetlights are active.
+- **Weather**: Clear, no precipitation; visibility good but ambient light decreasing.
+
+#### 2. **ROADWAY & TRAFFIC CONDITIONS**
+- **Road Type**: Multi-lane paved road with marked crosswalks and median barriers.
+- **Traffic Flow**: Moderate vehicle movement — includes motorcycles (visible motion blur) and possibly cars (not clearly visible).
+- **Speed Limit**: Explicitly posted as **20 km/h** via “D.T.U. SECURITY” barriers — indicates controlled-access zone (campus perimeter).
+- **Barriers & Signage**:
+  - Yellow plastic/safety barriers labeled “D.T.U. SECURITY” and “SPEED LIMIT 20 KM/HRS”.
+  - Barricades form partial enclosures around pedestrian zones or construction/entry points.
+  - Traffic warning sign (triangle with exclamation mark) visible in background.
+  - Directional signs and university branding present.
+
+#### 3. **PEDESTRIAN ACTIVITY**
+- **Pedestrians Present**: At least two individuals visible near barriers — one carrying backpack, another holding phone/device.
+- **Behavior**: Standing or walking slowly; not actively crossing road at time of capture.
+- **Safety Concern**: Proximity to moving vehicles (motorcycle blur suggests speed); potential hazard if entering roadway unexpectedly.
+
+#### 4. **VEGETATION & LANDSCAPING**
+- **Trees**: Mature deciduous trees lining both sides of road; dense canopy overhead.
+- **Palms & Shrubs**: Ornamental palm trees and manicured shrubs along median/edges — typical of institutional/university landscaping.
+- **Ground Cover**: Paved sidewalks, asphalt road, curbs with black-and-white painted edges (common in Indian urban areas).
+
+#### 5. **LIGHTING & ATMOSPHERE**
+- **Streetlights**: Multiple illuminated street lamps (halogen or LED) — warm yellow glow contrasting with cool blue twilight sky.
+- **Ambient Light**: Sufficient for human navigation but requiring robot to rely on active sensors (cameras, LiDAR, IR) for accurate object detection as light dims.
+- **Sky Condition**: Clear, no clouds — ideal for optical sensor operation.
+
+#### 6. **INFRASTRUCTURE & OBSTACLES**
+- **Barriers**: Fixed and modular plastic barriers creating designated walkways or restricted zones.
+- **Fencing**: Metal mesh fencing behind some barriers — may indicate under-construction or secured area.
+- **Poles & Wires**: Utility poles and overhead wires present — potential interference for RF or magnetic sensors.
+
+#### 7. **SAFETY & REGULATION INDICATORS**
+- **Security Presence**: Barriers explicitly labeled “D.T.U. SECURITY” — implies monitored zone with speed restrictions and access control.
+- **Regulatory Compliance**: Speed limit signage must be respected by autonomous agents.
+- **Potential Hazards**:
+  - Moving fast motorcycles (motion blur).
+  - Pedestrians near traffic edge.
+  - Narrow passages between barriers.
+  - Reduced lighting conditions increasing collision risk if sensors underperform.
+
+---
+
+### 🤖 ROBOTIC SYSTEM INPUT RECOMMENDATIONS
+
+For a humanoid robot operating in this environment:
+
+- **Perception Module**:
+  - Use multi-spectral cameras (visible + near-infrared) to compensate for low-light.
+  - Prioritize detection of:
+    - Moving vehicles (especially two-wheelers).
+    - Pedestrians near barriers or crosswalks.
+    - Static obstacles (barriers, poles, trees).
+  - Calibrate for dynamic contrast between warm lights and cool sky.
+
+- **Navigation & Path Planning**:
+  - Respect 20 km/h speed limit — constrain max velocity accordingly.
+  - Avoid contact with barriers or fencing — use depth sensing to map clearance.
+  - Detect and yield to pedestrians even if not formally in crosswalk.
+  - Monitor for sudden entry from behind barriers (e.g., people stepping out).
+
+- **Safety Protocols**:
+  - Activate high-visibility beacons or voice alerts when approaching tight spaces.
+  - Slow down further near motorcycle paths or where visibility is obstructed by foliage.
+  - Log location and time for telemetry — useful for optimizing future routes during twilight hours.
+
+- **Environmental Adaptation**:
+  - Adjust exposure settings dynamically as light fades.
+  - Be cautious of glare from streetlights on glossy surfaces (barriers, road).
+  - Account for possible wind movement of tree branches affecting sensor lines-of-sight.
+
+---
+
+### ✅ FINAL ENVIRONMENTAL TAGS (for system logging):
+
+```
+[LOCATION] D.T.U. Perimeter Road, Delhi, India  
+[TIME] Twilight / Dusk  
+[WEATHER] Clear  
+[LIGHTING] Artificial (streetlights on), natural fading  
+[TRAFFIC] Moderate, includes motorcycles  
+[SPEED_LIMIT] 20 km/h (enforced)  
+[PEDESTRIANS] Present, near barriers  
+[OBSTACLES] Barriers, fences, poles, trees  
+[RISK_LEVEL] Medium — due to mixed traffic/pedestrian proximity and dimming light  
+[ACTION_PRIORITY] Caution, yield, monitor, adhere to speed limit  
+```
+
+---
+
+This contextual summary allows the humanoid robot to adapt its behavior intelligently — balancing safety, regulation compliance, and efficient navigation in a semi-structured urban academic setting transitioning into night mode.",True,"[""{\""cursor\"": 0, \""id\"": 0}""]","[""{\""query\"": \""SRMIST KTR IR office location\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,328464,326400,"{""scene"": [1831, 1254, null], ""gemini"": [8009, 255, null], ""tts_chars"": 126}",GROQ_API_KEY,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121843-6a2319,T6-A30,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:20:27.213409+00:00,20261227T121843-6a2319,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,16.0,handsfree,synthetic,,en,True,Please lead me to IR,A30,Please lead me to IR,positive,place:IR,"[""place:IR""]",place:IR,/place,[],,False,IR,0,True,True,False,[],False,,,transcript,194796828.100673,194798255.890207,194798755.504093,194801996.449823,194802752.490282,194804168.082275,194817582.491265,2026-12-27T12:20:06.455963+00:00,2026-12-27T12:20:07.883747+00:00,2026-12-27T12:20:08.383361+00:00,2026-12-27T12:20:11.624306+00:00,2026-12-27T12:20:12.380347+00:00,2026-12-27T12:20:13.795940+00:00,2026-12-27T12:20:27.210350+00:00,1422.83,499.14,2776.69,755.77,792.18,609.5,615.84,13414.41,516.11,7339.98,20754.39,7736.12,609.92,320.0,Please lead me to IR.,eng,"From the main gate, head straight towards the Administrative Block. Turn right at the junction after the Block and walk past the Library. Continue straight for about 200 m; you’ll see the IR (Innovation & Research) building on your left, marked with a blue sign. Use the main entrance beside the green garden.","From the main gate head straight to the Administrative Block, turn right at the junction and pass the Library. Continue about 200 m; the IR (Innovation & Research) building will be on your left, marked by a blue sign. Use the main entrance beside the green garden.","Based on the visual data provided, here is a general environmental context for a humanoid robot:
+
+### Environment Overview
+The robot is situated in an urban or semi-urban setting, likely near a park, educational institution, or government complex, as suggested by the well-maintained greenery and signage (D.T.U. Security). The time of day appears to be dusk or early evening, given the blue sky and lit streetlights.
+
+### Key Environmental Features
+
+#### 1. Infrastructure & Barriers
+- **Security Barriers**: Yellow plastic barriers with red stripes are present, marked “D.T.U. SECURITY” and “SPEED LIMIT 20 K.M./H.” These indicate a controlled-access zone with traffic regulation.
+- **Fencing**: Metal mesh fencing runs alongside the road, possibly separating pedestrian areas from vehicle lanes or securing a specific facility.
+- **Roadway**: Asphalt road with visible crosswalks (zebra crossing) and painted lane markings. Traffic flow includes motorcycles (one blurred in motion, suggesting movement).
+- **Signage**: 
+  - Red triangular warning sign (likely indicating a bend or hazard ahead).
+  - Blue directional/informational signs in the background.
+  - Hindi text (“डी.टी.यू. सुरक्षा”) confirms location in India (Delhi Technological University).
+
+#### 2. Lighting & Atmosphere
+- **Streetlights**: Multiple ornate dual-lamp streetlights are illuminated, casting warm yellow light — indicating low ambient natural light.
+- **Sky**: Clear, gradient blue sky fading to lighter tones near horizon — typical of twilight hours.
+- **Ambient Conditions**: Calm, no visible wind (trees not swaying), clear air (no fog or haze), suitable for outdoor operation.
+
+#### 3. Vegetation & Landscape
+- **Mature Trees**: Tall, leafy trees dominate the background and frame the scene — provide shade and ecological presence.
+- **Palm Trees**: Several palm trees visible, contributing to tropical/subtropical ambiance.
+- **Manicured Shrubbery**: Low hedges and potted plants along curbs — indicating planned landscaping.
+- **Flowering Branches**: Purple flowers (possibly Jacaranda) visible in upper right — seasonal bloom, adds color and biological context.
+
+#### 4. Human Activity
+- **Pedestrians**: At least two individuals visible — one walking away (wearing backpack), another standing near barrier (possibly waiting or observing). Suggests moderate foot traffic.
+- **Vehicles**: Motorcycle in motion (blurred) — indicates active vehicular traffic; requires caution for collision avoidance.
+- **Behavioral Cues**: People appear calm, non-threatening; no signs of emergency or congestion.
+
+#### 5. Spatial Layout & Navigation Considerations
+- **Pathways**: Clear pedestrian walkways adjacent to barriers; crosswalks provide safe crossing points.
+- **Obstacles**: Low-height barriers and fences require step-over or detour navigation if path is blocked.
+- **Elevation**: Flat terrain — no stairs, slopes, or uneven surfaces detected.
+- **Visibility**: Good line-of-sight in most directions; lighting adequate for night operations but may create glare from streetlights.
+
+### Summary for Robot Input
+> *You are in a secure, landscaped urban area at dusk. Active vehicle and pedestrian traffic present. Navigate carefully around fixed barriers and fencing. Use illuminated crosswalks for safe traversal. Monitor moving vehicles (especially motorcycles) and pedestrians. Leverage streetlight illumination for enhanced vision during low-light conditions. Respect speed limits (20 km/h) implied by signage. No immediate hazards detected — proceed with standard caution.*
+
+This environmental snapshot allows the robot to plan safe, context-aware navigation and interaction within this semi-controlled public space.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,670080,668160,"{""scene"": [1831, 786, null], ""gemini"": [1424, 216, null], ""tts_chars"": 264}",GROQ_API_KEY1,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T121843-6a2319,T6-A31,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:20:51.371681+00:00,20261227T121843-6a2319,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.8,handsfree,synthetic,,en,True,What is the weather today?,A31,What is the weather today?,negative,none,[],none,,[],,False,,0,True,False,False,[],,,,,194821935.487923,194822744.48874,194823162.727848,194825451.579157,194827513.054131,194828641.21703,194841742.43722,2026-12-27T12:20:31.563345+00:00,2026-12-27T12:20:32.372347+00:00,2026-12-27T12:20:32.790584+00:00,2026-12-27T12:20:35.079436+00:00,2026-12-27T12:20:37.140911+00:00,2026-12-27T12:20:38.269073+00:00,2026-12-27T12:20:51.370293+00:00,802.55,417.81,1847.99,2061.2,602.26,508.25,513.11,13101.22,462.98,6705.73,19806.95,7150.4,499.27,320.0,What is the weather today?,eng,"Today at SRM University, Chennai: mainly clear sky, temperature 27 °C (feels like 30 °C), humidity 66 %, wind from ENE at 11 km/h, no rain expected. 【1†L5-L12】","At SRM University, Chennai today it’s mainly clear with a temperature of 27 °C (feels like 30 °C), humidity around 66 %, ENE winds at 11 km/h, and no rain expected.","Based on the provided image, here is a general environmental context description suitable for a humanoid robot’s perception and navigation system:
+
+—
+
+**Environmental Context for Humanoid Robot**
+
+*Location Type:* Urban roadside at dusk/twilight, likely near a secured institutional or government campus (indicated by “D.T.U. SECURITY” barriers).
+
+*Lighting Conditions:*
+- Ambient light fading; artificial streetlights are active.
+- Multiple illuminated streetlamp poles line the road — standard height (approx. 6–8m), with dual lamp heads in some cases.
+- Sky gradient: from pale blue to deeper twilight blue — indicates low sun angle or post-sunset.
+- No direct sunlight; shadows are soft and elongated.
+
+*Roadway & Infrastructure:*
+- Paved asphalt road with visible pedestrian crosswalk markings (zebra stripes).
+- Traffic barriers: Yellow plastic water-filled barriers with red reflective stripes and text (“D.T.U. SECURITY”, “SPEED LIMIT 20 K.M.P.H.”) — placed to control vehicle flow and mark restricted zones.
+- Metal mesh fencing attached to some barriers — suggests area security or construction/zoning.
+- Road signs present:
+  - Red triangular warning sign (possibly “Danger Ahead” or “Intersection”).
+  - Blue directional/informational sign (partially visible).
+  - Hindi text on barrier: “डी.पी.यू. सुरक्षा” (D.P.U. Suraksha — likely typo for D.T.U.).
+
+*Pedestrians & Vehicles:*
+- Two pedestrians visible on sidewalk: one male carrying backpack, one female holding phone — both walking slowly, suggesting casual transit.
+- One motorcyclist moving left-to-right across frame — motion blur indicates moderate speed (~30–40 km/h).
+- No other vehicles immediately visible.
+
+*Vegetation & Landscape:*
+- Dense tree canopy overhead — tall mature trees with broad leaves (likely neem or similar).
+- Ornamental shrubs and potted plants along curb — manically trimmed, indicating maintained public space.
+- Palm trees visible in mid-ground — tropical/subtropical climate indicator.
+- Ground cover: grassy berms and paved walkways.
+
+*Safety & Navigation Cues for Robot:*
+- Pedestrian zone active — maintain cautious speed, monitor for sudden movements.
+- Barrier-lined path suggests restricted access — do not cross unless authorized.
+- Speed limit explicitly posted at 20 km/h — relevant if robot plans to move along roadway.
+- Overhead wires/cables visible — avoid contact; maintain safe distance.
+- Lighting sufficient for visual navigation but requires ambient-light compensation for cameras.
+
+*Atmosphere:*
+- Calm, orderly urban environment.
+- Human activity present but not congested.
+- Visual cues suggest evening commute or campus entrance/exit time.
+
+—
+
+This context provides spatial, semantic, and safety-related information for planning safe, context-aware movement and interaction behaviors in this environment.",True,"[""{\""cursor\"": 0, \""id\"": 0}""]","[""{\""query\"": \""current weather SRM University Chennai\"", \""topn\"": 5, \""source\"": \""news\""}""]",openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,650880,648960,"{""scene"": [1831, 624, null], ""gemini"": [7002, 308, null], ""tts_chars"": 164}",GROQ_API_KEY2,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T122155-8e8cbd,T6-A32,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:22:41.534563+00:00,20261227T122155-8e8cbd,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.5,handsfree,synthetic,,en,True,Tell me about the first president of India,A32,Tell me about the first president of India,negative,none,"[""place:IR""]",place:IR,,[],,False,IR,0,False,False,True,"[""place:IR""]",,,,transcript,194927778.889362,194929134.760621,194929855.591004,194932705.987939,194933500.329541,194934487.920629,194951905.52664,2026-12-27T12:22:17.406747+00:00,2026-12-27T12:22:18.762619+00:00,2026-12-27T12:22:19.483449+00:00,2026-12-27T12:22:22.333845+00:00,2026-12-27T12:22:23.128187+00:00,2026-12-27T12:22:24.115777+00:00,2026-12-27T12:22:41.533385+00:00,1352.85,718.02,2403.83,691.23,503.23,467.53,471.57,17417.61,439.6,6709.03,24126.64,7103.4,450.66,320.0,Tell me about the first President of India.,eng,"Dr. Rajendra Prasad was the first President of India. He served from 26 January 1950 to 13 May 1962, the longest tenure of any Indian president. Born on 3 December 1884 in Bihar, he was a prominent freedom fighter, lawyer, and scholar. He participated in the Non‑Cooperation Movement, was a close associate of Mahatma Gandhi, and presided over the Constituent Assembly that drafted the Constitution. Known for his integrity, simplicity, and dedication to democratic principles, he was re‑elected unopposed for a second term and retired from office in 1962.","Dr. Rajendra Prasad, born 3 December 1884, was India’s first President, serving from 26 January 1950 to 13 May 1962—the longest tenure. A freedom fighter, lawyer and close associate of Gandhi, he led the Constituent Assembly and was re‑elected unopposed for a second term.","Based on the provided images, here is a general environmental context suitable as an input for a humanoid robot:
+
+---
+
+**Environmental Context for Humanoid Robot:**
+
+The scene is an outdoor urban or semi-urban roadway during twilight (dusk or early evening), with ambient natural light fading and artificial streetlights illuminated. The sky is clear with a gradient from pale blue to soft orange near the horizon, indicating low sun angle.
+
+**Key Environmental Elements:**
+
+1. **Roadway & Traffic:**
+   - A paved asphalt road with visible lane markings and crosswalks.
+   - Active traffic includes motorcycles/scooters moving at moderate speed (motion blur suggests movement).
+   - Pedestrians are present on sidewalks and near crossings — one person carrying a backpack walks along the edge of the road; others are seen further back near signages.
+
+2. **Safety & Regulatory Infrastructure:**
+   - Multiple yellow plastic barriers labeled “D.T.U. SECURITY” with red reflective stripes.
+   - Speed limit signs clearly indicate “20 K.M.P.H.” — suggesting this is a controlled zone (likely university campus or secured area).
+   - Warning signs include a triangular “Caution” symbol (possibly indicating slippery surface or hazard ahead) and Hindi text (“डी.टी.यू. सुरक्षा”) meaning “DTU Security”.
+
+3. **Lighting & Utilities:**
+   - Modern dual-head street lamps are active, casting warm yellow light.
+   - Overhead wires crisscross above the road — likely for power or communication.
+   - No visible traffic signals in immediate view, but pedestrian crossing infrastructure is present.
+
+4. **Vegetation & Landscape:**
+   - Lush green trees line both sides of the road — including tall shade trees and decorative shrubs/palms.
+   - Manicured hedges and planters decorate medians and edges.
+   - Some flowering branches (purple blossoms) visible overhead — possibly jacaranda or similar ornamental tree.
+
+5. **Human Activity & Zones:**
+   - The presence of security barriers, signage, and controlled speed implies this is a regulated zone — likely an entrance/exit to Delhi Technological University (DTU), given the repeated branding.
+   - People appear to be commuting or transitioning between areas — some walking, some riding vehicles.
+   - No signs of emergency, congestion, or disruption — environment appears calm and orderly.
+
+6. **Atmospheric Conditions:**
+   - Clear skies, no precipitation.
+   - Temperature likely mild (typical of Indian evening).
+   - Visual clarity is good; no fog or haze.
+
+---
+
+**Robot Operational Implications:**
+
+- **Navigation:** Must account for mixed traffic (motorcycles, pedestrians), narrow passages due to barriers, and potential stopping zones near crossings.
+- **Speed Compliance:** Adhere strictly to 20 km/h limit.
+- **Obstacle Awareness:** Monitor for sudden stops by two-wheelers, pedestrians stepping off curbs, and static obstacles like barriers or poles.
+- **Lighting Adaptation:** Camera systems should adjust exposure for high contrast between bright streetlights and dimming ambient light.
+- **Social Awareness:** Detect pedestrian intent (e.g., looking toward road, holding phone while walking) and maintain safe distances.
+- **Contextual Understanding:** Recognize this as a secure institutional zone — expect possible checkpoints, restricted access, or increased surveillance.
+
+This environment demands cautious, responsive, and context-aware navigation with emphasis on human safety and regulatory compliance.
+
+--- 
+
+✅ Ready for robotic perception, planning, and control modules.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,862080,860160,"{""scene"": [1831, 748, null], ""gemini"": [1372, 200, null], ""tts_chars"": 272}",GROQ_API_KEY1,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T122155-8e8cbd,T6-A33,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:22:54.792796+00:00,20261227T122155-8e8cbd,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.6,handsfree,synthetic,,en,True,Which bird is the national bird?,A33,Which bird is the national bird?,negative,none,"[""place:IR""]",place:IR,,[],,False,IR,0,False,False,True,"[""place:IR""]",,,,transcript,194957054.711601,194958183.935388,194958816.76923,194960267.561243,194960713.417608,194961342.047959,194965163.185092,2026-12-27T12:22:46.682568+00:00,2026-12-27T12:22:47.811793+00:00,2026-12-27T12:22:48.444626+00:00,2026-12-27T12:22:49.895418+00:00,2026-12-27T12:22:50.341274+00:00,2026-12-27T12:22:50.969904+00:00,2026-12-27T12:22:54.791043+00:00,1127.47,632.37,1102.34,445.57,416.0,192.23,196.75,3821.14,465.08,4287.34,8108.47,4728.94,185.46,320.0,Which bird is the national bird?,eng,"The national bird of India is the Indian Peafowl, commonly known as the peacock.","India's national bird is the Indian Peafowl, which is commonly known as the peacock.","The environment is a semi-urban, landscaped roadway adjacent to Daliporeguli (D.T.U.), likely in Bhubaneswar, India, during twilight or early evening. The scene features active traffic including a moving motorcycle (motion-blurred) and pedestrians (one crossing with backpack, another standing near barrier). Roadside infrastructure includes illuminated streetlights (dual-head, warm glow), yellow-and-red D.T.U. Security barriers marked “SPEED LIMIT 20 K.M.P.H.”, pedestrian railings, and signage (including Hindi text “डी. टी. यू. सुरक्षा” for security). Lush greenery dominates: tall trees, palm trees, shrubs, and hedges line the road, with some purple flowering vines visible. A triangular warning sign (likely hazard or caution) is posted near the curb. The sky is clear blue fading into dusk, indicating low ambient light but no rain or fog. Overall context suggests a controlled-access zone (possibly university or institutional campus entrance) requiring speed moderation and pedestrian awareness. No adverse weather; visibility is moderate due to artificial lighting onset.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,205248,203520,"{""scene"": [1831, 226, null], ""gemini"": [880, 79, null], ""tts_chars"": 84}",GROQ_API_KEY2,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T122155-8e8cbd,T6-A34,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:23:14.760569+00:00,20261227T122155-8e8cbd,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.3,handsfree,synthetic,,en,True,When is your birthday?,A34,When is your birthday?,negative,none,"[""place:IR""]",place:IR,,[],,False,IR,0,False,False,True,"[""place:IR""]",,,,transcript,194969938.303834,194970734.817149,194971203.278817,194973866.823604,194974962.608196,194975711.050988,194985124.390873,2026-12-27T12:22:59.566161+00:00,2026-12-27T12:23:00.362675+00:00,2026-12-27T12:23:00.831136+00:00,2026-12-27T12:23:03.494681+00:00,2026-12-27T12:23:04.590465+00:00,2026-12-27T12:23:05.338908+00:00,2026-12-27T12:23:14.752248+00:00,793.65,467.1,2295.21,1094.33,537.04,194.43,201.07,9413.34,429.97,5772.75,15186.09,6359.82,194.2,320.0,When is your birthday?,eng,I don’t have a birthday.,"That’s okay—some people don’t mark a birthday at all. If there’s another day that feels special to you, feel free to celebrate that instead. Is there a particular occasion you enjoy?","Based on the provided images, here is a general environmental context suitable for input to a humanoid robot:
+
+---
+
+**Environmental Context for Humanoid Robot:**
+
+**1. Time and Lighting Conditions:**
+- **Time of Day:** Dusk or early evening. The sky is transitioning from day to night (blue hour), with ambient light fading.
+- **Artificial Lighting:** Streetlights are illuminated, casting warm yellow light on the road and surroundings. This indicates low natural visibility and the need for reliance on artificial lighting for navigation.
+
+**2. Location Type:**
+- **Urban/Institutional Roadway:** The scene depicts a paved road adjacent to a secured institutional area — likely a university (given “D.T.U.” = Delhi Technological University) or government campus出入口 (entrance/exit).
+- **Pedestrian + Vehicle Mixed Zone:** There is active pedestrian traffic (people crossing or walking near barriers) and vehicular movement (motorbikes/scooters visible in motion blur).
+
+**3. Traffic and Obstacles:**
+- **Speed Limit Signage:** Multiple yellow plastic barriers marked “D.T.U. SECURITY” clearly state **“SPEED LIMIT 20 KM/H”** — indicating this is a restricted-speed zone for safety.
+- **Barriers and Fencing:** Yellow metal mesh fences and temporary plastic barriers line the roadway, channeling foot traffic and restricting vehicle access into certain areas.
+- **Vehicles:** Motorbikes are actively moving along the road; one is blurred due to motion, suggesting moderate speed. No cars are prominently visible.
+- **Pedestrians:** At least 2–3 individuals are visible — some walking, some standing near barriers, possibly students or staff. One person carries a backpack.
+
+**4. Vegetation and Surroundings:**
+- **Dense Greenery:** Tall trees (including palm trees and broadleaf species) flank the road, creating a shaded, park-like environment.
+- **Landscaping:** Manicured shrubs and small plants are planted along curbs and medians.
+- **Skyline:** Clear blue sky above, no clouds — good atmospheric visibility if it were daytime.
+
+**5. Signage and Infrastructure:**
+- **Security Barriers:** Prominent yellow barriers with red stripes bear security branding and speed limits — critical for understanding traffic rules and restricted zones.
+- **Traffic Signs:** A triangular warning sign (red border, white center, black symbol — likely “Slippery Road” or “Caution”) is visible further down the road.
+- **Streetlights:** Modern dual-headed streetlights mounted on tall poles provide illumination. Some have digital or solar panels attached.
+- **Pavement Design:** Black-and-white striped curbs indicate no-parking or pedestrian priority zones.
+
+**6. Safety and Navigation Considerations for Robot:**
+- **Low-Light Operation Required:** Robot must rely on active sensors (LiDAR, cameras with HDR, infrared) rather than passive vision alone.
+- **Dynamic Obstacles:** Moving vehicles (especially fast-moving motorbikes) and pedestrians require real-time object detection and path planning.
+- **Restricted Zones:** Barriers and signage imply physical boundaries — robot should not attempt to cross them unless authorized.
+- **Speed Compliance:** If driving or following, maintain ≤ 20 km/h as per posted limit.
+- **Crowd Awareness:** Pedestrians may move unpredictably near barriers; maintain safe distance and anticipate sudden stops or turns.
+
+**7. Environmental Hazards:**
+- **Motion Blur:** Indicates dynamic objects — robot must handle occlusion and rapid movement.
+- **Reflections/Glare:** From streetlights on wet/paved surfaces (if rain occurred earlier) or glassy barriers.
+- **Vegetation Overhang:** Branches extend over the road — potential overhead obstruction or sensor interference.
+
+---
+
+**Summary Input for Robot System:**
+
+> *Environment: Urban institutional campus entrance at dusk. Mixed pedestrian-vehicle traffic. Speed limit 20 km/h enforced by D.T.U. Security barriers. Dense tree cover, active streetlights, clear sky. Dynamic obstacles (motorbikes, pedestrians). Requires low-light sensor fusion, real-time obstacle avoidance, and strict compliance with posted speed limits and barrier boundaries. No autonomous crossing of secured zones. Monitor for slippery roads or unpredictable pedestrian behavior near barriers.*
+
+This context enables the robot to safely navigate, comply with local regulations, and adapt to the semi-controlled, high-activity environment typical of university campuses during transition hours.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,475152,472320,"{""scene"": [1831, 935, null], ""gemini"": [1556, 94, null], ""tts_chars"": 182}",GROQ_API_KEY,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T122339-2452e1,T6-A36,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:24:11.120692+00:00,20261227T122339-2452e1,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.0,handsfree,synthetic,,en,True,Who won the third match?,A36,Who won the third match?,negative,none,"[""place:IR""]",place:IR,,[],,False,IR,0,False,False,True,"[""place:IR""]",,,,transcript,195032930.497876,195033991.244479,195034617.439279,195037230.444256,195038104.680068,195038956.036404,195041491.677261,2026-12-27T12:24:02.558355+00:00,2026-12-27T12:24:03.619101+00:00,2026-12-27T12:24:04.245298+00:00,2026-12-27T12:24:06.858301+00:00,2026-12-27T12:24:07.732537+00:00,2026-12-27T12:24:08.583893+00:00,2026-12-27T12:24:11.119534+00:00,1058.29,625.78,2240.6,766.27,508.01,326.01,327.62,2535.64,526.54,6025.54,8561.18,6506.56,310.62,320.0,Who won the third match?,eng,The third match was won by the SRM University team.,SRM University’s team won the third match.,"Based on the visual data provided, here is a general environmental context suitable for a humanoid robot's perception and navigation system:
+
+**ENVIRONMENTAL CONTEXT: DTU CAMPUS GATE (DUSK/TWILIGHT)**
+
+**1. TEMPORAL & ATMOSPHERIC CONDITIONS:**
+- **Time of Day:** Dusk or early evening (blue hour). Sky is clear blue, but ambient light is low enough that streetlights are illuminated.
+- **Lighting Conditions:** Mixed lighting — natural skylight fading; artificial sodium-vapor streetlights active (warm yellow glow). Possible glare from streetlights on lens/sensors.
+- **Weather:** Clear skies, no precipitation. Visibility good.
+
+**2. LOCATION & STRUCTURE:**
+- **Site:** Entrance/exit gate area of Delhi Technological University (DTU), as indicated by “D.T.U. SECURITY” barricades.
+- **Roadway:** Paved asphalt road with marked crosswalks (zebra stripes) and black-and-white curbs.
+- **Infrastructure:** 
+  - Yellow plastic security barricades with red stripes and signage (“SPEED LIMIT 20 K.M.P.H.”).
+  - Metal mesh pedestrian gates/barriers.
+  - Dual-arm streetlight poles with dual bulbs.
+  - Traffic signage: Red triangular “Watch for Children” warning sign; blue directional/informational signs (partially visible).
+  - Landscaping: Mature trees (including palm-like species), shrubs, and flowerbeds lining the roadway.
+
+**3. DYNAMIC AGENTS & TRAFFIC:**
+- **Vehicles:** Motorbikes observed moving at moderate speed (motion blur present). At least one motorcycle clearly visible in foreground/midground.
+- **Pedestrians:** 
+  - Two individuals near the metal gate — one carrying backpack, possibly student or visitor.
+  - Another person partially visible behind barrier.
+  - Pedestrian activity localized near entry/exit points.
+- **Traffic Flow:** Moderate, non-crowded. Vehicles appear to be slowing or stopping near barriers (consistent with 20 km/h limit).
+
+**4. ROBOT NAVIGATION & AWARENESS NOTES:**
+- **PrimaryHazards:** 
+  - Moving motorbikes (especially near crossings).
+  - Pedestrians emerging from behind barriers or gates.
+  - Low-light conditions may reduce object detection accuracy — rely on IR/thermal if available.
+  - Glare from streetlights may interfere with optical sensors.
+- **Navigation Constraints:**
+  - Adhere to posted 20 km/h speed limit near barriers.
+  - Yield to pedestrians at crosswalks and gate areas.
+  - Avoid collision with fixed assets: barricades, light poles, planters.
+  - Monitor for unexpected vehicle movement near turning points.
+- **Contextual Clues for Behavior:**
+  - This is a controlled-access zone — expect checkpoints, ID verification, or slow-moving traffic.
+  - Probable presence of security personnel (not clearly visible but implied by “D.T.U. SECURITY” barriers).
+  - Student campus environment — high foot traffic expected during peak hours; be prepared for sudden stops or detours.
+
+**5. SENSOR RECOMMENDATIONS (for robot):**
+- **Vision:** Use wide-angle cameras with HDR to handle bright lights against dark foliage. Enable motion detection for bikes/pedestrians.
+- **LiDAR/Radar:** Active scanning for dynamic objects, especially behind barriers or in blind spots near gates.
+- **Auditory:** Listen for engine sounds, horns, or verbal cues from pedestrians/security.
+- **Mapping:** Pre-load map of DTU gate layout, including barrier positions, crosswalks, and typical pedestrian paths.
+
+**SUMMARY FOR ROBOT BEHAVIOR:**
+> “You are approaching a secured university entrance during twilight. Speed limit is 20 km/h. Watch for motorcycles crossing your path and pedestrians near the gate. Streetlights are on — adjust exposure. Be cautious of occluded areas behind barriers. Maintain awareness of vehicle and pedestrian flow. Prioritize safety over speed.”
+
+This context enables safe, context-aware behavior for a humanoid robot operating in this semi-urban, mixed-traffic campus environment.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,147840,145920,"{""scene"": [1831, 888, null], ""gemini"": [1501, 349, null], ""tts_chars"": 42}",GROQ_API_KEY2,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T122515-fc310a,T6-A40,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:26:03.172841+00:00,20261227T122515-fc310a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.2,handsfree,synthetic,,en,True,What is an Othello board game?,A40,What is an Othello board game?,negative,none,"[""hello"", ""place:IR""]",hello+place:IR,,"[""arm_state""]",hello,True,IR,0,False,False,True,"[""hello"", ""place:IR""]",,5070.5,,answer,195127176.458851,195128580.112159,195129282.122304,195131009.96404,195131694.436594,195132600.792808,195153539.857471,2026-12-27T12:25:36.804316+00:00,2026-12-27T12:25:38.207970+00:00,2026-12-27T12:25:38.909981+00:00,2026-12-27T12:25:40.637820+00:00,2026-12-27T12:25:41.322293+00:00,2026-12-27T12:25:42.228649+00:00,2026-12-27T12:26:03.167715+00:00,1398.38,701.42,1022.51,588.94,542.52,345.72,349.96,20939.06,509.41,5424.33,26363.4,6091.54,330.28,320.0,What is an Othello board game?,eng,"Othello, also known as Reversi, is a two‑player abstract strategy board game played on an 8 × 8 grid. Players take turns placing a disc—black on one side, white on the other—so that one or more of the opponent’s discs are flanked horizontally, vertically, or diagonally between the new disc and another disc of the same colour. All flanked opponent discs are then flipped to the current player's colour. The game ends when the board is full or no legal moves remain; the player with the majority of discs of their colour wins.","Othello (Reversi) is a two‑player game on an 8×8 board where players alternately place black or white discs. Any opponent discs flanked horizontally, vertically, or diagonally between the new disc and another of the same colour are flipped. The game ends when the board fills or no moves remain, and the player with the most discs wins.","{
+  ""camera"": {
+    ""position"": [
+      0.11,
+      0.55,
+      1.6
+    ],
+    ""rotation"": [
+      0,
+      0,
+      -90
+    ]
+  },
+  ""global_features"": [
+    ""asphalt_road"",
+    ""yellow_security_barricades"",
+    ""glossy_pipes_1""
+  ],
+  ""humanoid_environment_mode"": ""urban_road""
+}",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,1027440,1025280,"{""scene"": [1831, 120, null], ""gemini"": [765, 163, null], ""tts_chars"": 336}",GROQ_API_KEY2,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T122515-fc310a,T6-A45,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:26:18.580630+00:00,20261227T122515-fc310a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.0,handsfree,synthetic,,en,True,Tell me a joke,A45,Tell me a joke,negative,none,[],none,,[],,False,,0,True,False,False,[],,,,,195158249.298169,195159023.922787,195159469.117958,195160861.644472,195161192.20154,195161930.699607,195168950.431072,2026-12-27T12:26:07.877155+00:00,2026-12-27T12:26:08.651779+00:00,2026-12-27T12:26:09.096988+00:00,2026-12-27T12:26:10.489501+00:00,2026-12-27T12:26:10.820058+00:00,2026-12-27T12:26:11.558555+00:00,2026-12-27T12:26:18.578288+00:00,772.75,442.02,936.88,330.3,517.71,202.05,205.85,7019.73,480.46,3681.4,10701.13,4203.12,198.31,320.0,Tell me a joke.,eng,Why did the scarecrow get promoted? He was outstanding in his field.,"The scarecrow got promoted because he was “outstanding in his field,” a pun on both his job performance and literally standing out in a field.","```json
+[
+	{""bbox_2d"": [598, 50, 773, 510], ""label"": ""lit streetlight""},
+	{""bbox_2d"": [819, 435, 894, 479], ""label"": ""tall tree""},
+	{""bbox_2d"": [0, 82, 576, 357], ""label"": ""clear blue sky""}
+]
+```",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,359904,357120,"{""scene"": [1831, 113, null], ""gemini"": [746, 65, null], ""tts_chars"": 142}",GROQ_API_KEY,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success
+T6,20261227T122515-fc310a,T6-A46,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T12:26:31.935932+00:00,20261227T122515-fc310a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,15.0,handsfree,synthetic,,en,True,What is your name?,A46,What is your name?,negative,none,[],none,,[],,False,,0,True,False,False,[],,,,,195174007.49164,195174788.165052,195175078.965174,195178703.518824,195179301.313116,195180088.035776,195182304.317302,2026-12-27T12:26:23.635348+00:00,2026-12-27T12:26:24.416022+00:00,2026-12-27T12:26:24.706821+00:00,2026-12-27T12:26:28.331375+00:00,2026-12-27T12:26:28.929170+00:00,2026-12-27T12:26:29.715896+00:00,2026-12-27T12:26:31.932174+00:00,776.37,290.37,3052.18,597.53,551.57,220.28,224.35,2216.28,532.59,6080.54,8296.83,6623.08,195.36,320.0,What is your name?,eng,I am Eva.,"Nice to meet you, Eva! How can I help you today?","Based on the provided images, here is a general environmental context structured for input to a humanoid robot:
+
+**ENVIRONMENTAL CONTEXT INPUT — URBAN STREET SCENE (DUSK/TO ELDAY)**
+
+---
+
+**1. TEMPORAL & ATMOSPHERIC CONDITIONS**
+- Time of Day: Dusk or early evening (sky is blue but artificial lights are on).
+- Lighting: Mixed — natural ambient light fading; streetlights and security barricade lights illuminated.
+- Weather: Clear skies, no precipitation visible. Good visibility.
+
+---
+
+**2. TERRAIN & SURFACE**
+- Primary Surface: Paved asphalt road with marked crosswalks (zebra stripes).
+- Secondary Surfaces: Concrete curbs, painted lane markings, temporary metal mesh fencing over paved Areas.
+- Obstacles: Yellow plastic security barricades (“D.T.U. SECURITY”) placed along roadway edge — some have “SPEED LIMIT 20 K.M.P.H.” signage.
+- Elevation: Flat terrain presumed; no stairs or significant slopes visible.
+
+---
+
+**3. STATIC OBJECTS & INFRASTRUCTURE**
+- Streetlights: Multiple tall poles with dual-bulb fixtures, actively lit.
+- Signage:
+  - Red triangular warning sign: “BUMP AHEAD” (visible in multiple frames).
+  - Blue directional/informational signboard (partially visible, likely campus or institutional map).
+  - Barricades: Yellow plastic barriers labeled “D.T.U. SECURITY” — mark restricted zones or pedestrian control area.
+- Fencing: Temporary yellow metal mesh fencing running parallel to barricades — possibly enclosing a construction zone, entrance gate, or secure perimeter.
+- Vegetation:
+  - Tall mature trees lining both sides of the street — dense canopy overhead.
+  - Palm trees and shrubs near curb — landscaped median or roadside greenery.
+  - Some flowering plants/purple blossoms visible among foliage (top-right image).
+
+---
+
+**4. DYNAMIC ELEMENTS (PEOPLE & VEHICLES)**
+- Pedestrians:
+  - At least 3–4 individuals visible near barricades/fencing — one carrying backpack, another in white top.
+  - Movement patterns suggest walking across or alongside the road — potential crossing behavior.
+- Vehicles:
+  - Motorbike(s) moving left-to-right in foreground — motion blur indicates moderate speed.
+  - Possible vehicle behind motorbike (blurry shape).
+  - No cars clearly visible in immediate frame, but road suggests mixed traffic.
+- Human-Robot Interaction Zones: Near crosswalks and barricades — high likelihood of unpredictable human movement.
+
+---
+
+**5. SEMANTIC ZONES & SAFETY CONSIDERATIONS**
+- Crosswalk Area: Zebra-striped crossing ahead — robot should yield to pedestrians if present.
+- Restricted Zone: Behind barricades/fencing — not accessible without authorization.
+- Speed-Controlled Zone: “20 K.M.P.H.” limit posted — suggests low-speed area (campus, hospital, institutional zone).
+- Potential Hazards:
+  - Moving vehicles (especially motorcycles) near crosswalks.
+  - Pedestrians potentially stepping into road unexpectedly.
+  - Uneven surfaces or tripping hazards near barricades/fencing bases.
+
+---
+
+**6. ENVIRONMENTAL LABELS & SEMANTIC TAGS (for robot perception modules)**
+
+```json
+{
+  ""environment_type"": ""urban_street_with_pedestrian_crossing"",
+  ""time_of_day"": ""dusk"",
+  ""lighting_condition"": ""mixed_natural_artificial"",
+  ""terrain"": ""paved_road_flat"",
+  ""obstacles"": [
+    {""type"": ""security_barricade"", ""label"": ""D.T.U. SECURITY"", ""speed_limit"": ""20 km/h""},
+    {""type"": ""metal_mesh_fencing"", ""purpose"": ""perimeter_control""},
+    {""type"": ""warning_sign"", ""text"": ""BUMP AHEAD""},
+    {""type"": ""crosswalk"", ""status"": ""active_zone""}
+  ],
+  ""dynamic_agents"": [
+    {""type"": ""pedestrian"", ""count"": 3, ""location"": ""near_barricades""},
+    {""type"": ""motorcycle"", ""count"": 1, ""motion"": ""left_to_right_blurred""}
+  ],
+  ""vegetation"": {
+    ""canopy_cover"": ""high"",
+    ""types"": [""tall_deciduous"", ""palm_trees"", ""shrubs""],
+    ""seasonal_note"": ""lush_green_suggests_rainy_or_warm_season""
+  },
+  ""safety_zones"": {
+    ""no_entry"": ""behind_fencing_barricades"",
+    ""yield_zone"": ""crosswalk_area"",
+    ""caution_zone"": ""near_moving_vehicles""
+  }
+}
+```
+
+---
+
+**7. ROBOTIC ACTION GUIDELINES (CONTEXTUALIZED)**
+
+- **Navigation**: Follow road edges, avoid entering barricaded zones. Use crosswalks when intersecting pedestrian paths.
+- **Sensor Priority**: LiDAR/camera focus on:
+  - Pedestrians near crosswalks
+  - Motorbikes entering intersection from left
+  - Barricade width for clearance calculation
+- **Speed Adjustment**: Reduce speed under 20 km/h equivalent (if applicable) due to posted limit and proximity to people/vehicles.
+- **Interaction Protocol**:
+  - Yield to pedestrians at crosswalks.
+  - Halt if pedestrian steps off curb unexpectedly.
+  - Maintain distance from moving motorcycles (>2m minimum).
+- **Safety Margin**: Keep ≥1m from all static obstacles (barricades, poles, fences).
+
+---
+
+This contextual input allows the humanoid robot to perceive, plan, and act safely within this semi-controlled urban environment during transitional lighting hours. All elements emphasize caution around dynamic agents and marked infrastructure boundaries.
+
+--- 
+*Note: Data sourced from visual analysis of 5 composite images showing different angles and zoom levels of the same scene.*",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,128496,126720,"{""scene"": [1831, 1301, null], ""gemini"": [1874, 177, null], ""tts_chars"": 48}",GROQ_API_KEY2,groq,Groq browser_search,,,1,reference photo (frontend/public/srm1.webp),success

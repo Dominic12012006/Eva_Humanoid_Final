@@ -1,0 +1,9 @@
+﻿audio_source,wake_word,condition,trials,service_failures,speakers,detected,detection_pct,ci95_low,ci95_high,miss_pct,miss_reasons,activation_n,activation_median_ms,activation_p90_ms,activation_max_ms
+human,assistant,noise,30,0,3,29,96.7,83.3,99.4,3.3,"{""no_phrase_captured"": 1}",29,2849.5,3156.0,3263.5
+human,assistant,normal,50,0,3,48,96.0,86.5,98.9,4.0,"{""no_phrase_captured"": 1, ""not_understood"": 1}",48,2833.6,3056.0,3231.7
+human,eva,noise,30,0,3,17,56.7,39.2,72.6,43.3,"{""not_understood"": 3, ""transcribed_without_word"": 10}",17,1422.0,3110.3,3389.4
+human,eva,normal,50,0,3,34,68.0,54.2,79.2,32.0,"{""not_understood"": 5, ""transcribed_without_word"": 11}",34,2117.2,2921.5,3275.8
+synthetic,assistant,noise,30,0,3,18,60.0,42.3,75.4,40.0,"{""not_understood"": 2, ""transcribed_without_word"": 10}",18,2973.9,5801.8,6580.5
+synthetic,assistant,normal,50,0,5,46,92.0,81.2,96.8,8.0,"{""no_phrase_captured"": 2, ""transcribed_without_word"": 1, ""not_understood"": 1}",46,2686.9,2983.6,3313.6
+synthetic,eva,noise,30,0,3,3,10.0,3.5,25.6,90.0,"{""not_understood"": 3, ""transcribed_without_word"": 24}",3,1515.2,4461.8,5198.4
+synthetic,eva,normal,50,0,5,14,28.0,17.5,41.7,72.0,"{""no_phrase_captured"": 6, ""transcribed_without_word"": 24, ""not_understood"": 6}",14,1414.9,2785.8,2913.3
