@@ -1,27 +1,32 @@
-/__pycache__
-/.vscode
-/chroma_db
-/chroma_db_api
-/home/eva/Desktop/dominic/quiet-spirit-469107-t6-60480c838d53.json
-/.venv
+# Secrets
 .env
+.env.*
+!.env.example
+key*,txt
+*.pem
 *.json
-Eva-main/frontend.zip
 
-# Python virtual environment
+# Private data: face photos, databases, recordings
+Eva-main/face_recog/dataset/
+*.db
+*.sqlite3
+chroma_db/
+chroma_db_api/
+*.wav
+*.mp3
+
+# Logs and runtime state
+*.log
+Eva-main/backend/eva_state.txt
+Eva-main/backend/pending_place.txt
+
+# Environments, caches, editors
 .venv/
-
-# Node dependencies
+venv/
 node_modules/
-**/node_modules/
+__pycache__/
+*.pyc
+.vscode/
 
 # Large archive
 Eva-main/frontend.zip
-
-# Python cache
-__pycache__/
-*.pyc
-/home/eva/Desktop/dominic/keyyyyyy,txt
-/home/eva/Desktop/dominic/Eva-main/backend/tts.py
-/home/eva/Desktop/dominic/Eva-main/face_recog/dataset
-/home/eva/Desktop/dominic/Eva-main/eva.db
