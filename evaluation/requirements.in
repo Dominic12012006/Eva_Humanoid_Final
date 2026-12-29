@@ -27,3 +27,4 @@ httpx
 pyyaml
 dlib-bin
 PyPDF2
+pillow

@@ -1,0 +1,57 @@
+﻿trial_id,selected_output_language,reference_transcript,asr_transcript,expected_answer,generated_answer,spoken_language_heard,text_language_correct,transcript_usable,notes
+T3-S01-en-en,en,What is the capital of Japan?,What is the capital of Japan?,Tokyo,Tokyo,,,,
+T3-S01-en-hi,hi,What is the capital of Japan?,What is the capital of Japan?,Tokyo,जापान की राजधानी टोक्यो है।,,,,
+T3-S01-en-ta,ta,What is the capital of Japan?,What is the capital of Japan?,Tokyo,ஜப்பானின் தலைநகரம் டோக்கியோ.,,,,
+T3-S01-hi-en,en,जापान की राजधानी क्या है?,Japan की राजधानी क्या है?,Tokyo,टोक्यो.,,,,
+T3-S01-hi-hi,hi,जापान की राजधानी क्या है?,Japan की राजधानी क्या है?,Tokyo,टोक्यो।,,,,
+T3-S01-hi-ta,ta,जापान की राजधानी क्या है?,जापान की राजधानी क्या है?,Tokyo,ஜப்பானின் தலைநகரம் டோக்கியோ.,,,,
+T3-S01-ta-en,en,ஜப்பானின் தலைநகரம் எது?,ஜப்பானின் தலைநகரம் எது?,Tokyo,டோக்கியோ,,,,
+T3-S01-ta-hi,hi,ஜப்பானின் தலைநகரம் எது?,ஜப்பானின் தலைநகரம் எது?,Tokyo,जापान की राजधानी टोक्यो है।,,,,
+T3-S01-ta-ta,ta,ஜப்பானின் தலைநகரம் எது?,ஜப்பானின் தலைநகரம் எது?,Tokyo,ஜப்பானின் தலைநகரம் டோக்கியோ.,,,,
+T3-S06-en-en,en,Where is the City Union Bank on campus?,Where is the City Union Bank on campus?,Near the Clock Tower,,,,,
+T3-S06-en-hi,hi,Where is the City Union Bank on campus?,Where is the City Union Bank on campus?,Near the Clock Tower,"सिटी यूनियन बैंक कैंपस के भीतर, **SRM विश्वविद्यालय के यूनिवर्सिटी बिल्डिंग (University Building), पॉथेरी (KTR) में स्थित है**【1†L11-L13】【4†L172-L174】",,,,
+T3-S06-en-ta,ta,Where is the City Union Bank on campus?,Where is the City Union Bank on campus?,Near the Clock Tower,"City Union Bank is located in the SR M University – University Building at Potheri (Kattankulathur), Chengalpattu – 603203.",,,,
+T3-S06-hi-en,en,कैंपस में सिटी यूनियन बैंक कहाँ है?,Campus में City Union Bank कहाँ है?,Near the Clock Tower,"City Union Bank is situated inside the University Building of SRM Institute of Science & Technology, Potheri (Kattankulathur) campus. It is located within the main academic complex of the SRM Nagar area.",,,,
+T3-S06-hi-hi,hi,कैंपस में सिटी यूनियन बैंक कहाँ है?,Campus में City Union Bank कहाँ है?,Near the Clock Tower,,,,,
+T3-S06-hi-ta,ta,कैंपस में सिटी यूनियन बैंक कहाँ है?,Campus में City Union Bank कहाँ है?,Near the Clock Tower,,,,,
+T3-S06-ta-en,en,வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?,வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?,Near the Clock Tower,"City Union Bank is inside the SRM IST KTR campus. It is located in the SRM Institute of Science & Technology University Building at Potheri, near the main gate/administrative block of the campus【5†L15-L20】. From the main entrance, walk straight past the information centre and you will find the bank on the ground floor of that building.",,,,
+T3-S06-ta-hi,hi,வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?,வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?,Near the Clock Tower,"City Union Bank का शाखा SRMIST (KTR) के परिसर में University Building में स्थित है। पता: SRM University, University Building, Potheri, Chengalpet – 603203, Tamil Nadu. यह मुख्य प्रवेश द्वार के पास ही है।",,,,
+T3-S06-ta-ta,ta,வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?,வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?,Near the Clock Tower,"சிட்டி யூனியன் வங்கி SRM இன்ஸ்டிட்யூட் ஆஃப் சயன்ஸ் & டெக்னாலஜி (Kattankulathur) போதேரி வளாகத்தில், SRM ஹோட்டலின் அருகில் அமைந்துள்ளது【5†L8-L14】",,,,
+T3-S08-en-en,en,Where is the men's gymnasium on campus?,Where is the men's gymnasium on campus?,"Behind the City Union Bank, next to the prayer halls",,,,,
+T3-S08-en-hi,hi,Where is the men's gymnasium on campus?,Where is the men's gymnasium on campus?,"Behind the City Union Bank, next to the prayer halls",,,,,
+T3-S08-en-ta,ta,Where is the men's gymnasium on campus?,Where is the men's gymnasium on campus?,"Behind the City Union Bank, next to the prayer halls",,,,,
+T3-S08-hi-en,en,कैंपस में पुरुषों का जिम कहाँ है?,Campus में पुरुषों का gym कहाँ है?,"Behind the City Union Bank, next to the prayer halls","पुरुषों का जिम कैंपस के मुख्य खेल परिसर में, स्टेडियम के बगल में स्थित है।",,,,
+T3-S08-hi-hi,hi,कैंपस में पुरुषों का जिम कहाँ है?,Campus में पुरुषों का gym कहाँ है?,"Behind the City Union Bank, next to the prayer halls",,,,,
+T3-S08-hi-ta,ta,कैंपस में पुरुषों का जिम कहाँ है?,Campus में पुरुषों का gym कहां है?,"Behind the City Union Bank, next to the prayer halls",,,,,
+T3-S08-ta-en,en,வளாகத்தில் ஆண்களுக்கான உடற்பயிற்சி கூடம் எங்கே உள்ளது?,வளாகத்தில் ஆண்கள்க்கான உடற்பயிற்சிக் கூடம் எங்கே உள்ளது?,"Behind the City Union Bank, next to the prayer halls",,,,,
+T3-S08-ta-hi,hi,வளாகத்தில் ஆண்களுக்கான உடற்பயிற்சி கூடம் எங்கே உள்ளது?,வளாகத்தில் ஆண்கள்க்கான உடற்பயிற்சி கூடம் எங்கே உள்ளது?,"Behind the City Union Bank, next to the prayer halls",,,,,
+T3-S08-ta-ta,ta,வளாகத்தில் ஆண்களுக்கான உடற்பயிற்சி கூடம் எங்கே உள்ளது?,வளாகத்தில் ஆங்கிள் க்கான உடற்பயிற்சிக் குடம் எங்கே உள்ளது?,"Behind the City Union Bank, next to the prayer halls","SRMIST KTR வளாகத்தின் Dr. T.R. Paarivendhar Aquatic Complex‑இல் (SRM Nager, Kattankulathur) உடற்பயிற்சி குளம் அமைந்துள்ளது【1†L320-L326】",,,,
+T3-S11-en-en,en,What is the minimum attendance required in each course?,What is the minimum attendance required in each course?,75 percent,The minimum attendance required for each course is 75 percent.,,,,
+T3-S11-en-hi,hi,What is the minimum attendance required in each course?,What is the minimum attendance required in each course?,75 percent,SRMIST में प्रत्येक पाठ्यक्रम के लिए न्यूनतम 75 % उपस्थिति आवश्यक है।,,,,
+T3-S11-en-ta,ta,What is the minimum attendance required in each course?,What is the minimum attendance required in each course?,75 percent,ஒவ்வொரு பாடத்திலும் குறைந்தது 75 % வருகை தேவையாகும்【0†L911-L914】,,,,
+T3-S11-hi-en,en,हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?,है। हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?,75 percent,The minimum attendance required for every course is 75 percent【1†L146-L149】.,,,,
+T3-S11-hi-hi,hi,हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?,है। हर course में न्यूनतम कितनी उपस्थिति ज़रूरी है?,75 percent,,,,,
+T3-S11-hi-ta,ta,हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?,है। हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?,75 percent,SRMIST‑இல் ஒவ்வொரு பாடத்திற்கும் குறைந்தது 75 சதவீதம் (அதிகமாக 75 %) வருகை இருக்க வேண்டும்【1242†L1262-L1265】,,,,
+T3-S11-ta-en,en,ஒவ்வொரு பாடத்திலும் குறைந்தபட்ச வருகை எவ்வளவு தேவை?,ஒவ்வொரு பாடித்தலும் குறைந்தபட்ச வருகை எவ்வளவு தேவை?,75 percent,The minimum attendance required for each subject is 75 percent.,,,,
+T3-S11-ta-hi,hi,ஒவ்வொரு பாடத்திலும் குறைந்தபட்ச வருகை எவ்வளவு தேவை?,ஒவ்வொரு பாடிதலும் குறைந்தபட்ச பிறகு எவ்வளவு தேவை?,75 percent,एसआरएम इंस्टिट्यूट (SRMIST) में प्रत्येक विषय के लिए न्यूनतम उपस्थिति 75 % निर्धारित की गई है। यह प्रतिशत पूरा होने पर ही आप परीक्षाओं में बैठने के पात्र होते हैं।,,,,
+T3-S11-ta-ta,ta,ஒவ்வொரு பாடத்திலும் குறைந்தபட்ச வருகை எவ்வளவு தேவை?,ஒவ்வொரு பாடித்தலும் குறைந்தபட்ச வருகை எவ்வளவு தேவை?,75 percent,ஒவ்வொரு பாடத்திலும் குறைந்தபட்சம் 75 % வருகை அவசியம்.,,,,
+T3-S13-en-en,en,When does the central library close on weekdays?,When does the central library close on weekdays?,12 midnight,The central library closes at 12:00 midnight on weekdays.,,,,
+T3-S13-en-hi,hi,When does the central library close on weekdays?,When does the central library close on weekdays?,12 midnight,सप्ताह के दिनों में केंद्रीय पुस्तकालय रात 12:00 बजे बंद होता है【0†L35-L36】【1†L78-L80】,,,,
+T3-S13-en-ta,ta,When does the central library close on weekdays?,When does the Central Library close on weekdays?,12 midnight,மத்திய நூலகம் வேலைநாள்களில் இரவு 12:00 மணிக்கு (மத்தியிரவு) மூடப்படுகிறது【1†L33-L36】【1†L78-L80】,,,,
+T3-S13-hi-en,en,सेंट्रल लाइब्रेरी सप्ताह के दिनों में कब बंद होती है?,Central Library सप्ताह में कितने दिन में कब बंद होती है?,12 midnight,"The Central Library is not closed on any regular day of the week. It operates every day:
+
+- **Monday‑Friday:** 08:00 am – 12:00 midnight (transactions 08:00 am – 11:30 pm)  
+- **Saturday‑Sunday:** 09:00 am – 07:00 pm (transactions 09:00 am – 06:30 pm)
+
+It is closed only on **government holidays and declared festival holidays**【1†L44-L53】【1†L78-L79】. Hence, the library has 0 regular weekly closed days and shuts down solely for those special holidays.",,,,
+T3-S13-hi-hi,hi,सेंट्रल लाइब्रेरी सप्ताह के दिनों में कब बंद होती है?,Central Library सप्ताह में कितने दिन में कब बंद होती है?,12 midnight,"सेंट्रल लाइब्रेरी सप्ताह में **7 दिन** खुली रहती है।  
+
+- **सोमवार‑शुक्रवार:** रात 11:59 PM (लेन‑देण 11:30 PM तक) बंद होती है【2†L69-L80】।  
+- **शनिवार‑रविवार:** शाम 7:00 PM (लेन‑देण 6:30 PM तक) बंद होती है【2†L84-L90】।",,,,
+T3-S13-hi-ta,ta,सेंट्रल लाइब्रेरी सप्ताह के दिनों में कब बंद होती है?,Central Library सप्ताह में कितने दिन में कब बंद होती है?,12 midnight,"மத்திய நூலகம் வாரத்திற்கு 7 நாட்களும் திறந்து இருக்கும்.  
+- **திங்கள்‑வெள்ளி**: 8:00 AM‑12:00 மாலை (படிப்பு) – 11:30 PM (விவரண) → இரவு 11:59 PM மூடப்படுகிறது【2†L69-L80】  
+- **சனிக்கிழமை‑ஞாயிற்றுக்கிழமை**: 9:00 AM‑7:00 PM (படிப்பு) – 6:30 PM (விவரண) → மாலை 7:00 PM மூடப்படுகிறது【2†L84-L90】  
+- **விடுமுறை நாட்கள்**: அரசு மற்றும் பல்கலைக்கழக விடுமுறைகளில் மூடப்படும்【2†L146-L149】",,,,
+T3-S13-ta-en,en,மைய நூலகம் வார நாட்களில் எப்போது மூடப்படும்?,மைய நூலகம் வார நாட்களில் எப்போது மூடப்படும்?,12 midnight,"The University Central Library closes at 12:00 midnight on weekdays, with transaction services ending at 11:30 PM【2†L35-L36】【2†L78-L80】",,,,
+T3-S13-ta-hi,hi,மைய நூலகம் வார நாட்களில் எப்போது மூடப்படும்?,மைய நூலகம் வார நாட்களில் எப்போது மூடப்படும்?,12 midnight,"मध्य पुस्तकालय का कार्य समय सप्ताह के दिनों में 8:00 एएम से 12:00 मिडनाइट तक है, जबकि लेन‑देन (उधार/वापसी) का अंतिम समय 11:30 PM पर समाप्त होता है【2†L35-L38】【2†L78-L80】",,,,
+T3-S13-ta-ta,ta,மைய நூலகம் வார நாட்களில் எப்போது மூடப்படும்?,மைய நூலகம் வார நாட்களில் எப்போது மூடப்படும்?,12 midnight,"மைய நூலகம் வார நாட்களில் 8:00 AM‑இல் திறந்து, 12:00 மதியம் (மிட்நைட்) வரை திறந்திருக்கும்; பரிவர்த்தனை (புத்தக வெளியீடு/மீள்கொடு) 11:30 PM‑ல் முடிவடைகிறது【1†L33-L38】【1†L78-L81】",,,,

@@ -1,0 +1,47 @@
+{
+ "t2": {
+  "status": "COMPLETE",
+  "n": 57,
+  "correctness": {
+   "observed_agreement": 0.8596491228070176,
+   "cohens_kappa": 0.5754189944134078
+  },
+  "too_long": {
+   "observed_agreement": 0.8771929824561403,
+   "cohens_kappa": 0.0
+  },
+  "to_adjudicate": [
+   "C01",
+   "C03",
+   "C14",
+   "C16",
+   "C17",
+   "V01",
+   "V05",
+   "V09"
+  ]
+ },
+ "t2_rag_vs_search": {
+  "status": "COMPLETE",
+  "n": 40,
+  "correctness": {
+   "observed_agreement": 0.775,
+   "cohens_kappa": 0.6039603960396039
+  },
+  "too_long": {
+   "observed_agreement": 1.0,
+   "cohens_kappa": null
+  },
+  "to_adjudicate": [
+   "X06",
+   "X14",
+   "X16",
+   "X18",
+   "X24",
+   "X32",
+   "X33",
+   "X34",
+   "X37"
+  ]
+ }
+}

@@ -113,8 +113,11 @@ def t2():
         exp = q["expected_answer"]
         if q["scene_id"]:
             sp = PRIVATE/"scenes"/f"{q['scene_id']}.jpg"
-            if not sp.exists(): print(q["question_id"], "pending: scene not captured"); continue
-            loader.set_scene(sp); truth = json.loads(sp.with_suffix(".json").read_text()); exp = truth["people"] if "How many people" in q["text"] else truth["objects"]
+            if not (sp.exists() and sp.with_suffix(".json").exists()): print(q["question_id"], "pending: scene or its human description missing"); continue
+            truth = json.loads(sp.with_suffix(".json").read_text())
+            if not truth.get("approved", True): print(q["question_id"], "pending: consent of the people in the photo not confirmed"); continue
+            if "How many people" in q["text"] and not truth["people"]: print(q["question_id"], truth.get("count_question") or "pending: no human count"); continue
+            loader.set_scene(sp); exp = truth["people"] if "How many people" in q["text"] else truth["objects"]
         else: need_scene(REFERENCE_SCENE)
         sut.reset(); ctx = []
         for c in q["context"]:
@@ -148,7 +151,7 @@ def t2b():
         for arm in arms:
             tid = f"T2B-{q['question_id']}-{arm}"
             if tid in done: continue
-            app.genai = real; hooks.hook_gemini(app, scene_enabled=False); TRACE.reset(); docs=[]; prompt = f"\nUser: {q['text']} [Do not acknowledge but generate response in eng language]\nAssistant:"; err=None; t=time.monotonic()
+            app.genai = real; hooks.hook_gemini(app, scene_enabled=False); TRACE.reset(); use_slot(app); docs=[]; prompt = f"\nUser: {q['text']} [Do not acknowledge but generate response in eng language]\nAssistant:"; err=None; t=time.monotonic()
             try:
                 if arm=="rag":
                     r = col.query(query_embeddings=[emb(prompt)], n_results=3, include=["documents","distances"])
@@ -208,6 +211,7 @@ def sheets():
             rs = rows[:]; random.Random(100+s).shuffle(rs); out=[]
             for r in rs:
                 o = {"item_id": r["item_id"], "category": r.get("question_type"), "context_transcript": r.get("context_transcript"), "question": r["question"], "expected_answer": r["expected_answer"], "answer": r["generated_answer"], "correctness": "", "too_long": "", "spoken_version": r.get("spoken_text"), "spoken_changes_meaning": "", "notes": ""}
+                if blind: o["answer"] = re.sub(r"\s*【[^】]*】", "", o["answer"] or "")      # only searched answers carry citation marks, which would reveal the method
                 if blind: [o.pop(x) for x in ("category", "context_transcript", "spoken_version", "spoken_changes_meaning")]
                 out.append(o)
             write_csv(p, out)

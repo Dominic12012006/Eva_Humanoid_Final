@@ -16,7 +16,12 @@ def write():
 
 The user agreed a smaller study (`datasets/reduced_plan.json`): 20 T1-A trials, 10 T1-B pairs, 45 T3 trials and 20 T6 utterances. "Expected" shows the original full design."""
     w("T1", f"# T1 latency\n\n{ALT}\n\n### T1-A\n{pending('T1-A',ST['T1-A'])}\n\n{t1}\n\n### T1-B scene ablation\n{pending('T1-B',ST['T1-B'])}\n\n{json.dumps(S.get('T1B'),indent=1) if 'T1B' in S else ''}\n\nThe runners were exercised end to end with stubbed language models (`scripts/dryrun_experiments.py`). Those runs are not results and are not stored here.\n")
-    w("T2", f"# T2 answer quality\n\n{pending('T2',ST['T2'])}\n\n### T2-B retrieval versus Search\n{pending('T2-B',ST['T2-B'])}\n\nThe deployed code has no retrieval, so the RAG arm would evaluate a **reconstruction** from `chunks.py` and commented-out code, not the deployed system.\n\nNo scores exist until two people complete the sheets. Answers come from alternative models (see the final report). Quota stops are listed in `results/quota_log.jsonl` and are not counted as failures.\n")
+    from . import human36
+    b2 = human36.t2b(); t2b = "No trials yet."
+    if b2: t2b = (table(b2, [(k, k.replace("_"," ")) for k in b2[0]])+"\n\nBoth methods used `openai/gpt-oss-120b` with the same prompt and no scene step. No handbook answer used web search. "
+        "Time covers finding the evidence and writing the answer, not speech. The medians are over different questions, because only valid answers are timed. "
+        "The failures come from Groq's search tool and this model, and say nothing about Google Search with Gemini. Scoring sheets are blinded, and citation marks are removed from them because only searched answers had any.")
+    w("T2", f"# T2 answer quality\n\n{pending('T2',ST['T2'])}\n\nThree of the 60 planned questions (V04, V08, V10: how many people) were dropped before any model saw the photos, because the people in those three scenes cannot be counted reliably. The five scenes are phone photos, resized to webcam size, described by a person beforehand; they are not views from EVA's camera.\n\n### T2-B retrieval versus Search\n{pending('T2-B',ST['T2-B'])}\n\nThe deployed code has no retrieval, so the RAG arm would evaluate a **reconstruction** from `chunks.py` and commented-out code, not the deployed system.\n\n{t2b}\n\nTwo people have scored both sets; their disagreements have not been settled. See `reports/PAPER_METRICS.md`. Answers come from alternative models (see the final report). Quota stops are listed in `results/quota_log.jsonl` and are not counted as failures.\n")
     A = [("input","Spoken"),("asr_language_code","language_code sent"),("n","n"),("no_transcript","No transcript"),("wer_pct","WER %"),("cer_pct","CER %"),("exact_match","Exact match")]
     t3 = table(S.get("T3_synth",[]),A)
     t3txt = f"""{t3}
@@ -28,7 +33,26 @@ Synthetic speech from one Murf voice (Anisha), 15 sentences per language, each s
 - Tamil errors are spacing and sandhi spelling differences (`எந்த` / `எந்தக்`).
 
 Text rules: NFC, case-folded, punctuation removed, zero-width characters removed, words split on spaces, characters counted as base letter plus vowel signs."""
-    w("T3", f"# T3 multilingual\n\n{pending('T3',ST['T3'])}\n\n## Supplementary diagnostic: Scribe on synthetic speech\n\n{t3txt}\n")
+    from . import human36
+    SUB = "**Real voices, substitute models.** Answers and classifier use `openai/gpt-oss-120b` with Groq browser search, scenes use `qwen/qwen3.8-27b`. These are not results of the deployed Gemini system."
+    h3 = human36.t3(); t3h = "No real-voice trials yet."
+    if h3:
+        R3, grid, by, ctx = h3; ans = sum(r["answered"] for r in by); ma = sum(r["reply_in_chosen_language"] for r in by); c = lambda r: [(k, k.replace("_"," ")) for k in r]
+        t3h = (f"{SUB}\n\nAgreed smaller study: 5 questions x 9 language pairs. {len(R3)} attempted, {ans} answered. {ctx} of the {len(R3)-ans} failures are the substitute model rejecting an over-long web search result (`context_length_exceeded`).\n\n"
+               f"The reply was detected as the chosen language in {ma} of {ans} answers.\n\n{table(grid, c(grid[0]))}\n\n{table(by, c(by[0]))}\n\n"
+               "- Each recording is used three times, once per reply language, so trials are not independent recordings, and there are few speakers (three for English and Hindi, one for Tamil).\n"
+               "- The touch path tells Scribe the **reply** language, not the spoken one, so the hint is wrong whenever the two differ.\n"
+               "- Hindi WER and CER count English loanwords in Latin script (`Campus` for `कैंपस`) as errors.\n"
+               "- Reply language is judged from the script of the text. An answer mixing English names with Hindi or Tamil can be counted as English. People still need to check language and correctness.\n"
+               "- Tamil references were machine-written, read aloud from an English-letter version, and not checked by a Tamil reader.")
+    h6 = human36.t6(); t6h = "No real-voice trials yet."
+    if h6:
+        R6, q = h6; q2 = [r for r in R6 if r["false_activation"]]
+        t6h = (f"{SUB}\n\n| Measure | Result |\n|---|---|\n| Commands with the right action | {q['correct_action']} of {q['commands']} |\n| Correct `arm_state` message | {q['arm_correct']} of {q['arm_expected']} |\n"
+               f"| Messages on `/place` | {q['place_messages']} for {q['place_expected']} place commands |\n| Confusing sentences that wrongly triggered | {q['false_triggers']} of {q['confusing_negatives']} |\n"
+               f"| End of speech to `arm_state` | median {q['speech_to_arm_median_ms']} ms, max {q['speech_to_arm_max_ms']} ms (n={q['speech_to_arm_n']}) |\n\n"
+               "Wrong triggers: "+"; ".join(f"`{r['asr_transcript']}` → {r['actual_action']}" for r in q2)+".\n\nThe negative sentences were chosen to be confusing, so this is not a rate to expect in normal conversation.")
+    w("T3", f"# T3 multilingual\n\n{pending('T3',ST['T3'])}\n\n## Real voices\n\n{t3h}\n\n## Supplementary diagnostic: Scribe on synthetic speech\n\n{t3txt}\n")
     C = [("wake_word","Word"),("condition","Condition"),("trials","Trials"),("service_failures","Service failures"),("detected","Detected"),("detection_pct","Detection %"),("ci95_low","95% low"),("ci95_high","95% high"),("miss_reasons","Why missed"),("activation_median_ms","Median ms"),("activation_p90_ms","P90 ms"),("activation_max_ms","Max ms")]
     N = [("wake_word","Word"),("hours_monitored","Hours"),("false_activations","False activations"),("per_hour","Per hour"),("upper95_per_hour","95% upper bound per hour"),("phrases_captured","Phrases captured"),("phrases_transcribed","Transcribed"),("service_errors","Service errors")]
     trig = {r["trial_id"]: r["triggering_text"] for r in rows("T4","t4_negative_monitoring") if r["triggering_text"]}
@@ -76,13 +100,14 @@ Causes: triggers are matched as letters inside other words (`ir` in "first", "he
 `/place` received no messages for any place command, because `publish_place()` is never called. Text to `arm_state` publication took a median of {lt['median_ms']} ms (n={lt['n']}); this excludes everything before the rule.
 
 A published message is not evidence of arm movement, jaw movement or navigation."""
-    w("T6", f"# T6 speech to action\n\n### Spoken experiment\n{pending('T6',ST['T6 speech'])}\n\n### Rule-level text diagnostic (measured)\n{t6}\n")
+    w("T6", f"# T6 speech to action\n\n### Spoken experiment\n{pending('T6',ST['T6 speech'])}\n\n#### Real voices\n{t6h}\n\n### Rule-level text diagnostic (measured)\n{t6}\n")
     env = sorted((RESULTS/"environment").glob("*.json"))[-1]; e = json.loads(env.read_text())
     stt = table([{"k":k,**v} for k,v in ST.items() if "expected" in v],[("k","Experiment"),("expected","Expected"),("attempted","Attempted"),("successful","Successful"),("failed","Failed"),("status","Status")])
     dh = lambda t: t.replace("\n### ","\n#### ")
+    from . import paper; paper.write(); P = {k: v.replace("### ","#### ") for k,v in paper.sections().items()}
     F = f"""# EVA HRI evaluation: final report
 
-**The evaluation is incomplete.** With real voices, T1-A has {ST['T1-A']['attempted']} of the 20 trials in the agreed smaller study, and T3 and spoken T6 have {ST['T3']['attempted']} and {ST['T6 speech']['attempted']} trials. T2 has {ST['T2']['successful']} of 60 answers, not yet scored by people. Face recognition (T5) has not been tested on people. The rest waits for free-tier API limits, webcam scenes and volunteers. What has been measured is listed below with its limits. No missing value has been filled in.
+**The evaluation is incomplete.** With real voices, T1-A has {ST['T1-A']['attempted']} of the 20 trials in the agreed smaller study, and T3 and spoken T6 have {ST['T3']['attempted']} and {ST['T6 speech']['attempted']} trials. T2 has {ST['T2']['successful']} of 57 answers, scored by two people. Face recognition (T5) has not been tested on people. The agreed smaller study is complete except for face recognition. Trials beyond it have not been run. What has been measured is listed below with its limits. No missing value has been filled in.
 
 T1 with real voices began on 28 December 2026 on substitute Groq models; see `results/T1/t1_report.md`. A smaller run with substitute models and synthetic speech was done on 27 December 2026. Its results are in `reports/ALTERNATIVE_SETUP_RESULTS.md` and must not be presented as the deployed system or as human speech.
 
@@ -96,7 +121,7 @@ Measure EVA's existing human-robot interaction software on a laptop, without the
 
 ## Architecture and configuration
 See `ARCHITECTURE_AND_DISCREPANCIES.md`. The findings that affect the paper most:
-1. **There is no RAG in the deployed code.** Do not describe the system as using RAG.
+1. **There is no active RAG in the repository code.** Retrieval is commented out, so the main tests ran without it. The author reports that the deployed robot did use handbook retrieval; the repository cannot confirm this. Do not attribute the main results to RAG.
 2. The classifier decides whether an image is needed and cannot change the answer.
 3. Every query waits for a separate scene call to `gemini-3-flash-preview`. The one smoke-test call took 11 s, which is a single observation and not a latency result.
 4. A second Groq call shortens the answer before speech, so users hear a summary, not the Gemini answer.
@@ -119,11 +144,19 @@ Measured with real voices on substitute Groq models, so these are not the latenc
 ### T5
 No measurements. The code audit is complete.
 ### T2
-{ST['T2']['successful']} of 60 answers collected, on the alternative models. No correctness figures are given until two people have scored them.
+{ST['T2']['successful']} of 57 answers collected, on the alternative models.
+
+{P['T2']}
+### T2-B: handbook retrieval versus web search
+{t2b}
+### T3: real voices
+{t3h}
 ### T3: Scribe on synthetic speech
 {t3txt}
 ### T4: wake word, human and synthetic speech
 {dh(chr(10)+t4)}
+### T6: real voices
+{t6h}
 ### T6: action rules on typed text
 {t6}
 
@@ -138,14 +171,14 @@ Three partial runs were discarded because of faults in the evaluation harness, a
 - The virtual microphone does not reproduce EVA hearing her own voice.
 
 ## Deviations from the deployment
-**Alternative language models.** `gemini-2.5-flash-lite` answers instead of `gemini-2.5-flash`, because Search on the latter needs billing. Groq retired `llama-3.3-70b-versatile` on 16 August 2026, so `openai/gpt-oss-120b` replaces it as classifier and summarizer in every experiment that uses them (configuration `eva-alt-gptoss120b-flashlite-v1`). Those results describe EVA with these replacements, not the original deployment. The T3, T4 and T6 diagnostic rows call none of these models. In a single check, the replacement summarized a Hindi answer in English; the production prompt does not ask it to keep the language, so spoken language is recorded separately from Gemini's text.
+**Alternative language models.** Every real-voice, T2 and T2-B result uses `openai/gpt-oss-120b` on Groq as classifier, answer model and summarizer, with Groq browser search, and `qwen/qwen3.8-27b` for scenes. EVA's own code uses `gemini-2.5-flash` with Google Search for answers and `gemini-3-flash-preview` for scenes; Search there needs billing. Its classifier and summarizer, `llama-3.3-70b-versatile`, was retired by Groq on 16 August 2026. The results describe EVA's code with these replacements, not the original deployment. The T4 and T6 typed-text rows and the T3 synthetic-speech rows call none of these models. In a single check, the replacement summarized a Hindi answer in English; the production prompt does not ask it to keep the language, so spoken language is recorded separately from the answer text.
 
 **T2-B retrieval** is a reconstruction. It uses an 8-bit CPU version of the original embedding model, whose vectors differ slightly from the full-precision ones.
 
 Other: Murf `chunk_size=3840`; default microphone; import-time test query removed; landing-page listener not started in touch trials; T4 stops after activation instead of recording a command. The evaluation itself changed no production file. On 28 Dec 2026, before the repository was made public, two files were changed for security only: `tts.py` now reads its ElevenLabs key and `token2.py` its login signing key from the environment. Neither affects the evaluated speech, answer or action code. The Git history was also rewritten to remove private files, so trials recorded under commit `a36357d` correspond to public commit `09fac18` (same code, except that those two files already have the change).
 
 ## Human participation still needed
-Voice recordings are complete (255 clips, four speakers: three for English, Hindi, commands and wake words, one for Tamil). Still needed: five webcam scenes, two answer scorers, Hindi and Tamil reviewers, 6-8 consenting face participants. Commands are in `README.md`.
+Voice recordings are complete (255 clips, four speakers: three for English, Hindi, commands and wake words, one for Tamil). Still needed: the two scorers settling their disagreements, Hindi and Tamil reviewers, 6-8 consenting face participants. The two answer scorers have finished. Commands are in `README.md`.
 
 ## Excluded: need the robot
 Navigation success and time, arm movement, handshake, jaw movement and its synchronisation, obstacle avoidance, touch sensor reliability, Jetson performance.

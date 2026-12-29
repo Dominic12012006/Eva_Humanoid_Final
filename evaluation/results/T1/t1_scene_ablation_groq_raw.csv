@@ -280,3 +280,89 @@ Key environmental elements include:
 
 This context allows the robot to plan safe paths, anticipate human behavior, adjust speed accordingly, and respond appropriately to environmental cues such as lighting changes or barrier placements.",True,"[""{\""cursor\"": 0, \""id\"": 0}"", ""{\""cursor\"": 0, \""id\"": 5}""]","[""{\""query\"": \""SRM University attendance requirement each course minimum attendance\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,170880,168960,"{""scene"": [1831, 632, null], ""gemini"": [57938, 443, null], ""tts_chars"": 47}",GROQ_API_KEY2,GROQ_API_KEY,groq,Groq browser_search,,,1,0,hin,hin,reference photo (frontend/public/srm1.webp),success
 T1,20261227T195946-3c821d,T1B-P11-off,a36357d603b5b9cd24a92d665ca000e5753abd9b,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-27T20:00:20.204276+00:00,20261227T195946-3c821d,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.4,P11,T1A-H001,S11,hi,handbook,handsfree,False,human,P2,hi,हर कोर्स में न्यूनतम कितनी उपस्थिति ज़रूरी है?,75 percent,222393975.209872,222395340.708326,222395783.572379,,222396440.672727,222397157.486726,222410576.098818,2026-12-27T20:00:03.603065+00:00,2026-12-27T20:00:04.968562+00:00,2026-12-27T20:00:05.411427+00:00,,2026-12-27T20:00:06.068527+00:00,2026-12-27T20:00:06.785341+00:00,2026-12-27T20:00:20.203953+00:00,1365.01,442.69,,489.7,490.81,222.89,223.52,13418.61,558.32,3182.28,16600.89,2795.37,214.23,320.0,हर course में न्यूनतम कितनी उपस्थिति ज़रूरी है?,eng,"SRMIST KTR विश्वविद्यालय में सभी कोर्सों के लिए न्यूनतम उपस्थिती 75 % निर्धारित है। कुछ विशेष पाठ्यक्रमों में अलग नियम हो सकते हैं, पर सामान्यतः 75 % से कम होने पर परीक्षा में बैठने की अनुमति नहीं मिलती।","SRMIST KTR विश्वविद्यालय में अधिकांश कोर्सों के लिये न्यूनतम 75 % उपस्थिती अनिवार्य है। 75 % से कम होने पर आमतौर पर परीक्षा में बैठने की अनुमति नहीं मिलती, जबकि कुछ विशेष पाठ्यक्रमों में अलग नियम हो सकते हैं।",,False,[],[],openai/gpt-oss-120b,,False,False,665184,664320,"{""scene"": [null, null, null], ""gemini"": [679, 159, null], ""tts_chars"": 208}",GROQ_API_KEY4,GROQ_API_KEY,groq,Groq browser_search,,,1,0,hin,hin,reference photo (frontend/public/srm1.webp),success
+T1,20261228T085555-b4455a,T1B-P13-off,3df60757fd9bf6d4f5ebedb2b0493c9a4bdb55b5,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-28T08:56:29.431469+00:00,20261228T085555-b4455a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.4,P13,T1A-H009,S04,ta,general,handsfree,False,human,P4,ta,இந்திய தேசிய கீதத்தை எழுதியவர் யார்?,Rabindranath Tagore,268962074.736351,268964314.329035,268964843.611349,,268965599.275,268966532.174719,268979796.215418,2026-12-28T08:56:11.702594+00:00,2026-12-28T08:56:13.942184+00:00,2026-12-28T08:56:14.471466+00:00,,2026-12-28T08:56:15.227130+00:00,2026-12-28T08:56:16.160029+00:00,2026-12-28T08:56:29.424069+00:00,2239.1,529.1,,577.98,690.14,239.87,240.48,13264.04,608.02,4457.44,17721.48,4084.08,234.29,320.0,இந்திய தேசிய கீதைதை எழுதி எவையே யார்?,eng,இந்திய தேசிய கீதத்தை எழுதியவர் ராபின்திருத்த் தாகோரே.,இந்திய தேசிய கீதமான “ஜன‑கண‑மனா” 1911‑ல் ராபிண்ட்ராந்த் தாகூர் எழுதியது; 1950‑இல் அதை இந்தியாவின் அதிகாரப்பூர்வ தேசியக் கீதமாக ஏற்றுக்கொண்டனர்.,,False,[],[],openai/gpt-oss-120b,,False,False,662736,660480,"{""scene"": [null, null, null], ""gemini"": [677, 89, null], ""tts_chars"": 142}",GROQ_API_KEY1,GROQ_API_KEY,groq,Groq browser_search,,,1,0,tam,tam,reference photo (frontend/public/srm1.webp),success
+T1,20261228T085555-b4455a,T1B-P13-on,3df60757fd9bf6d4f5ebedb2b0493c9a4bdb55b5,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-28T08:57:02.673123+00:00,20261228T085555-b4455a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.4,P13,T1A-H009,S04,ta,general,handsfree,True,human,P4,ta,இந்திய தேசிய கீதத்தை எழுதியவர் யார்?,Rabindranath Tagore,268988939.480069,268990517.638775,268990954.681812,268992999.528186,268993491.208097,268994669.91054,269013044.868543,2026-12-28T08:56:38.567335+00:00,2026-12-28T08:56:40.145493+00:00,2026-12-28T08:56:40.582536+00:00,2026-12-28T08:56:42.627383+00:00,2026-12-28T08:56:43.119062+00:00,2026-12-28T08:56:44.297764+00:00,2026-12-28T08:57:02.672725+00:00,1577.71,436.83,1889.06,491.58,1013.21,162.85,163.27,18374.96,618.08,5730.43,24105.39,5378.39,161.04,320.0,இந்திய தேசிய கீதைதை எழுதி எவையார்?,eng,இந்திய தேசிய கீதத்தின் வரிகளை ராபிண்ட்ரநாத் தாகோர் எழுதியுள்ளார்.,"ஆம், இந்திய தேசியக் கீதத்தின் (ஜனகீத) வரிகளை பிரசித்திபெற்ற வரலாற்றாசிரியர் ராபிண்ட்ரநாத் தாகோர் எழுதியுள்ளார். இது 1911‑ல் “விண்ணிலா கவி” (Jana Gana Mana) என்ற பெயரில் உருவாகி, 1950‑ஆம் ஆண்டில் தேசிய கீதமாக ஏற்றுக்கொள்ளப்பட்டது.","The environment depicted in the image is an urban or semi-urban outdoor area during twilight or early evening, with artificial lighting active. The scene includes:
+
+- **Roadway and Traffic**: A paved road with visible lane markings (including a pedestrian crosswalk). A motorcycle is moving quickly (motion blur), suggesting moderate traffic flow. Speed limit signage indicates “20 K.M. PER HOUR” — likely for the secured zone ahead.
+
+- **Security Infrastructure**: Yellow-and-red plastic barriers labeled “D.T.U. SECURITY” with Hindi text (“डी.टी.यू. सुरक्षा”) and speed limit warnings indicate this is the perimeter or entrance to Delhi Technological University (DTU). A fenced metal gate or checkpoint structure is present, possibly for vehicle or pedestrian control.
+
+- **Pedestrian Activity**: Two individuals are walking near the barrier — one wearing a backpack, another in a white top. They appear to be students or visitors approaching or exiting the campus.
+
+- **Lighting Conditions**: Streetlights are illuminated (warm yellow glow), indicating low natural light. The sky is clear blue with fading daylight, suggesting dusk. Some foliage is lit from below by ambient or street lighting.
+
+- **Vegetation**: Lush green trees line the roadway — including tall palms and broadleaf trees — creating a shaded, park-like atmosphere along the street. Tree branches overhang parts of the frame.
+
+- **Signage and Wayfinding**: In addition to the DTU security barriers, there’s a triangular warning sign (red border, white background) showing a gear icon — possibly indicating mechanical hazards or restricted access. A blue directional sign is partially visible in the distance.
+
+- **Architectural/Structural Elements**: Concrete curbs, painted black-and-white edge lines, and a small landscaped median with shrubs and potted plants suggest maintained public infrastructure.
+
+- **Atmosphere**: Calm but active — transitional time of day with people commuting, vehicles moving, and institutional entry points being monitored. No signs of congestion or emergency; routine operational state.
+
+---
+
+**Environmental Input Summary for Humanoid Robot**:
+
+> *You are positioned at the perimeter of Delhi Technological University (DTU) during twilight. The area features a regulated roadway with 20 km/h speed limit enforced by DTU Security. Traffic includes two-wheelers (motorcycles) moving at moderate pace. Pedestrians are present near the entrance gate — maintain safe distance and monitor their movement. Artificial streetlights are on; natural light is dimming. Vegetation is dense overhead and roadside, potentially obscuring some sightlines. Barriers and fencing define controlled zones — do not cross without authorization. Signage is bilingual (English/Hindi) and clearly marked. Environment is orderly, non-emergency, and conducive to navigation with standard obstacle avoidance and social awareness protocols.*
+
+This context enables the robot to adapt its behavior: slow down near pedestrians, respect no-crossing zones, interpret signage, and adjust visual sensing for low-light conditions while maintaining situational awareness of dynamic traffic and static infrastructure.",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,906192,902400,"{""scene"": [1831, 627, null], ""gemini"": [1284, 115, null], ""tts_chars"": 229}",GROQ_API_KEY2,GROQ_API_KEY1,groq,Groq browser_search,,,1,0,tam,tam,reference photo (frontend/public/srm1.webp),success
+T1,20261228T085555-b4455a,T1B-P15-on,3df60757fd9bf6d4f5ebedb2b0493c9a4bdb55b5,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-28T08:57:46.503656+00:00,20261228T085555-b4455a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.4,P15,T1A-H020,S06,ta,campus,handsfree,True,human,P4,ta,வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?,Near the Clock Tower,269033334.145435,269034553.224736,269035109.174455,269037194.116659,269038312.054393,269039141.916362,269056875.434826,2026-12-28T08:57:22.962001+00:00,2026-12-28T08:57:24.181079+00:00,2026-12-28T08:57:24.737029+00:00,2026-12-28T08:57:26.821971+00:00,2026-12-28T08:57:27.939908+00:00,2026-12-28T08:57:28.769770+00:00,2026-12-28T08:57:46.503289+00:00,1218.57,555.76,1946.68,1117.85,519.03,308.39,308.79,17733.52,448.4,5807.77,23541.29,1856.46,306.52,320.0,வளாகத்தில் சி.,eng,"SRMIST-இல் “C” கட்டிடம் கணினி அறிவியல் மற்றும் தொழில்நுட்பக் கல்லூரியின் முக்கியக் குழுவாக அமைந்துள்ளது. இது முதன்மை வளாகத்தின் மத்திய பகுதியைச் சூழ்ந்து, நூலகம், ஆய்வுக் கூடங்கள் மற்றும் மாணவர் கூட்டம் அறைகளை உள்ளடக்கியது. வகுப்பு நேரங்கள், தலையங்கம் மற்றும் பிற தகவல்களுக்கு, கல்லூரி நிர்வாக அலுவலகத்தை நேரடியாக தொடர்பு கொள்ளலாம்.","SRMIST‑இன் “C” கட்டிடம் கணினி அறிவியல் மற்றும் தொழில்நுட்பக் கல்லூரியின் மையக் கூடமாக, நூலகம், ஆய்வுக் கூடங்கள், மாணவர் கூட்டம் அறைகள் ஆகியவற்றை உடையது. வகுப்பு நேரம், தலையங்கம் மற்றும் பிற விவரங்களுக்கு கல்லூரி நிர்வாக அலுவலகத்தை நேரடியாகத் தொடர்பு கொள்ளுங்கள்.","{
+  ""environment"": {
+    ""ambient_lighting"": ""Dusk/twilight, street lamps on"",
+    ""weather"": ""Clear sky, calm"",
+    ""terrain"": ""Paved road, marked crosswalk, curbs"",
+    ""obstacles"": [
+      ""Yellow plastic barriers with 'D.T.U. SECURITY' and 'SPEED LIMIT 20 K.M.PH'"",
+      ""Temporary metal fencing"",
+      ""Pedestrians near barriers"",
+      ""Moving motorcycle (motion blur)""
+    ],
+    ""traffic_features"": [
+      ""Speed limit sign (20 km/h)"",
+      ""No U-turn or no left turn triangular warning sign"",
+      ""Crosswalk markings"",
+      ""Roadside signage in English and Hindi""
+    ],
+    ""vegetation"": [
+      ""Tall mature trees lining the road"",
+      ""Palm trees"",
+      ""Manicured shrubs and planters""
+    ],
+    ""infrastructure"": [
+      ""Curved dual-arm streetlights glowing warmly"",
+      ""Utility poles and overhead wires"",
+      ""Institutional-style fencing and signage""
+    ],
+    ""human_presence"": [
+      ""Pedestrians walking near barriers, one wearing a backpack"",
+      ""Motorcyclist in motion""
+    ],
+    ""context_inference"": ""Perimeter of Delhi Technological University (DTU), controlled access zone with temporary security setup, low-speed pedestrian and vehicle activity during evening hours.""
+  }
+}",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,878160,875520,"{""scene"": [1831, 328, null], ""gemini"": [946, 289, null], ""tts_chars"": 262}",GROQ_API_KEY3,GROQ_API_KEY2,groq,Groq browser_search,,,2,1,tam,tam,reference photo (frontend/public/srm1.webp),success
+T1,20261228T085555-b4455a,T1B-P15-off,3df60757fd9bf6d4f5ebedb2b0493c9a4bdb55b5,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-28T08:57:57.305898+00:00,20261228T085555-b4455a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.3,P15,T1A-H020,S06,ta,campus,handsfree,False,human,P4,ta,வளாகத்தில் சிட்டி யூனியன் வங்கி எங்கே உள்ளது?,Near the Clock Tower,269062952.940897,269064379.924061,269064826.724242,,269065722.012266,269066579.803137,269067677.701509,2026-12-28T08:57:52.580797+00:00,2026-12-28T08:57:54.007780+00:00,2026-12-28T08:57:54.454578+00:00,,2026-12-28T08:57:55.349867+00:00,2026-12-28T08:57:56.207658+00:00,2026-12-28T08:57:57.305556+00:00,1426.29,446.5,,740.75,695.3,158.97,159.86,1097.9,590.89,3626.86,4724.76,-301.65,155.88,320.0,وَلاَ غَتِّ سِ,eng,தயவுசெய்து உங்கள் கேள்வியை தெளிவாக விளக்கவும்.,Please clarify your question.,,False,[],[],openai/gpt-oss-120b,,False,False,73968,72960,"{""scene"": [null, null, null], ""gemini"": [670, 191, null], ""tts_chars"": 29}",GROQ_API_KEY4,GROQ_API_KEY3,groq,Groq browser_search,,,1,0,tam,eng,reference photo (frontend/public/srm1.webp),success
+T1,20261228T085555-b4455a,T1B-P17-on,3df60757fd9bf6d4f5ebedb2b0493c9a4bdb55b5,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-28T08:58:23.581285+00:00,20261228T085555-b4455a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.3,P17,T1A-H004,S11,ta,handbook,handsfree,True,human,P4,ta,ஒவ்வொரு பாடத்திலும் குறைந்தபட்ச வருகை எவ்வளவு தேவை?,75 percent,269076852.763167,269078756.688238,269079216.65154,269080408.336364,269081354.522034,269082135.198864,269093953.060392,2026-12-28T08:58:06.480618+00:00,2026-12-28T08:58:08.384542+00:00,2026-12-28T08:58:08.844506+00:00,2026-12-28T08:58:10.036190+00:00,2026-12-28T08:58:10.982376+00:00,2026-12-28T08:58:11.763053+00:00,2026-12-28T08:58:23.580915+00:00,1903.45,459.77,1052.29,946.08,560.37,217.24,218.24,11817.86,495.75,5282.44,17100.3,4703.31,215.41,320.0,ஒவ்வொரு பாடித்தலும் குறைந்து பச்ச பருகை எவ்ளோ தேவை?,eng,"ஒவ்வொரு 45 நிமிடப் பாடத்திற்கும், ஒரு மாணவர் சுமார் 2 லிட்டர் நீர் சேமிக்கலாம்; 100 மாணவர்களைக் கொண்ட வகுப்பில் இதனால் 200 லிட்டர் வரை நீர் குறைவு ஏற்படும்.","ஒரு 45 நிமிடப் பாடத்திற்கு, ஒரு மாணவர் சுமார் 2 லிட்டர் நீரை சேமிக்க முடியும்; 100 மாணவர்களைக் கொண்ட வகுப்பில் இது 200 லிட்டர் வரை நீர் குறைவை உருவாக்கும்.","{
+  ""environment"": {
+    ""time_of_day"": ""dusk"",
+    ""weather"": ""clear"",
+    ""terrain"": ""paved_road_with_crosswalk"",
+    ""lighting"": {
+      ""artificial_lights_on"": true,
+      ""ambient_light_levels"": ""low""
+    },
+    ""traffic_control"": {
+      ""barriers_present"": true,
+      ""speed_limit"": 20,
+      ""sign_language"": ""english_hindi""
+    },
+    ""vegetation"": {
+      ""trees_dense"": true,
+      ""palms_present"": true
+    },
+    ""pedestrians"": 2,
+    ""vehicles"": {
+      ""motorcycle_in_motion"": true
+    }
+  }
+}",False,[],[],openai/gpt-oss-120b,qwen/qwen3.8-27b,False,False,589584,587520,"{""scene"": [1831, 171, null], ""gemini"": [834, 284, null], ""tts_chars"": 155}",GROQ_API_KEY,GROQ_API_KEY4,groq,Groq browser_search,,,1,0,tam,tam,reference photo (frontend/public/srm1.webp),success
+T1,20261228T085555-b4455a,T1B-P17-off,3df60757fd9bf6d4f5ebedb2b0493c9a4bdb55b5,eva-alt-gptoss120b-only-qwenscene-v1,2026-12-28T08:58:56.381889+00:00,20261228T085555-b4455a,openai/gpt-oss-120b,openai/gpt-oss-120b,scribe_v1,murf-FALCON/Anisha,0.5,P17,T1A-H004,S11,ta,handbook,handsfree,False,human,P4,ta,ஒவ்வொரு பாடத்திலும் குறைந்தபட்ச வருகை எவ்வளவு தேவை?,75 percent,269103089.228167,269105108.760863,269105606.942979,,269112400.740432,269113024.709032,269126753.716715,2026-12-28T08:58:32.717083+00:00,2026-12-28T08:58:34.736615+00:00,2026-12-28T08:58:35.234797+00:00,,2026-12-28T08:58:42.028595+00:00,2026-12-28T08:58:42.652563+00:00,2026-12-28T08:58:56.381571+00:00,2019.07,497.96,,6647.66,390.97,230.22,230.9,13729.01,443.09,9935.48,23664.49,9355.64,228.32,320.0,ஒவ்வொரு பாடித்திலும் குறைந்தபட்ச பருகை எவ்வளவு தேவை?,eng,SRMIST‑இல் ஒவ்வொரு பாடத்திற்கும் குறைந்தபட்சம் **75 %** வருகை அவசியம்; 75 %‑க்கு கீழ் இருந்தால் தேர்வில் பங்கெடுக்க அனுமதி கிடையாது【5†L1262-L1265】. (தேவையானால் 10 % வரை குணப்படுத்தல் செய்யப்படலாம்.),SRMIST‑இல் ஒவ்வொரு பாடத்திற்கும் குறைந்தபட்சம் 75 % வருகை தேவை; 75 %‑க்கு கீழே இருந்தால் தேர்வில் பங்கெடுக்க அனுமதி கிடையாது. தேவையானால் 10 % வரை வருகை பிழை சரிசெய்யலாம்.,,True,"[""{\""cursor\"": 0, \""id\"": 4}"", ""{\""cursor\"": 0, \""id\"": 0}""]","[""{\""query\"": \""SRMIST minimum attendance required per semester\"", \""topn\"": 10, \""source\"": \""news\""}""]",openai/gpt-oss-120b,,False,False,685440,683520,"{""scene"": [null, null, null], ""gemini"": [108388, 378, null], ""tts_chars"": 170}",GROQ_API_KEY1,GROQ_API_KEY,groq,Groq browser_search,,,1,0,tam,tam,reference photo (frontend/public/srm1.webp),success

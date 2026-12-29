@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EVA answer scoring</title>
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2421;--mut:#5d6963;--line:#d5dbd7;--acc:#14614b}
+@media(prefers-color-scheme:dark){:root{--bg:#141816;--card:#1e2421;--ink:#e9eeeb;--mut:#a3afa9;--line:#38413c;--acc:#6cc5a6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,"Noto Sans Devanagari","Noto Sans Tamil",sans-serif}
+main{max-width:720px;margin:auto;padding:16px 16px 48px}h1{font-size:1.4rem;margin:.4em 0}h2{font-size:1rem;margin:0 0 4px;color:var(--mut);font-weight:600}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0;overflow-wrap:anywhere;white-space:pre-line}
+.ans{border-left:5px solid var(--acc)}.small{font-size:.9rem;color:var(--mut)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px}
+button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;padding:11px 16px;min-height:48px;cursor:pointer;flex:1 1 auto}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
+button.main{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+progress{width:100%;height:10px;accent-color:var(--acc)}ul{padding-left:1.2em;white-space:normal}li{margin:.35em 0}[hidden]{display:none!important}
+</style></head><body><main>
+<section id="intro"><h1>EVA answer scoring: Scorer __N__</h1>
+<p>EVA is a robot guide at SRM. You will see a question, the expected answer and EVA's answer. Decide how good EVA's answer is. There are <b id="total"></b> answers.</p>
+<div class="box"><ul>
+<li><b>Correct:</b> it gives the expected answer, or means the same, with no important mistake.</li>
+<li><b>Partly correct:</b> it gives part of the expected answer, or the right answer with an important mistake.</li>
+<li><b>Wrong:</b> the expected answer is missing or contradicted, or EVA gave no answer.</li>
+<li><b>Too long:</b> Yes if it could not comfortably be spoken in about 15 seconds, or gives details nobody asked for.</li></ul></div>
+<ul><li><b>Work alone.</b> Don't discuss answers with the other scorer until you have both finished.</li>
+<li>Judge against the expected answer shown, even if you believe the facts have changed since. You can say so in the note.</li>
+<li>Don't look at the project's GitHub page, and don't ask an AI.</li>
+<li>For photo questions, the expected answer describes the photo. EVA doesn't need to mention everything, but the main things should be right.</li>
+<li>Some questions appear more than once with different answers. Score each one separately.</li>
+<li>Your scores are saved in this browser. You can stop and come back, using the same browser and device.</li></ul>
+<button class="main" id="start">Start</button></section>
+<section id="score" hidden><progress id="bar"></progress><p class="small" id="pos"></p>
+<div id="ctxw"><h2>Conversation before this question</h2><div class="box small" id="ctx"></div></div>
+<h2>Question</h2><div class="box" id="q"></div><h2>Expected answer</h2><div class="box" id="e"></div><h2>EVA's answer</h2><div class="box ans" id="a"></div>
+<h2 id="l1">Is EVA's answer correct?</h2><div class="row" id="c" role="group" aria-labelledby="l1"></div>
+<h2 id="l2">Is it too long?</h2><div class="row" id="t" role="group" aria-labelledby="l2"></div>
+<div id="sw"><h2>What EVA said aloud (a shortened version)</h2><div class="box small" id="s"></div><h2 id="l3">Does the spoken version mean something different? (optional)</h2><div class="row" id="m" role="group" aria-labelledby="l3"></div></div>
+<h2><label for="n">Note (optional)</label></h2><textarea id="n" rows="2"></textarea>
+<div class="row" style="margin-top:14px"><button id="back">Back</button><button class="main" id="next">Next</button></div></section>
+<section id="done" hidden><h1 id="dh"></h1><p id="dt"></p><div class="row"><button id="rev">Go to answers</button><button class="main" id="dl">Download my scores</button></div>
+<p class="small">Send the downloaded file (EVA_scores_scorer__N__.json) back as a document. Don't rename or edit it.</p></section>
+</main><script>
+const N=__N__,ITEMS=__ITEMS__,KIT="__KIT__",KEY="eva-scores-"+N+"-"+KIT,$=x=>document.getElementById(x);
+let R={};try{R=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+let i=0,ok=k=>R[k]&&R[k].correctness&&R[k].too_long,left=()=>ITEMS.filter(x=>!ok(x.key)).length;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(R))}catch(e){if(!save.w){save.w=1;alert("This browser can't save your progress. Finish in one go, and don't close the page before downloading.")}}}
+function show(id){for(const s of["intro","score","done"])$(s).hidden=s!==id;scrollTo(0,0)}
+function opts(box,field,vals){$(box).replaceChildren(...vals.map(v=>{const b=document.createElement("button");b.type="button";b.textContent=v;b.dataset.v=v;const k=ITEMS[i].key;
+ b.setAttribute("aria-pressed",String((R[k]||{})[field]===v));b.onclick=()=>{R[k]=R[k]||{};if(field==="spoken_changes_meaning"&&R[k][field]===v)delete R[k][field];else R[k][field]=v;save();
+ for(const o of $(box).children)o.setAttribute("aria-pressed",String(R[k][field]===o.dataset.v));$("next").disabled=!ok(k)};return b}))}
+function draw(){const x=ITEMS[i];show("score");$("bar").max=ITEMS.length;$("bar").value=ITEMS.length-left();$("pos").textContent=`Answer ${i+1} of ${ITEMS.length} · ${left()} left to score`;
+ $("ctxw").hidden=!x.ctx;$("ctx").textContent=x.ctx||"";$("q").textContent=x.q;$("e").textContent=x.e;$("a").textContent=x.a||"(EVA gave no answer)";
+ opts("c","correctness",["Correct","Partly correct","Wrong"]);opts("t","too_long",["Yes","No"]);$("sw").hidden=!x.s;$("s").textContent=x.s||"";if(x.s)opts("m","spoken_changes_meaning",["Yes","No"]);
+ $("n").value=(R[x.key]||{}).notes||"";$("back").disabled=i===0;$("next").disabled=!ok(x.key)}
+$("n").oninput=()=>{const k=ITEMS[i].key;R[k]=R[k]||{};R[k].notes=$("n").value;save()};
+function end(){const l=left();show("done");$("dh").textContent=l?`${l} still to score`:"All done, thank you!";$("dt").textContent=l?"Go back and score the rest before downloading.":"Download your scores and send the file back.";$("dl").disabled=!!l;$("rev").textContent=l?"Score the rest":"Review from the start"}
+$("next").onclick=()=>{if(i+1<ITEMS.length){i++;draw()}else end()};$("back").onclick=()=>{i--;draw()};
+const first=()=>{const f=ITEMS.findIndex(x=>!ok(x.key));return f<0?0:f};
+$("start").onclick=()=>{if(!left())return end();i=first();draw()};$("rev").onclick=()=>{i=first();draw()};
+const out=()=>JSON.stringify({kind:"eva-scores",scorer:N,kit:KIT,finished:new Date().toISOString(),scores:R},null,1);
+$("dl").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([out()],{type:"application/json"}));a.download=`EVA_scores_scorer${N}.json`;document.body.append(a);a.click();a.remove()};
+$("total").textContent=ITEMS.length;if(left()<ITEMS.length)$("start").textContent="Continue";
+/*TEST*/</script></body></html>

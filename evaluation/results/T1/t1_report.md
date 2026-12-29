@@ -10,9 +10,7 @@ The user agreed a smaller study (`datasets/reduced_plan.json`): 20 T1-A trials, 
 Expected 100, attempted 20, successful 18, failed 2, pending 80.
 
 Waiting for:
-- Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash
-- Webcam scenes not captured
-- Groq free tier: 100 requests per day
+- The agreed smaller study is complete (20 trials). The full design on EVA's own Gemini models needs Gemini billing, and more days within Groq's free limits
 
 | Stage | n | Median ms | P90 ms | Max ms |
 |---|---|---|---|---|
@@ -30,19 +28,17 @@ Waiting for:
 ### T1-B scene ablation
 ## Status: PARTIALLY_COMPLETE
 
-Expected 40, attempted 14, successful 14, failed 0, pending 26.
+Expected 40, attempted 20, successful 20, failed 0, pending 20.
 
 Waiting for:
-- Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash
-- Webcam scenes not captured
-- Groq free tier: 100 requests per day
+- The agreed smaller study is complete (10 pairs). The full design on EVA's own Gemini models needs Gemini billing, and more days within Groq's free limits
 
 {
- "pairs": 7,
+ "pairs": 10,
  "paired_diff_on_minus_off": {
-  "n": 7,
-  "median_ms": 1658.1,
-  "p90_ms": 4077.2,
+  "n": 10,
+  "median_ms": 1626.0,
+  "p90_ms": 3074.6,
   "max_ms": 6082.2
  }
 }

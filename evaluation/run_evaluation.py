@@ -13,6 +13,7 @@ def main():
     x=s.add_parser("record"); x.add_argument("--speaker",required=True); x.add_argument("--group")
     x=s.add_parser("import-recordings"); x.add_argument("files",nargs="+"); x.add_argument("--speaker"); x.add_argument("--device")
     x=s.add_parser("face-enroll"); x.add_argument("--id",required=True)
+    s.add_parser("face-status")
     x=s.add_parser("face-capture"); x.add_argument("--id",required=True); x.add_argument("--not-enrolled",action="store_true")
     a=p.parse_args(); c=a.c
     from evalkit import loader
@@ -23,7 +24,7 @@ def main():
         from evalkit import recimport; recimport.run(a.files,a.speaker,a.device); return
     if c in("record",): from evalkit import stimuli; stimuli.record(a.speaker,a.group)
     elif c.startswith("face") or c=="t5":
-        from evalkit import t5; t5.enroll(a.id) if c=="face-enroll" else t5.capture(a.id,not a.not_enrolled) if c=="face-capture" else t5.evaluate()
+        from evalkit import t5; t5.check() if c=="face-status" else t5.enroll(a.id) if c=="face-enroll" else t5.capture(a.id,not a.not_enrolled) if c=="face-capture" else t5.evaluate()
     elif c=="t3-asr-synthetic": from evalkit import t3synth; t3synth.run()
     elif c.startswith("t4"):
         from evalkit import t4; {"t4":lambda:t4.run(a.word,a.source),"t4-negative":lambda:t4.negative(a.word,a.part),"t4-stimuli":t4.synth_stimuli,"t4-corpus":t4.build_negative}[c]()

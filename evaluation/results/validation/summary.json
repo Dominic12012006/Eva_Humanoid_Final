@@ -102,14 +102,115 @@
   }
  ],
  "T1B": {
-  "pairs": 7,
+  "pairs": 10,
   "paired_diff_on_minus_off": {
-   "n": 7,
-   "median_ms": 1658.1,
-   "p90_ms": 4077.2,
+   "n": 10,
+   "median_ms": 1626.0,
+   "p90_ms": 3074.6,
    "max_ms": 6082.2
   }
  },
+ "T3": [
+  {
+   "input": "en",
+   "output": "en",
+   "trials": 5,
+   "failed": 2,
+   "text_reply_k": 3,
+   "text_reply_n": 3,
+   "text_reply_rate_pct": 100.0,
+   "text_reply_ci95_low": 43.9,
+   "text_reply_ci95_high": 100.0
+  },
+  {
+   "input": "en",
+   "output": "hi",
+   "trials": 5,
+   "failed": 1,
+   "text_reply_k": 4,
+   "text_reply_n": 4,
+   "text_reply_rate_pct": 100.0,
+   "text_reply_ci95_low": 51.0,
+   "text_reply_ci95_high": 100.0
+  },
+  {
+   "input": "en",
+   "output": "ta",
+   "trials": 5,
+   "failed": 1,
+   "text_reply_k": 3,
+   "text_reply_n": 4,
+   "text_reply_rate_pct": 75.0,
+   "text_reply_ci95_low": 30.1,
+   "text_reply_ci95_high": 95.4
+  },
+  {
+   "input": "hi",
+   "output": "en",
+   "trials": 5,
+   "failed": 0,
+   "text_reply_k": 3,
+   "text_reply_n": 5,
+   "text_reply_rate_pct": 60.0,
+   "text_reply_ci95_low": 23.1,
+   "text_reply_ci95_high": 88.2
+  },
+  {
+   "input": "hi",
+   "output": "hi",
+   "trials": 5,
+   "failed": 3,
+   "text_reply_k": 2,
+   "text_reply_n": 2,
+   "text_reply_rate_pct": 100.0,
+   "text_reply_ci95_low": 34.2,
+   "text_reply_ci95_high": 100.0
+  },
+  {
+   "input": "hi",
+   "output": "ta",
+   "trials": 5,
+   "failed": 2,
+   "text_reply_k": 3,
+   "text_reply_n": 3,
+   "text_reply_rate_pct": 100.0,
+   "text_reply_ci95_low": 43.9,
+   "text_reply_ci95_high": 100.0
+  },
+  {
+   "input": "ta",
+   "output": "en",
+   "trials": 5,
+   "failed": 1,
+   "text_reply_k": 3,
+   "text_reply_n": 4,
+   "text_reply_rate_pct": 75.0,
+   "text_reply_ci95_low": 30.1,
+   "text_reply_ci95_high": 95.4
+  },
+  {
+   "input": "ta",
+   "output": "hi",
+   "trials": 5,
+   "failed": 1,
+   "text_reply_k": 3,
+   "text_reply_n": 4,
+   "text_reply_rate_pct": 75.0,
+   "text_reply_ci95_low": 30.1,
+   "text_reply_ci95_high": 95.4
+  },
+  {
+   "input": "ta",
+   "output": "ta",
+   "trials": 5,
+   "failed": 0,
+   "text_reply_k": 4,
+   "text_reply_n": 5,
+   "text_reply_rate_pct": 80.0,
+   "text_reply_ci95_low": 37.6,
+   "text_reply_ci95_high": 96.4
+  }
+ ],
  "T3_synth": [
   {
    "input": "en",
@@ -421,6 +522,80 @@
    "arm_expected": 0,
    "arm_message_correct": 0,
    "place_expected": 6,
+   "place_topic_published": 0
+  }
+ ],
+ "T6": [
+  {
+   "group": "all",
+   "positives": 12,
+   "expected_action_detected": 12,
+   "exact_action_only": 12,
+   "negatives": 8,
+   "false_triggers": 5,
+   "arm_expected": 6,
+   "arm_message_correct": 6,
+   "place_expected": 6,
+   "place_topic_published": 0
+  },
+  {
+   "group": "bye",
+   "positives": 2,
+   "expected_action_detected": 2,
+   "exact_action_only": 2,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 2,
+   "arm_message_correct": 2,
+   "place_expected": 0,
+   "place_topic_published": 0
+  },
+  {
+   "group": "handshake",
+   "positives": 2,
+   "expected_action_detected": 2,
+   "exact_action_only": 2,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 2,
+   "arm_message_correct": 2,
+   "place_expected": 0,
+   "place_topic_published": 0
+  },
+  {
+   "group": "hello",
+   "positives": 2,
+   "expected_action_detected": 2,
+   "exact_action_only": 2,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 2,
+   "arm_message_correct": 2,
+   "place_expected": 0,
+   "place_topic_published": 0
+  },
+  {
+   "group": "place:IR",
+   "positives": 3,
+   "expected_action_detected": 3,
+   "exact_action_only": 3,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 0,
+   "arm_message_correct": 0,
+   "place_expected": 3,
+   "place_topic_published": 0
+  },
+  {
+   "group": "place:admission",
+   "positives": 3,
+   "expected_action_detected": 3,
+   "exact_action_only": 3,
+   "negatives": 0,
+   "false_triggers": 0,
+   "arm_expected": 0,
+   "arm_message_correct": 0,
+   "place_expected": 3,
    "place_topic_published": 0
   }
  ]

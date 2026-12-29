@@ -1,14 +1,27 @@
 # T6 speech to action
 
 ### Spoken experiment
-## Status: BLOCKED
+## Status: PARTIALLY_COMPLETE
 
-Expected 50, attempted 0, successful 0, failed 0, pending 50.
+Expected 50, attempted 20, successful 20, failed 0, pending 30.
 
 Waiting for:
-- Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash
-- Webcam scenes not captured
-- Groq free tier: 100 requests per day
+- The agreed smaller study is complete (20 trials). The full design on EVA's own Gemini models needs Gemini billing, and more days within Groq's free limits
+
+#### Real voices
+**Real voices, substitute models.** Answers and classifier use `openai/gpt-oss-120b` with Groq browser search, scenes use `qwen/qwen3.8-27b`. These are not results of the deployed Gemini system.
+
+| Measure | Result |
+|---|---|
+| Commands with the right action | 12 of 12 |
+| Correct `arm_state` message | 6 of 6 |
+| Messages on `/place` | 0 for 6 place commands |
+| Confusing sentences that wrongly triggered | 5 of 8 |
+| End of speech to `arm_state` | median 5014 ms, max 5679 ms (n=6) |
+
+Wrong triggers: `Tell me about the first President of India.` → place:IR; `Which bird is the national bird?` → place:IR; `When is your birthday?` → place:IR; `Who won the third match?` → place:IR; `What is an Othello board?` → hello+place:IR.
+
+The negative sentences were chosen to be confusing, so this is not a rate to expect in normal conversation.
 
 ### Rule-level text diagnostic (measured)
 | Group | Positive | Detected | Negative | False triggers | Arm message expected | Arm message correct | Place expected | /place messages |

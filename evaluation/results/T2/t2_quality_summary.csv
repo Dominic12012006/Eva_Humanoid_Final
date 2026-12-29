@@ -1,0 +1,17 @@
+﻿dataset,scorer,group,n,pct_correct,pct_partly,pct_wrong,pct_too_long
+t2,1,campus,20,50.0,5.0,45.0,5.0
+t2,1,general,20,100.0,0.0,0.0,0.0
+t2,1,memory,10,90.0,0.0,10.0,10.0
+t2,1,visual,7,57.1,42.9,0.0,71.4
+t2,1,overall,57,75.4,7.0,17.5,12.3
+t2,2,campus,20,65.0,10.0,25.0,0.0
+t2,2,general,20,100.0,0.0,0.0,0.0
+t2,2,memory,10,90.0,0.0,10.0,0.0
+t2,2,visual,7,100.0,0.0,0.0,0.0
+t2,2,overall,57,86.0,3.5,10.5,0.0
+t2_rag_vs_search,1,rag,20,60.0,5.0,35.0,0.0
+t2_rag_vs_search,1,search,20,50.0,10.0,40.0,0.0
+t2_rag_vs_search,1,overall,40,55.0,7.5,37.5,0.0
+t2_rag_vs_search,2,rag,20,60.0,25.0,15.0,0.0
+t2_rag_vs_search,2,search,20,65.0,10.0,25.0,0.0
+t2_rag_vs_search,2,overall,40,62.5,17.5,20.0,0.0

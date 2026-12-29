@@ -11,4 +11,5 @@ go(){ # backend, command...   repeats while the exit code asks for another try, 
   done; return 3; }
 # Human recordings (complete since 2026-12-28) replace the remaining synthetic trials.
 go groq t2; for t in t1-handsfree t1-touch t1-ablation t3 t6; do go groq $t --source human; done
+go groq t2b      # last: its handbook search uses the CPU, so it must not overlap the timed trials
 echo "== finished $(date +%H:%M)" | tee -a $L/limits_summary.log

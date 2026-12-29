@@ -41,18 +41,22 @@ def enroll(pid):
         if len(locs)==1 and k%5==0: cv2.imwrite(str(d/f"{n:03}.jpg"),f); n+=1
         cv2.putText(view,f"{pid} {n}/30  q=quit",(20,40),0,1,(0,255,0),2); cv2.imshow("Enrollment",view)
         if cv2.waitKey(1)&0xFF==ord("q"): break
-    cap.release(); cv2.destroyAllWindows()
+    cap.release(); cv2.destroyAllWindows(); print(f"{pid}: {n} of 30 enrolment photos saved")
 def capture(pid, enrolled):
     """Guided: 18 conditions x 10 frames, 0.7 s apart so frames are not near-duplicates."""
     import cv2
+    has = (ENROLL/pid).is_dir() and len(os.listdir(ENROLL/pid))>0      # the expected answer depends on this, so a forgotten option must not pass
+    if enrolled and not has: raise SystemExit(f"{pid} is not enrolled. Run face-enroll --id {pid} first, or add --not-enrolled if this person should stay unknown.")
+    if not enrolled and has: raise SystemExit(f"{pid} is already enrolled, so --not-enrolled is wrong here.")
     if input(f"Consent confirmed for {pid}? (yes/no) ").strip().lower()!="yes": return
     sess = time.strftime("%Y%m%dT%H%M%S"); cap=_cam()
     for li in LIGHT:
         for di in DIST:
             for an in ANGLE:
                 d = EVAL/pid/f"{li}_{an}_{di}"; d.mkdir(parents=True, exist_ok=True)
-                if len(list(d.glob("*.jpg")))>=10: continue
-                go=False; n=0; last=0
+                n = len(list(d.glob("*.jpg")))                  # resume a half-finished condition instead of adding ten more
+                if n>=10: continue
+                go=False; last=0
                 while n<10:
                     ok,f = cap.read()
                     if not ok: continue
@@ -61,7 +65,11 @@ def capture(pid, enrolled):
                     if k==32: go=True
                     if go and time.monotonic()-last>.7: cv2.imwrite(str(d/f"{sess}_{n:02}.jpg"),f); n+=1; last=time.monotonic()
                 (d/"meta.json").write_text(json.dumps({"pid":pid,"enrolled":enrolled,"session":sess}))
-    cap.release(); cv2.destroyAllWindows()
+    cap.release(); cv2.destroyAllWindows(); print(f"{pid}: all 18 conditions captured")
+def check():
+    """Who has been captured so far."""
+    for t,b in (("enrolled photos",ENROLL),("test photos",EVAL)):
+        for p in sorted(b.iterdir()) if b.exists() else []: print(f"{p.name}: {len(list(p.rglob('*.jpg')))} {t}")
 def evaluate():
     import cv2
     store=Store("T5","t5_face_recognition_raw"); done=store.done()

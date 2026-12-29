@@ -61,77 +61,66 @@
   "validation": "PASSED",
   "human_participation_required": true,
   "blockers": [
-   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
-   "Webcam scenes not captured",
-   "Groq free tier: 100 requests per day"
+   "The agreed smaller study is complete (20 trials). The full design on EVA's own Gemini models needs Gemini billing, and more days within Groq's free limits"
   ],
   "results": "evaluation/results/T1/t1_latency_raw.csv"
  },
  "T1-B": {
   "expected": 40,
-  "attempted": 14,
-  "successful": 14,
+  "attempted": 20,
+  "successful": 20,
   "failed": 0,
-  "pending": 26,
+  "pending": 20,
   "status": "PARTIALLY_COMPLETE",
   "validation": "PASSED",
   "human_participation_required": true,
   "blockers": [
-   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
-   "Webcam scenes not captured",
-   "Groq free tier: 100 requests per day"
+   "The agreed smaller study is complete (10 pairs). The full design on EVA's own Gemini models needs Gemini billing, and more days within Groq's free limits"
   ],
   "results": "evaluation/results/T1/t1_scene_ablation_groq_raw.csv"
  },
  "T2": {
-  "expected": 60,
-  "attempted": 50,
-  "successful": 45,
+  "expected": 57,
+  "attempted": 57,
+  "successful": 52,
   "failed": 5,
-  "pending": 10,
-  "status": "PARTIALLY_COMPLETE",
+  "pending": 0,
+  "status": "COMPLETE",
   "validation": "PASSED",
   "human_participation_required": true,
   "blockers": [
-   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
-   "Webcam scenes not captured",
-   "Two human scorers",
-   "Groq free tier: 100 requests per day"
+   "The two scorers still have to settle their disagreements"
   ],
   "results": "evaluation/results/T2/t2_answers_raw.csv"
  },
  "T2-B": {
   "expected": 40,
-  "attempted": 0,
-  "successful": 0,
-  "failed": 0,
-  "pending": 40,
-  "status": "BLOCKED",
-  "validation": null,
+  "attempted": 40,
+  "successful": 34,
+  "failed": 6,
+  "pending": 0,
+  "status": "COMPLETE",
+  "validation": "PASSED",
   "human_participation_required": true,
   "blockers": [
-   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
-   "RAG is not in the deployed code; this arm is a reconstruction from chunks.py and commented code",
-   "Two human scorers"
+   "The two scorers still have to settle their disagreements"
   ],
-  "results": null
+  "results": "evaluation/results/T2/t2_rag_vs_search_raw.csv"
  },
  "T3": {
   "expected": 135,
-  "attempted": 0,
-  "successful": 0,
-  "failed": 0,
-  "pending": 135,
-  "status": "BLOCKED",
-  "validation": null,
+  "attempted": 45,
+  "successful": 34,
+  "failed": 11,
+  "pending": 90,
+  "status": "PARTIALLY_COMPLETE",
+  "validation": "PASSED",
   "human_participation_required": true,
   "blockers": [
-   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
-   "Webcam scenes not captured",
-   "Hindi and Tamil reviewers",
-   "Groq free tier: 100 requests per day"
+   "The agreed smaller study is complete (45 trials). The full design on EVA's own Gemini models needs Gemini billing, and more days within Groq's free limits",
+   "Hindi and Tamil reviewers"
   ],
-  "results": null
+  "results": "evaluation/results/T3/t3_multilingual_raw.csv"
  },
  "T4-A/B human": {
   "expected": 160,
@@ -183,19 +172,17 @@
  },
  "T6 speech": {
   "expected": 50,
-  "attempted": 0,
-  "successful": 0,
+  "attempted": 20,
+  "successful": 20,
   "failed": 0,
-  "pending": 50,
-  "status": "BLOCKED",
-  "validation": null,
+  "pending": 30,
+  "status": "PARTIALLY_COMPLETE",
+  "validation": "PASSED",
   "human_participation_required": true,
   "blockers": [
-   "Gemini free tier: 20 Search-grounded answers per day on gemini-2.5-flash-lite (quota GenerateRequestsPerDayPerProjectPerModel-FreeTier); none on gemini-2.5-flash",
-   "Webcam scenes not captured",
-   "Groq free tier: 100 requests per day"
+   "The agreed smaller study is complete (20 trials). The full design on EVA's own Gemini models needs Gemini billing, and more days within Groq's free limits"
   ],
-  "results": null
+  "results": "evaluation/results/T6/t6_actions_raw.csv"
  },
  "T6 rule diagnostic": {
   "expected": 50,

@@ -57,3 +57,6 @@ Private data (recordings, faces, scenes, corpus) stays in `recordings/` and `pri
 .venv/bin/python run_evaluation.py import-recordings ~/Downloads/EVA_recordings_P1.zip
 .venv/bin/python run_evaluation.py import-recordings FOLDER --speaker P2 --device "phone model"   # phone files named by clip code
 ```
+
+## T2 files not published here
+`t2_answers_public.csv/.jsonl` replaces the current `t2_answers_raw` files: text describing private photos is withheld for the 7 camera questions. The published `t2_answers_raw` files and T2 `events.jsonl` are an older partial version. `t2_rag_vs_search_raw` will be added once the two scorers have settled their disagreements, because it shows which method wrote each answer.
